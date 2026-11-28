@@ -19,6 +19,15 @@
 - pkg:composer/zairakai/laravel-dev-tools@4.8.0
 - pkg:composer/zairakai/laravel-dev-tools@4.9.0
 - pkg:composer/zairakai/laravel-dev-tools@4.9.1
+- pkg:composer/zairakai/laravel-dev-tools@5.0.0
+- pkg:composer/zairakai/laravel-dev-tools@5.0.1
+- pkg:composer/zairakai/laravel-dev-tools@5.1.0
+- pkg:composer/zairakai/laravel-dev-tools@5.2.0
+- pkg:composer/zairakai/laravel-dev-tools@5.3.2
+- pkg:composer/zairakai/laravel-dev-tools@5.4.0
+- pkg:composer/zairakai/laravel-dev-tools@5.4.1
+- pkg:composer/zairakai/laravel-dev-tools@5.4.2
+- pkg:composer/zairakai/laravel-dev-tools@5.5.0
 - pkg:composer/zairakai/laravel-dev-tools@v1.0.0
 - pkg:composer/zairakai/laravel-dev-tools@v1.1.0
 - pkg:composer/zairakai/laravel-dev-tools@v1.2.0
