@@ -1,7 +1,7 @@
-- pkg:composer/zaver/sdk@1.0.0
-- pkg:composer/zaver/sdk@1.0.1
 - pkg:composer/zaver/sdk@1.0.2
 - pkg:composer/zaver/sdk@2.0.0
 - pkg:composer/zaver/sdk@3.0.0
 - pkg:composer/zaver/sdk@3.1.0
 - pkg:composer/zaver/sdk@3.1.1
+- pkg:composer/zaver/sdk@3.2.0
+- pkg:composer/zaver/sdk@3.2.1
