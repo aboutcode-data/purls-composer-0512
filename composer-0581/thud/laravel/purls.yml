@@ -3,3 +3,4 @@
 - pkg:composer/thud/laravel@v0.2.1
 - pkg:composer/thud/laravel@v0.2.2
 - pkg:composer/thud/laravel@v0.3.0
+- pkg:composer/thud/laravel@v0.4.0
