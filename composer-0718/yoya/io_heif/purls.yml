@@ -16,3 +16,5 @@
 - pkg:composer/yoya/io_heif@2.4
 - pkg:composer/yoya/io_heif@2.5
 - pkg:composer/yoya/io_heif@3.0
+- pkg:composer/yoya/io_heif@4.0
+- pkg:composer/yoya/io_heif@4.1
