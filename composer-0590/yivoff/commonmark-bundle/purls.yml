@@ -3,3 +3,4 @@
 - pkg:composer/yivoff/commonmark-bundle@v1.0.1
 - pkg:composer/yivoff/commonmark-bundle@v1.0.2
 - pkg:composer/yivoff/commonmark-bundle@v1.1.0
+- pkg:composer/yivoff/commonmark-bundle@v2.0.0
