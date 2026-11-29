@@ -119,3 +119,7 @@
 - pkg:composer/alibabacloud/ecd-20200930@5.5.3
 - pkg:composer/alibabacloud/ecd-20200930@5.6.0
 - pkg:composer/alibabacloud/ecd-20200930@5.6.1
+- pkg:composer/alibabacloud/ecd-20200930@5.7.0
+- pkg:composer/alibabacloud/ecd-20200930@5.8.0
+- pkg:composer/alibabacloud/ecd-20200930@5.9.0
+- pkg:composer/alibabacloud/ecd-20200930@5.9.1
