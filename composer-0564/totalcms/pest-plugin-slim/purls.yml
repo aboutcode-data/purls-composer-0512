@@ -41,3 +41,4 @@
 - pkg:composer/totalcms/pest-plugin-slim@v3.1.5
 - pkg:composer/totalcms/pest-plugin-slim@v3.1.6
 - pkg:composer/totalcms/pest-plugin-slim@v4.0.0
+- pkg:composer/totalcms/pest-plugin-slim@v5.0.0
