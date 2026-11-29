@@ -105,10 +105,14 @@
 - pkg:composer/aiwozhe/laravel-modules@v12.0.3
 - pkg:composer/aiwozhe/laravel-modules@v12.0.4
 - pkg:composer/aiwozhe/laravel-modules@v12.0.5
+- pkg:composer/aiwozhe/laravel-modules@v12.0.6
 - pkg:composer/aiwozhe/laravel-modules@v13.0.0
 - pkg:composer/aiwozhe/laravel-modules@v13.1.0
 - pkg:composer/aiwozhe/laravel-modules@v13.2.0
 - pkg:composer/aiwozhe/laravel-modules@v13.3.0
+- pkg:composer/aiwozhe/laravel-modules@v13.4.0
+- pkg:composer/aiwozhe/laravel-modules@v13.5.0
+- pkg:composer/aiwozhe/laravel-modules@v13.6.0
 - pkg:composer/aiwozhe/laravel-modules@v8.3.0
 - pkg:composer/aiwozhe/laravel-modules@v8.4.0
 - pkg:composer/aiwozhe/laravel-modules@v8.5.0
