@@ -177,6 +177,9 @@
 - pkg:composer/actra/yuf@v8.18.0
 - pkg:composer/actra/yuf@v8.19.0
 - pkg:composer/actra/yuf@v8.2.0
+- pkg:composer/actra/yuf@v8.20.0
+- pkg:composer/actra/yuf@v8.21.0
+- pkg:composer/actra/yuf@v8.22.0
 - pkg:composer/actra/yuf@v8.3.0
 - pkg:composer/actra/yuf@v8.4.0
 - pkg:composer/actra/yuf@v8.5.0
