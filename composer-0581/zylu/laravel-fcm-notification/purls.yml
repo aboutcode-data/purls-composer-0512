@@ -3,3 +3,4 @@
 - pkg:composer/zylu/laravel-fcm-notification@6.1
 - pkg:composer/zylu/laravel-fcm-notification@6.2
 - pkg:composer/zylu/laravel-fcm-notification@6.3
+- pkg:composer/zylu/laravel-fcm-notification@6.3.1
