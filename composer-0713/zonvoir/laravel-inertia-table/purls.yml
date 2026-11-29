@@ -1,3 +1,5 @@
 - pkg:composer/zonvoir/laravel-inertia-table@v1.0.0
 - pkg:composer/zonvoir/laravel-inertia-table@v1.0.1
 - pkg:composer/zonvoir/laravel-inertia-table@v1.0.2
+- pkg:composer/zonvoir/laravel-inertia-table@v1.1.0
+- pkg:composer/zonvoir/laravel-inertia-table@v1.1.1
