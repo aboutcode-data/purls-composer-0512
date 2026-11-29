@@ -4,6 +4,8 @@
 - pkg:composer/alibabacloud/agentcore-20260804@2.0.0
 - pkg:composer/alibabacloud/agentcore-20260804@2.1.0
 - pkg:composer/alibabacloud/agentcore-20260804@2.1.1
+- pkg:composer/alibabacloud/agentcore-20260804@2.10.0
+- pkg:composer/alibabacloud/agentcore-20260804@2.11.0
 - pkg:composer/alibabacloud/agentcore-20260804@2.2.0
 - pkg:composer/alibabacloud/agentcore-20260804@2.3.0
 - pkg:composer/alibabacloud/agentcore-20260804@2.3.2
@@ -14,4 +16,7 @@
 - pkg:composer/alibabacloud/agentcore-20260804@2.6.0
 - pkg:composer/alibabacloud/agentcore-20260804@2.7.0
 - pkg:composer/alibabacloud/agentcore-20260804@2.7.1
+- pkg:composer/alibabacloud/agentcore-20260804@2.8.0
+- pkg:composer/alibabacloud/agentcore-20260804@2.8.1
+- pkg:composer/alibabacloud/agentcore-20260804@2.9.0
 - pkg:composer/alibabacloud/agentcore-20260804@3.0.0
