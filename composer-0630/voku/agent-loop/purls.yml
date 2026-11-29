@@ -57,6 +57,9 @@
 - pkg:composer/voku/agent-loop@0.20.109
 - pkg:composer/voku/agent-loop@0.20.11
 - pkg:composer/voku/agent-loop@0.20.110
+- pkg:composer/voku/agent-loop@0.20.111
+- pkg:composer/voku/agent-loop@0.20.112
+- pkg:composer/voku/agent-loop@0.20.113
 - pkg:composer/voku/agent-loop@0.20.12
 - pkg:composer/voku/agent-loop@0.20.13
 - pkg:composer/voku/agent-loop@0.20.14
@@ -153,6 +156,9 @@
 - pkg:composer/voku/agent-loop@0.20.97
 - pkg:composer/voku/agent-loop@0.20.98
 - pkg:composer/voku/agent-loop@0.20.99
+- pkg:composer/voku/agent-loop@0.21.0
+- pkg:composer/voku/agent-loop@0.21.1
+- pkg:composer/voku/agent-loop@0.21.2
 - pkg:composer/voku/agent-loop@0.3.0
 - pkg:composer/voku/agent-loop@0.4.0
 - pkg:composer/voku/agent-loop@0.5.0

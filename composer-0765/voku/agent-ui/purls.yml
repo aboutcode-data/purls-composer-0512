@@ -40,3 +40,5 @@
 - pkg:composer/voku/agent-ui@0.20.6
 - pkg:composer/voku/agent-ui@0.20.7
 - pkg:composer/voku/agent-ui@0.20.8
+- pkg:composer/voku/agent-ui@0.20.9
+- pkg:composer/voku/agent-ui@0.21.0
