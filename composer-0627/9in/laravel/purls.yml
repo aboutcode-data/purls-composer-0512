@@ -10,3 +10,4 @@
 - pkg:composer/9in/laravel@v3.0.1
 - pkg:composer/9in/laravel@v3.1.0
 - pkg:composer/9in/laravel@v4.0.0
+- pkg:composer/9in/laravel@v5.0.0

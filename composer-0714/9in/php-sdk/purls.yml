@@ -20,3 +20,4 @@
 - pkg:composer/9in/php-sdk@v3.0.1
 - pkg:composer/9in/php-sdk@v3.1.0
 - pkg:composer/9in/php-sdk@v4.0.0
+- pkg:composer/9in/php-sdk@v5.0.0
