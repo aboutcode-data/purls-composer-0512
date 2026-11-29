@@ -381,6 +381,8 @@
 - pkg:composer/altis/cloud@28.0.3
 - pkg:composer/altis/cloud@28.0.4
 - pkg:composer/altis/cloud@28.0.5
+- pkg:composer/altis/cloud@29.0.0
+- pkg:composer/altis/cloud@29.0.0-beta.1
 - pkg:composer/altis/cloud@3.0.0
 - pkg:composer/altis/cloud@3.0.0-beta1
 - pkg:composer/altis/cloud@3.0.0-beta2

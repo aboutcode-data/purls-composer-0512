@@ -60,6 +60,8 @@
 - pkg:composer/altis/skeleton@28.0.0
 - pkg:composer/altis/skeleton@28.0.0-beta.1
 - pkg:composer/altis/skeleton@28.0.1
+- pkg:composer/altis/skeleton@29.0.0
+- pkg:composer/altis/skeleton@29.0.0-beta.1
 - pkg:composer/altis/skeleton@3.0.0
 - pkg:composer/altis/skeleton@3.0.0-beta1
 - pkg:composer/altis/skeleton@3.0.0-beta2
