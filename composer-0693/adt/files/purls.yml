@@ -63,3 +63,5 @@
 - pkg:composer/adt/files@v6.7.0
 - pkg:composer/adt/files@v6.7.1
 - pkg:composer/adt/files@v6.8
+- pkg:composer/adt/files@v7.0
+- pkg:composer/adt/files@v7.0.1

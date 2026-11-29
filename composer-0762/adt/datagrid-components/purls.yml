@@ -29,6 +29,11 @@
 - pkg:composer/adt/datagrid-components@v1.11
 - pkg:composer/adt/datagrid-components@v1.12
 - pkg:composer/adt/datagrid-components@v1.13
+- pkg:composer/adt/datagrid-components@v1.14
+- pkg:composer/adt/datagrid-components@v1.14.1
+- pkg:composer/adt/datagrid-components@v1.14.2
+- pkg:composer/adt/datagrid-components@v1.14.3
+- pkg:composer/adt/datagrid-components@v1.15
 - pkg:composer/adt/datagrid-components@v1.2.0
 - pkg:composer/adt/datagrid-components@v1.3.0
 - pkg:composer/adt/datagrid-components@v1.3.1
