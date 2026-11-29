@@ -12,3 +12,5 @@
 - pkg:composer/alnv/translation-manager-bundle@3.0.2
 - pkg:composer/alnv/translation-manager-bundle@3.0.3
 - pkg:composer/alnv/translation-manager-bundle@3.0.4
+- pkg:composer/alnv/translation-manager-bundle@4.0.0
+- pkg:composer/alnv/translation-manager-bundle@4.0.1
