@@ -123,6 +123,8 @@
 - pkg:composer/afragen/github-updater@14.4.2
 - pkg:composer/afragen/github-updater@14.4.3
 - pkg:composer/afragen/github-updater@14.5.0
+- pkg:composer/afragen/github-updater@15.0.0
+- pkg:composer/afragen/github-updater@15.0.1
 - pkg:composer/afragen/github-updater@2.9.0
 - pkg:composer/afragen/github-updater@3.0.0
 - pkg:composer/afragen/github-updater@3.0.1
