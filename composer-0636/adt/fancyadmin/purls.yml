@@ -287,3 +287,7 @@
 - pkg:composer/adt/fancyadmin@v1.8.0
 - pkg:composer/adt/fancyadmin@v1.9.0
 - pkg:composer/adt/fancyadmin@v1.9.1
+- pkg:composer/adt/fancyadmin@v2.0.0
+- pkg:composer/adt/fancyadmin@v2.0.1
+- pkg:composer/adt/fancyadmin@v2.0.2
+- pkg:composer/adt/fancyadmin@v2.0.3
