@@ -10,3 +10,4 @@
 - pkg:composer/win-local-inc/message-bus@3.0.4
 - pkg:composer/win-local-inc/message-bus@3.0.5
 - pkg:composer/win-local-inc/message-bus@3.0.6
+- pkg:composer/win-local-inc/message-bus@3.1.0
