@@ -8,3 +8,4 @@
 - pkg:composer/aura/auth@4.0.3
 - pkg:composer/aura/auth@7.0.0
 - pkg:composer/aura/auth@7.0.0-beta1
+- pkg:composer/aura/auth@7.0.1
