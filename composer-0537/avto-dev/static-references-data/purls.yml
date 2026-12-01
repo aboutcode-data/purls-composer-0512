@@ -42,6 +42,7 @@
 - pkg:composer/avto-dev/static-references-data@v3.22.0
 - pkg:composer/avto-dev/static-references-data@v3.23.0
 - pkg:composer/avto-dev/static-references-data@v3.24.0
+- pkg:composer/avto-dev/static-references-data@v3.25
 - pkg:composer/avto-dev/static-references-data@v3.3.0
 - pkg:composer/avto-dev/static-references-data@v3.4.0
 - pkg:composer/avto-dev/static-references-data@v3.5.0
