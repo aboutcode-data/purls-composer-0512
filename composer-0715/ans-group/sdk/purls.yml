@@ -345,6 +345,7 @@
 - pkg:composer/ans-group/sdk@v2.15.0
 - pkg:composer/ans-group/sdk@v2.16.0
 - pkg:composer/ans-group/sdk@v2.17.0
+- pkg:composer/ans-group/sdk@v2.18.0
 - pkg:composer/ans-group/sdk@v2.2.0
 - pkg:composer/ans-group/sdk@v2.3.0
 - pkg:composer/ans-group/sdk@v2.3.1
@@ -355,3 +356,5 @@
 - pkg:composer/ans-group/sdk@v2.7.0
 - pkg:composer/ans-group/sdk@v2.8.0
 - pkg:composer/ans-group/sdk@v2.9.0
+- pkg:composer/ans-group/sdk@v3.0.0
+- pkg:composer/ans-group/sdk@v3.1.0
