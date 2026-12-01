@@ -28,3 +28,5 @@
 - pkg:composer/web-ex-machina/contao-job-offers@2.5.0
 - pkg:composer/web-ex-machina/contao-job-offers@2.5.1
 - pkg:composer/web-ex-machina/contao-job-offers@2.5.2
+- pkg:composer/web-ex-machina/contao-job-offers@3.0.0
+- pkg:composer/web-ex-machina/contao-job-offers@3.0.1
