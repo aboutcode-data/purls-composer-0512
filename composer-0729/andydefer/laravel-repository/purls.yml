@@ -82,6 +82,7 @@
 - pkg:composer/andydefer/laravel-repository@v2.17.35
 - pkg:composer/andydefer/laravel-repository@v2.17.36
 - pkg:composer/andydefer/laravel-repository@v2.17.37
+- pkg:composer/andydefer/laravel-repository@v2.17.38
 - pkg:composer/andydefer/laravel-repository@v2.17.4
 - pkg:composer/andydefer/laravel-repository@v2.17.5
 - pkg:composer/andydefer/laravel-repository@v2.17.6

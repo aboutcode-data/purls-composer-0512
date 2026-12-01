@@ -97,6 +97,7 @@
 - pkg:composer/andydefer/laravel-chronos@v0.13.0
 - pkg:composer/andydefer/laravel-chronos@v0.13.1
 - pkg:composer/andydefer/laravel-chronos@v0.14.0
+- pkg:composer/andydefer/laravel-chronos@v0.14.1
 - pkg:composer/andydefer/laravel-chronos@v0.2.0
 - pkg:composer/andydefer/laravel-chronos@v0.2.1
 - pkg:composer/andydefer/laravel-chronos@v0.2.10
@@ -230,6 +231,7 @@
 - pkg:composer/andydefer/laravel-chronos@v0.2.215
 - pkg:composer/andydefer/laravel-chronos@v0.2.216
 - pkg:composer/andydefer/laravel-chronos@v0.2.217
+- pkg:composer/andydefer/laravel-chronos@v0.2.218
 - pkg:composer/andydefer/laravel-chronos@v0.2.22
 - pkg:composer/andydefer/laravel-chronos@v0.2.23
 - pkg:composer/andydefer/laravel-chronos@v0.2.24
