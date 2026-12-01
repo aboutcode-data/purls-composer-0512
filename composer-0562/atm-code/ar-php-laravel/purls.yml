@@ -14,3 +14,5 @@
 - pkg:composer/atm-code/ar-php-laravel@2.0.3
 - pkg:composer/atm-code/ar-php-laravel@2.0.4
 - pkg:composer/atm-code/ar-php-laravel@3.0.0
+- pkg:composer/atm-code/ar-php-laravel@4.0.0
+- pkg:composer/atm-code/ar-php-laravel@4.0.1
