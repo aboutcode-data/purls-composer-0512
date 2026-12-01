@@ -36,6 +36,18 @@
 - pkg:composer/anikeen/id@2.8.0
 - pkg:composer/anikeen/id@3.0.0
 - pkg:composer/anikeen/id@3.1.0
+- pkg:composer/anikeen/id@3.10.0
+- pkg:composer/anikeen/id@3.10.0-beta.1
+- pkg:composer/anikeen/id@3.11.0
+- pkg:composer/anikeen/id@3.11.0-beta.1
+- pkg:composer/anikeen/id@3.11.0-beta.2
+- pkg:composer/anikeen/id@3.11.0-beta.3
+- pkg:composer/anikeen/id@3.11.0-beta.4
+- pkg:composer/anikeen/id@3.12.0
+- pkg:composer/anikeen/id@3.12.0-beta.1
+- pkg:composer/anikeen/id@3.12.0-beta.2
+- pkg:composer/anikeen/id@3.13.0
+- pkg:composer/anikeen/id@3.13.0-beta.1
 - pkg:composer/anikeen/id@3.2.0
 - pkg:composer/anikeen/id@3.3.0
 - pkg:composer/anikeen/id@3.4.0
@@ -44,3 +56,8 @@
 - pkg:composer/anikeen/id@3.5.0
 - pkg:composer/anikeen/id@3.6.0
 - pkg:composer/anikeen/id@3.6.0-beta.1
+- pkg:composer/anikeen/id@3.7.0
+- pkg:composer/anikeen/id@3.7.0-beta.1
+- pkg:composer/anikeen/id@3.8.0
+- pkg:composer/anikeen/id@3.9.0
+- pkg:composer/anikeen/id@3.9.0-beta.1
