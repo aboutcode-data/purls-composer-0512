@@ -211,6 +211,7 @@
 - pkg:composer/awcodes/filament-curator@v3.7.12
 - pkg:composer/awcodes/filament-curator@v3.7.13
 - pkg:composer/awcodes/filament-curator@v3.7.14
+- pkg:composer/awcodes/filament-curator@v3.7.15
 - pkg:composer/awcodes/filament-curator@v3.7.2
 - pkg:composer/awcodes/filament-curator@v3.7.3
 - pkg:composer/awcodes/filament-curator@v3.7.4
@@ -249,6 +250,7 @@
 - pkg:composer/awcodes/filament-curator@v4.2.5
 - pkg:composer/awcodes/filament-curator@v4.2.6
 - pkg:composer/awcodes/filament-curator@v4.2.7
+- pkg:composer/awcodes/filament-curator@v4.2.8
 - pkg:composer/awcodes/filament-curator@v5.0.0
 - pkg:composer/awcodes/filament-curator@v5.0.1
 - pkg:composer/awcodes/filament-curator@v5.0.2
@@ -285,3 +287,7 @@
 - pkg:composer/awcodes/filament-curator@v5.6.2
 - pkg:composer/awcodes/filament-curator@v5.6.3
 - pkg:composer/awcodes/filament-curator@v5.6.4
+- pkg:composer/awcodes/filament-curator@v5.6.5
+- pkg:composer/awcodes/filament-curator@v5.6.6
+- pkg:composer/awcodes/filament-curator@v5.6.7
+- pkg:composer/awcodes/filament-curator@v5.6.8
