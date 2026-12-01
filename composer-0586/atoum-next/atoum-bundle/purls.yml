@@ -13,3 +13,4 @@
 - pkg:composer/atoum-next/atoum-bundle@v0
 - pkg:composer/atoum-next/atoum-bundle@v5.0.0
 - pkg:composer/atoum-next/atoum-bundle@v5.0.1
+- pkg:composer/atoum-next/atoum-bundle@v5.1.0
