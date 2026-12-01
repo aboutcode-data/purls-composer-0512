@@ -373,6 +373,7 @@
 - pkg:composer/arkecosystem/foundation@22.3.2
 - pkg:composer/arkecosystem/foundation@22.3.3
 - pkg:composer/arkecosystem/foundation@22.3.4
+- pkg:composer/arkecosystem/foundation@23.0.0
 - pkg:composer/arkecosystem/foundation@3.0.0
 - pkg:composer/arkecosystem/foundation@3.0.1
 - pkg:composer/arkecosystem/foundation@3.0.2
