@@ -57,3 +57,4 @@
 - pkg:composer/webprofil/wp-t3monitoring-client@13.0.9
 - pkg:composer/webprofil/wp-t3monitoring-client@14.0.0
 - pkg:composer/webprofil/wp-t3monitoring-client@14.0.3
+- pkg:composer/webprofil/wp-t3monitoring-client@14.0.4
