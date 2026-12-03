@@ -19,3 +19,5 @@
 - pkg:composer/abmat/craft-tinymce@2.0.7
 - pkg:composer/abmat/craft-tinymce@2.0.8
 - pkg:composer/abmat/craft-tinymce@2.0.9
+- pkg:composer/abmat/craft-tinymce@2.1.0
+- pkg:composer/abmat/craft-tinymce@2.1.1
