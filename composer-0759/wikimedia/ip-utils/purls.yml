@@ -9,3 +9,4 @@
 - pkg:composer/wikimedia/ip-utils@6.0.0
 - pkg:composer/wikimedia/ip-utils@6.0.1
 - pkg:composer/wikimedia/ip-utils@6.0.2
+- pkg:composer/wikimedia/ip-utils@6.0.3

@@ -322,6 +322,8 @@
 - pkg:composer/wikimedia/smash-pig@v1.2.1.4
 - pkg:composer/wikimedia/smash-pig@v1.2.1.5
 - pkg:composer/wikimedia/smash-pig@v1.2.10
+- pkg:composer/wikimedia/smash-pig@v1.2.10.1
+- pkg:composer/wikimedia/smash-pig@v1.2.10.2
 - pkg:composer/wikimedia/smash-pig@v1.2.2
 - pkg:composer/wikimedia/smash-pig@v1.2.2.1
 - pkg:composer/wikimedia/smash-pig@v1.2.2.10
