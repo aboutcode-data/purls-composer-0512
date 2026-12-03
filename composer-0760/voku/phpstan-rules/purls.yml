@@ -39,3 +39,5 @@
 - pkg:composer/voku/phpstan-rules@3.5.0
 - pkg:composer/voku/phpstan-rules@3.6.0
 - pkg:composer/voku/phpstan-rules@3.7.0
+- pkg:composer/voku/phpstan-rules@3.8.0
+- pkg:composer/voku/phpstan-rules@3.8.1
