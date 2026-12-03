@@ -48,6 +48,8 @@
 - pkg:composer/anikeen/id@3.12.0-beta.2
 - pkg:composer/anikeen/id@3.13.0
 - pkg:composer/anikeen/id@3.13.0-beta.1
+- pkg:composer/anikeen/id@3.14.0
+- pkg:composer/anikeen/id@3.14.0-beta.1
 - pkg:composer/anikeen/id@3.2.0
 - pkg:composer/anikeen/id@3.3.0
 - pkg:composer/anikeen/id@3.4.0
