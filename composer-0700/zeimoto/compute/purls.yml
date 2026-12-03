@@ -6,3 +6,6 @@
 - pkg:composer/zeimoto/compute@v0.1.5
 - pkg:composer/zeimoto/compute@v0.2.0
 - pkg:composer/zeimoto/compute@v0.2.1
+- pkg:composer/zeimoto/compute@v0.2.2
+- pkg:composer/zeimoto/compute@v0.2.3
+- pkg:composer/zeimoto/compute@v0.2.4
