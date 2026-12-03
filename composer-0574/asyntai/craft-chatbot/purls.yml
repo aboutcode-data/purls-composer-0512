@@ -1,2 +1,5 @@
 - pkg:composer/asyntai/craft-chatbot@1.0.0
 - pkg:composer/asyntai/craft-chatbot@1.0.1
+- pkg:composer/asyntai/craft-chatbot@v1.1.0
+- pkg:composer/asyntai/craft-chatbot@v1.1.1
+- pkg:composer/asyntai/craft-chatbot@v2.0.0
