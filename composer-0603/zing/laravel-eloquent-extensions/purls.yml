@@ -16,3 +16,4 @@
 - pkg:composer/zing/laravel-eloquent-extensions@3.3.0
 - pkg:composer/zing/laravel-eloquent-extensions@3.4.0
 - pkg:composer/zing/laravel-eloquent-extensions@3.5.0
+- pkg:composer/zing/laravel-eloquent-extensions@4.0.0

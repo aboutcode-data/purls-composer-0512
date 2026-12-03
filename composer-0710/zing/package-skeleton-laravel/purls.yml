@@ -26,5 +26,4 @@
 - pkg:composer/zing/package-skeleton-laravel@3.3.0
 - pkg:composer/zing/package-skeleton-laravel@3.4.0
 - pkg:composer/zing/package-skeleton-laravel@3.5.0
-- pkg:composer/zing/package-skeleton-laravel@3.6.0
-- pkg:composer/zing/package-skeleton-laravel@3.6.1
+- pkg:composer/zing/package-skeleton-laravel@4.0.0
