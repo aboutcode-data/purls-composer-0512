@@ -9,3 +9,4 @@
 - pkg:composer/babelqueue/symfony@v1.3.0
 - pkg:composer/babelqueue/symfony@v1.3.1
 - pkg:composer/babelqueue/symfony@v1.4.0
+- pkg:composer/babelqueue/symfony@v1.5.0
