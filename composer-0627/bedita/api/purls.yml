@@ -181,6 +181,13 @@
 - pkg:composer/bedita/api@v6.16.0
 - pkg:composer/bedita/api@v6.16.1
 - pkg:composer/bedita/api@v6.16.2
+- pkg:composer/bedita/api@v6.16.3
+- pkg:composer/bedita/api@v6.17.0
+- pkg:composer/bedita/api@v6.17.1
+- pkg:composer/bedita/api@v6.17.2
+- pkg:composer/bedita/api@v6.18.0
+- pkg:composer/bedita/api@v6.19.0
+- pkg:composer/bedita/api@v6.19.1
 - pkg:composer/bedita/api@v6.2.0
 - pkg:composer/bedita/api@v6.2.1
 - pkg:composer/bedita/api@v6.2.2

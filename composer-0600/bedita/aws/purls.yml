@@ -11,3 +11,4 @@
 - pkg:composer/bedita/aws@v4.0.0
 - pkg:composer/bedita/aws@v5.0.0
 - pkg:composer/bedita/aws@v5.0.1
+- pkg:composer/bedita/aws@v5.1.0
