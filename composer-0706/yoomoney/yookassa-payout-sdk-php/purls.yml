@@ -13,3 +13,4 @@
 - pkg:composer/yoomoney/yookassa-payout-sdk-php@2.4.0
 - pkg:composer/yoomoney/yookassa-payout-sdk-php@2.5.0
 - pkg:composer/yoomoney/yookassa-payout-sdk-php@2.6.0
+- pkg:composer/yoomoney/yookassa-payout-sdk-php@2.7.0
