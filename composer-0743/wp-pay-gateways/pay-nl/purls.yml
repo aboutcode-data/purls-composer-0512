@@ -38,3 +38,4 @@
 - pkg:composer/wp-pay-gateways/pay-nl@v4.6.1
 - pkg:composer/wp-pay-gateways/pay-nl@v4.7.0
 - pkg:composer/wp-pay-gateways/pay-nl@v4.8.0
+- pkg:composer/wp-pay-gateways/pay-nl@v4.8.1
