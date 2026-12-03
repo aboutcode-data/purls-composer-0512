@@ -1,3 +1,4 @@
 - pkg:composer/beapi/wp-cli-site-duplicator-command@2.0.1
 - pkg:composer/beapi/wp-cli-site-duplicator-command@2.0.2
 - pkg:composer/beapi/wp-cli-site-duplicator-command@2.0.3
+- pkg:composer/beapi/wp-cli-site-duplicator-command@3.0.0
