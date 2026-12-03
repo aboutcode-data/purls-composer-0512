@@ -1,1 +1,2 @@
 - pkg:composer/addresszen/symfony-bundle@v0.1.0
+- pkg:composer/addresszen/symfony-bundle@v0.1.1
