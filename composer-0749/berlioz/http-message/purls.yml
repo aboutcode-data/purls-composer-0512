@@ -28,3 +28,5 @@
 - pkg:composer/berlioz/http-message@v3.3.0
 - pkg:composer/berlioz/http-message@v3.3.1
 - pkg:composer/berlioz/http-message@v3.3.2
+- pkg:composer/berlioz/http-message@v3.4.0
+- pkg:composer/berlioz/http-message@v3.5.0
