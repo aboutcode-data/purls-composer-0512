@@ -5,3 +5,4 @@
 - pkg:composer/adachsoft/workflow-definition-repository-json@v4.0.0
 - pkg:composer/adachsoft/workflow-definition-repository-json@v4.1.0
 - pkg:composer/adachsoft/workflow-definition-repository-json@v4.2.0
+- pkg:composer/adachsoft/workflow-definition-repository-json@v4.2.1
