@@ -1,5 +1,6 @@
 - pkg:composer/alma/sylius-payment-plugin@2.1.0
 - pkg:composer/alma/sylius-payment-plugin@2.2.0
+- pkg:composer/alma/sylius-payment-plugin@2.4.0
 - pkg:composer/alma/sylius-payment-plugin@v1.0.0
 - pkg:composer/alma/sylius-payment-plugin@v1.0.1
 - pkg:composer/alma/sylius-payment-plugin@v1.0.2
