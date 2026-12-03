@@ -3,6 +3,7 @@
 - pkg:composer/webx-ui/module-menu@v0.101.1
 - pkg:composer/webx-ui/module-menu@v0.102.0
 - pkg:composer/webx-ui/module-menu@v0.102.1
+- pkg:composer/webx-ui/module-menu@v0.103.0
 - pkg:composer/webx-ui/module-menu@v0.30.0
 - pkg:composer/webx-ui/module-menu@v0.31.0
 - pkg:composer/webx-ui/module-menu@v0.32.0

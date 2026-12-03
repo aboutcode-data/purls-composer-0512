@@ -3,6 +3,7 @@
 - pkg:composer/webx-ui/module-configurator@v0.101.1
 - pkg:composer/webx-ui/module-configurator@v0.102.0
 - pkg:composer/webx-ui/module-configurator@v0.102.1
+- pkg:composer/webx-ui/module-configurator@v0.103.0
 - pkg:composer/webx-ui/module-configurator@v0.87.0
 - pkg:composer/webx-ui/module-configurator@v0.88.0
 - pkg:composer/webx-ui/module-configurator@v0.89.0

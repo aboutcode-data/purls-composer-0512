@@ -3,6 +3,7 @@
 - pkg:composer/webx-ui/module-tasks@v0.101.1
 - pkg:composer/webx-ui/module-tasks@v0.102.0
 - pkg:composer/webx-ui/module-tasks@v0.102.1
+- pkg:composer/webx-ui/module-tasks@v0.103.0
 - pkg:composer/webx-ui/module-tasks@v0.73.0
 - pkg:composer/webx-ui/module-tasks@v0.74.0
 - pkg:composer/webx-ui/module-tasks@v0.75.0
