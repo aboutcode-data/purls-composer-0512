@@ -8,3 +8,4 @@
 - pkg:composer/angeo/module-mcp-server@2.4.0
 - pkg:composer/angeo/module-mcp-server@2.5.0
 - pkg:composer/angeo/module-mcp-server@2.6.0
+- pkg:composer/angeo/module-mcp-server@2.6.1
