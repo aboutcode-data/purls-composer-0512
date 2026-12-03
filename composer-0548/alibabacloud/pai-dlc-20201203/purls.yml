@@ -16,6 +16,7 @@
 - pkg:composer/alibabacloud/pai-dlc-20201203@1.11.8
 - pkg:composer/alibabacloud/pai-dlc-20201203@1.12.0
 - pkg:composer/alibabacloud/pai-dlc-20201203@1.13.0
+- pkg:composer/alibabacloud/pai-dlc-20201203@1.14.0
 - pkg:composer/alibabacloud/pai-dlc-20201203@1.2.0
 - pkg:composer/alibabacloud/pai-dlc-20201203@1.2.1
 - pkg:composer/alibabacloud/pai-dlc-20201203@1.2.3
