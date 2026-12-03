@@ -63,6 +63,7 @@
 - pkg:composer/xeroapi/xero-php-oauth2@16.4.0
 - pkg:composer/xeroapi/xero-php-oauth2@16.5.0
 - pkg:composer/xeroapi/xero-php-oauth2@16.6.0
+- pkg:composer/xeroapi/xero-php-oauth2@17.0.0
 - pkg:composer/xeroapi/xero-php-oauth2@2.0.0
 - pkg:composer/xeroapi/xero-php-oauth2@2.0.1
 - pkg:composer/xeroapi/xero-php-oauth2@2.0.2
