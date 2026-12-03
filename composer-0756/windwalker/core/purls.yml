@@ -279,6 +279,8 @@
 - pkg:composer/windwalker/core@4.2.18
 - pkg:composer/windwalker/core@4.2.19
 - pkg:composer/windwalker/core@4.2.2
+- pkg:composer/windwalker/core@4.2.20
+- pkg:composer/windwalker/core@4.2.21
 - pkg:composer/windwalker/core@4.2.3
 - pkg:composer/windwalker/core@4.2.4
 - pkg:composer/windwalker/core@4.2.5
