@@ -6,3 +6,4 @@
 - pkg:composer/ardenexal/fhir-validation@0.6.3
 - pkg:composer/ardenexal/fhir-validation@0.7.0
 - pkg:composer/ardenexal/fhir-validation@0.8.0
+- pkg:composer/ardenexal/fhir-validation@0.8.1
