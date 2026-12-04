@@ -177,6 +177,9 @@
 - pkg:composer/adt/fancyadmin@v1.14.1
 - pkg:composer/adt/fancyadmin@v1.14.2
 - pkg:composer/adt/fancyadmin@v1.14.3
+- pkg:composer/adt/fancyadmin@v1.14.4
+- pkg:composer/adt/fancyadmin@v1.14.5
+- pkg:composer/adt/fancyadmin@v1.15.0
 - pkg:composer/adt/fancyadmin@v1.2
 - pkg:composer/adt/fancyadmin@v1.2.1
 - pkg:composer/adt/fancyadmin@v1.2.10
@@ -308,7 +311,12 @@
 - pkg:composer/adt/fancyadmin@v2.5.0
 - pkg:composer/adt/fancyadmin@v2.6.0
 - pkg:composer/adt/fancyadmin@v2.6.1
+- pkg:composer/adt/fancyadmin@v2.6.10
 - pkg:composer/adt/fancyadmin@v2.6.2
 - pkg:composer/adt/fancyadmin@v2.6.3
 - pkg:composer/adt/fancyadmin@v2.6.4
 - pkg:composer/adt/fancyadmin@v2.6.5
+- pkg:composer/adt/fancyadmin@v2.6.6
+- pkg:composer/adt/fancyadmin@v2.6.7
+- pkg:composer/adt/fancyadmin@v2.6.8
+- pkg:composer/adt/fancyadmin@v2.6.9
