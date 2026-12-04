@@ -76,3 +76,4 @@
 - pkg:composer/barefootjs/php@v0.41.2
 - pkg:composer/barefootjs/php@v0.41.3
 - pkg:composer/barefootjs/php@v0.41.4
+- pkg:composer/barefootjs/php@v0.42.0
