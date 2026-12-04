@@ -8,3 +8,4 @@
 - pkg:composer/automattic/wpcom-migration@6.76
 - pkg:composer/automattic/wpcom-migration@6.77
 - pkg:composer/automattic/wpcom-migration@6.78
+- pkg:composer/automattic/wpcom-migration@6.79
