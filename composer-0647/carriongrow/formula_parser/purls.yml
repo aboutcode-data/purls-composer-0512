@@ -15,3 +15,5 @@
 - pkg:composer/carriongrow/formula_parser@v1.1.4
 - pkg:composer/carriongrow/formula_parser@v1.1.5
 - pkg:composer/carriongrow/formula_parser@v1.2.0
+- pkg:composer/carriongrow/formula_parser@v2.0.0
+- pkg:composer/carriongrow/formula_parser@v3.0.0
