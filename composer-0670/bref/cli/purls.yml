@@ -46,3 +46,5 @@
 - pkg:composer/bref/cli@1.4.1
 - pkg:composer/bref/cli@1.5.0
 - pkg:composer/bref/cli@1.5.1
+- pkg:composer/bref/cli@1.5.2
+- pkg:composer/bref/cli@1.6.0
