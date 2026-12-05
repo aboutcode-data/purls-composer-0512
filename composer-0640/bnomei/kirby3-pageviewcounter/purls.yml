@@ -35,3 +35,4 @@
 - pkg:composer/bnomei/kirby3-pageviewcounter@5.3.2
 - pkg:composer/bnomei/kirby3-pageviewcounter@5.4.0
 - pkg:composer/bnomei/kirby3-pageviewcounter@5.4.1
+- pkg:composer/bnomei/kirby3-pageviewcounter@6.0.0

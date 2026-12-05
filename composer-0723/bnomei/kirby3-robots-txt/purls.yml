@@ -25,3 +25,4 @@
 - pkg:composer/bnomei/kirby3-robots-txt@5.0.1
 - pkg:composer/bnomei/kirby3-robots-txt@5.0.2
 - pkg:composer/bnomei/kirby3-robots-txt@5.1.0
+- pkg:composer/bnomei/kirby3-robots-txt@6.0.0
