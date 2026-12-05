@@ -1,3 +1,6 @@
+- pkg:composer/boctulus/simplerest@3.0.5
+- pkg:composer/boctulus/simplerest@3.0.6
+- pkg:composer/boctulus/simplerest@3.0.7
 - pkg:composer/boctulus/simplerest@v1.0.3
 - pkg:composer/boctulus/simplerest@v2.0.0
 - pkg:composer/boctulus/simplerest@v2.0.1
