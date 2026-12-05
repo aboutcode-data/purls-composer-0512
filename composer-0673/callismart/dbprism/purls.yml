@@ -1,4 +1,5 @@
 - pkg:composer/callismart/dbprism@2.0.0
+- pkg:composer/callismart/dbprism@2.6.0
 - pkg:composer/callismart/dbprism@v0.1.0
 - pkg:composer/callismart/dbprism@v0.1.1
 - pkg:composer/callismart/dbprism@v0.1.2
