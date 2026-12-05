@@ -1,5 +1,6 @@
 - pkg:composer/bitbucket/client@5.0.0
 - pkg:composer/bitbucket/client@5.1.0
+- pkg:composer/bitbucket/client@5.1.1
 - pkg:composer/bitbucket/client@v1.0.0
 - pkg:composer/bitbucket/client@v1.0.1
 - pkg:composer/bitbucket/client@v1.1.0
