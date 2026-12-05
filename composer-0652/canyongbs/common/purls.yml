@@ -81,8 +81,11 @@
 - pkg:composer/canyongbs/common@2.46.2
 - pkg:composer/canyongbs/common@2.46.3
 - pkg:composer/canyongbs/common@2.47.0
+- pkg:composer/canyongbs/common@2.48.0
+- pkg:composer/canyongbs/common@2.49.0
 - pkg:composer/canyongbs/common@2.5.0
 - pkg:composer/canyongbs/common@2.5.1
+- pkg:composer/canyongbs/common@2.50.0
 - pkg:composer/canyongbs/common@2.6.0
 - pkg:composer/canyongbs/common@2.6.1
 - pkg:composer/canyongbs/common@2.7.0
