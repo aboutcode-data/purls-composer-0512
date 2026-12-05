@@ -28,6 +28,9 @@
 - pkg:composer/c975l/core-bundle@v1.110.0
 - pkg:composer/c975l/core-bundle@v1.110.1
 - pkg:composer/c975l/core-bundle@v1.111.0
+- pkg:composer/c975l/core-bundle@v1.112.0
+- pkg:composer/c975l/core-bundle@v1.112.1
+- pkg:composer/c975l/core-bundle@v1.112.2
 - pkg:composer/c975l/core-bundle@v1.12.0
 - pkg:composer/c975l/core-bundle@v1.12.1
 - pkg:composer/c975l/core-bundle@v1.12.2
