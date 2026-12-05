@@ -20,3 +20,4 @@
 - pkg:composer/coercive/slugify@1.2.8
 - pkg:composer/coercive/slugify@1.2.9
 - pkg:composer/coercive/slugify@1.3.0
+- pkg:composer/coercive/slugify@1.4.0
