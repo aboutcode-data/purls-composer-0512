@@ -6,6 +6,8 @@
 - pkg:composer/zandy/php-template-engine@v1.15.0
 - pkg:composer/zandy/php-template-engine@v1.16.0
 - pkg:composer/zandy/php-template-engine@v1.17.0
+- pkg:composer/zandy/php-template-engine@v1.17.1
+- pkg:composer/zandy/php-template-engine@v1.18.0
 - pkg:composer/zandy/php-template-engine@v1.6.0
 - pkg:composer/zandy/php-template-engine@v1.7.0
 - pkg:composer/zandy/php-template-engine@v1.7.1
