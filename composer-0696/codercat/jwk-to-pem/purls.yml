@@ -3,3 +3,4 @@
 - pkg:composer/codercat/jwk-to-pem@0.0.3
 - pkg:composer/codercat/jwk-to-pem@1.0
 - pkg:composer/codercat/jwk-to-pem@1.1
+- pkg:composer/codercat/jwk-to-pem@2.0.0
