@@ -197,3 +197,6 @@
 - pkg:composer/codingms/shop@6.1.1
 - pkg:composer/codingms/shop@6.2.0
 - pkg:composer/codingms/shop@6.3.0
+- pkg:composer/codingms/shop@6.4.0
+- pkg:composer/codingms/shop@6.4.1
+- pkg:composer/codingms/shop@6.5.0
