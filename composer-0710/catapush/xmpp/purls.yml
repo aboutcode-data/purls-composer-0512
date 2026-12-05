@@ -1,3 +1,4 @@
 - pkg:composer/catapush/xmpp@v1.0
 - pkg:composer/catapush/xmpp@v1.1
 - pkg:composer/catapush/xmpp@v1.2
+- pkg:composer/catapush/xmpp@v2.0
