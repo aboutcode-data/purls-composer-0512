@@ -48,3 +48,4 @@
 - pkg:composer/cashfree/cashfree-pg@6.0.0
 - pkg:composer/cashfree/cashfree-pg@6.0.1
 - pkg:composer/cashfree/cashfree-pg@6.0.5
+- pkg:composer/cashfree/cashfree-pg@6.0.8
