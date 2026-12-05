@@ -98,3 +98,4 @@
 - pkg:composer/alibabacloud/vpc-20160428@7.5.0
 - pkg:composer/alibabacloud/vpc-20160428@7.5.1
 - pkg:composer/alibabacloud/vpc-20160428@7.5.2
+- pkg:composer/alibabacloud/vpc-20160428@7.6.0
