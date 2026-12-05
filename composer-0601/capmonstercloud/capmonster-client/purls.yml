@@ -7,3 +7,6 @@
 - pkg:composer/capmonstercloud/capmonster-client@v1.3.5
 - pkg:composer/capmonstercloud/capmonster-client@v2.0.0
 - pkg:composer/capmonstercloud/capmonster-client@v2.0.1
+- pkg:composer/capmonstercloud/capmonster-client@v2.1.0
+- pkg:composer/capmonstercloud/capmonster-client@v2.1.1
+- pkg:composer/capmonstercloud/capmonster-client@v2.1.2
