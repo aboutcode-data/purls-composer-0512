@@ -14,3 +14,5 @@
 - pkg:composer/braesident/dbmigration@1.0.7
 - pkg:composer/braesident/dbmigration@1.0.8
 - pkg:composer/braesident/dbmigration@1.0.9
+- pkg:composer/braesident/dbmigration@1.1.0
+- pkg:composer/braesident/dbmigration@1.2.0
