@@ -1,5 +1,6 @@
 - pkg:composer/bookingtime/app-wp-appointment@v6.0.1
 - pkg:composer/bookingtime/app-wp-appointment@v6.0.10
+- pkg:composer/bookingtime/app-wp-appointment@v6.0.11
 - pkg:composer/bookingtime/app-wp-appointment@v6.0.2
 - pkg:composer/bookingtime/app-wp-appointment@v6.0.3
 - pkg:composer/bookingtime/app-wp-appointment@v6.0.4
