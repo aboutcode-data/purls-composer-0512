@@ -8,6 +8,7 @@
 - pkg:composer/bitmotion/auth0@v13.0.11
 - pkg:composer/bitmotion/auth0@v13.0.12
 - pkg:composer/bitmotion/auth0@v13.0.13
+- pkg:composer/bitmotion/auth0@v13.0.14
 - pkg:composer/bitmotion/auth0@v13.0.2
 - pkg:composer/bitmotion/auth0@v13.0.3
 - pkg:composer/bitmotion/auth0@v13.0.4
@@ -18,6 +19,7 @@
 - pkg:composer/bitmotion/auth0@v13.0.9
 - pkg:composer/bitmotion/auth0@v14.0.0
 - pkg:composer/bitmotion/auth0@v14.0.1
+- pkg:composer/bitmotion/auth0@v14.0.10
 - pkg:composer/bitmotion/auth0@v14.0.2
 - pkg:composer/bitmotion/auth0@v14.0.3
 - pkg:composer/bitmotion/auth0@v14.0.4
@@ -64,8 +66,10 @@
 - pkg:composer/bitmotion/auth0@v5.1.5
 - pkg:composer/bitmotion/auth0@v5.1.6
 - pkg:composer/bitmotion/auth0@v5.1.7
+- pkg:composer/bitmotion/auth0@v5.1.8
 - pkg:composer/bitmotion/auth0@v5.2.0
 - pkg:composer/bitmotion/auth0@v5.2.1
 - pkg:composer/bitmotion/auth0@v5.2.2
 - pkg:composer/bitmotion/auth0@v5.2.3
 - pkg:composer/bitmotion/auth0@v5.2.4
+- pkg:composer/bitmotion/auth0@v5.2.5
