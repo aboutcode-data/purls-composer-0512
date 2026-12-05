@@ -51,6 +51,10 @@
 - pkg:composer/cakedc/users@16.0.3
 - pkg:composer/cakedc/users@16.0.4
 - pkg:composer/cakedc/users@16.0.5
+- pkg:composer/cakedc/users@16.1.0
+- pkg:composer/cakedc/users@17.0.0
+- pkg:composer/cakedc/users@17.1.0
+- pkg:composer/cakedc/users@17.1.1
 - pkg:composer/cakedc/users@2.0
 - pkg:composer/cakedc/users@2.1.0
 - pkg:composer/cakedc/users@2.1.1
