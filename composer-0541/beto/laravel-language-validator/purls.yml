@@ -8,3 +8,4 @@
 - pkg:composer/beto/laravel-language-validator@1.1.6
 - pkg:composer/beto/laravel-language-validator@1.1.7
 - pkg:composer/beto/laravel-language-validator@1.1.8
+- pkg:composer/beto/laravel-language-validator@2.0.0
