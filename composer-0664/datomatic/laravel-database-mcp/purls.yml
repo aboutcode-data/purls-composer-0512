@@ -5,3 +5,5 @@
 - pkg:composer/datomatic/laravel-database-mcp@v0.2.0
 - pkg:composer/datomatic/laravel-database-mcp@v1.0.0
 - pkg:composer/datomatic/laravel-database-mcp@v1.1.0
+- pkg:composer/datomatic/laravel-database-mcp@v1.2.0
+- pkg:composer/datomatic/laravel-database-mcp@v1.3.0
