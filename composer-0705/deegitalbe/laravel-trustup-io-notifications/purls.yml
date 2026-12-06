@@ -29,6 +29,9 @@
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications@1.0.21
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications@1.0.22
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications@1.0.23
+- pkg:composer/deegitalbe/laravel-trustup-io-notifications@1.0.24
+- pkg:composer/deegitalbe/laravel-trustup-io-notifications@1.0.25
+- pkg:composer/deegitalbe/laravel-trustup-io-notifications@1.0.26
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications@1.0.3
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications@1.0.4
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications@1.0.6
