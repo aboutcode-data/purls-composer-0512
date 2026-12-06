@@ -12,3 +12,4 @@
 - pkg:composer/bayfrontmedia/php-http-request@v3.1.1
 - pkg:composer/bayfrontmedia/php-http-request@v3.1.2
 - pkg:composer/bayfrontmedia/php-http-request@v4.0.0
+- pkg:composer/bayfrontmedia/php-http-request@v4.0.1
