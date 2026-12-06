@@ -69,3 +69,5 @@
 - pkg:composer/dcarbone/php-fhir@v4.2.1
 - pkg:composer/dcarbone/php-fhir@v4.2.2
 - pkg:composer/dcarbone/php-fhir@v4.2.3
+- pkg:composer/dcarbone/php-fhir@v4.3.0
+- pkg:composer/dcarbone/php-fhir@v4.3.1
