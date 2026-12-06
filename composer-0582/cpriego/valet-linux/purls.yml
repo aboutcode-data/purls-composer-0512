@@ -94,3 +94,4 @@
 - pkg:composer/cpriego/valet-linux@v2.4.3
 - pkg:composer/cpriego/valet-linux@v2.4.4
 - pkg:composer/cpriego/valet-linux@v2.4.5
+- pkg:composer/cpriego/valet-linux@v3.0.0
