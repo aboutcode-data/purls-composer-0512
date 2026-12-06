@@ -8,6 +8,8 @@
 - pkg:composer/der-spiegel/ww-elvis-client@v11.1.0
 - pkg:composer/der-spiegel/ww-elvis-client@v11.1.1
 - pkg:composer/der-spiegel/ww-elvis-client@v11.2.0
+- pkg:composer/der-spiegel/ww-elvis-client@v12.0.0
+- pkg:composer/der-spiegel/ww-elvis-client@v12.0.1
 - pkg:composer/der-spiegel/ww-elvis-client@v2.0.0
 - pkg:composer/der-spiegel/ww-elvis-client@v2.1.0
 - pkg:composer/der-spiegel/ww-elvis-client@v2.2.0
