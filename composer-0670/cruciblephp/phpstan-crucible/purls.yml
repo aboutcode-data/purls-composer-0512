@@ -1,1 +1,2 @@
 - pkg:composer/cruciblephp/phpstan-crucible@v1.0.0
+- pkg:composer/cruciblephp/phpstan-crucible@v1.0.1
