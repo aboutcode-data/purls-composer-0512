@@ -30,7 +30,10 @@
 - pkg:composer/dashed/dashed-ecommerce-veloyd@v4.17.0
 - pkg:composer/dashed/dashed-ecommerce-veloyd@v4.18.0
 - pkg:composer/dashed/dashed-ecommerce-veloyd@v4.19.0
+- pkg:composer/dashed/dashed-ecommerce-veloyd@v4.19.1
 - pkg:composer/dashed/dashed-ecommerce-veloyd@v4.2.0
+- pkg:composer/dashed/dashed-ecommerce-veloyd@v4.20.0
+- pkg:composer/dashed/dashed-ecommerce-veloyd@v4.20.1
 - pkg:composer/dashed/dashed-ecommerce-veloyd@v4.3.0
 - pkg:composer/dashed/dashed-ecommerce-veloyd@v4.4.0
 - pkg:composer/dashed/dashed-ecommerce-veloyd@v4.4.1
