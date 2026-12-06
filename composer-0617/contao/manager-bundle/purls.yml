@@ -466,3 +466,4 @@
 - pkg:composer/contao/manager-bundle@6.0.4
 - pkg:composer/contao/manager-bundle@6.0.5
 - pkg:composer/contao/manager-bundle@6.0.6
+- pkg:composer/contao/manager-bundle@6.0.7
