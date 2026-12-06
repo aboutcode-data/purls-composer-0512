@@ -13,6 +13,10 @@
 - pkg:composer/danilovl/log-viewer-bundle@v0.0.20
 - pkg:composer/danilovl/log-viewer-bundle@v0.0.21
 - pkg:composer/danilovl/log-viewer-bundle@v0.0.22
+- pkg:composer/danilovl/log-viewer-bundle@v0.0.23
+- pkg:composer/danilovl/log-viewer-bundle@v0.0.24
+- pkg:composer/danilovl/log-viewer-bundle@v0.0.25
+- pkg:composer/danilovl/log-viewer-bundle@v0.0.26
 - pkg:composer/danilovl/log-viewer-bundle@v0.0.3
 - pkg:composer/danilovl/log-viewer-bundle@v0.0.4
 - pkg:composer/danilovl/log-viewer-bundle@v0.0.5
@@ -20,3 +24,4 @@
 - pkg:composer/danilovl/log-viewer-bundle@v0.0.7
 - pkg:composer/danilovl/log-viewer-bundle@v0.0.8
 - pkg:composer/danilovl/log-viewer-bundle@v0.0.9
+- pkg:composer/danilovl/log-viewer-bundle@v0.1.0
