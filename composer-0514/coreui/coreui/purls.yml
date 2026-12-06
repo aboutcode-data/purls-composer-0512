@@ -76,6 +76,7 @@
 - pkg:composer/coreui/coreui@v5.1.0
 - pkg:composer/coreui/coreui@v5.1.1
 - pkg:composer/coreui/coreui@v5.1.2
+- pkg:composer/coreui/coreui@v5.10.0
 - pkg:composer/coreui/coreui@v5.2.0
 - pkg:composer/coreui/coreui@v5.3.0
 - pkg:composer/coreui/coreui@v5.3.1
