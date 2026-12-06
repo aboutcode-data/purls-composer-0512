@@ -1,4 +1,5 @@
 - pkg:composer/dcodegroup/xero-integration@0.0.6
+- pkg:composer/dcodegroup/xero-integration@V0.0.19
 - pkg:composer/dcodegroup/xero-integration@v0.0.10
 - pkg:composer/dcodegroup/xero-integration@v0.0.11
 - pkg:composer/dcodegroup/xero-integration@v0.0.12
@@ -6,6 +7,8 @@
 - pkg:composer/dcodegroup/xero-integration@v0.0.14
 - pkg:composer/dcodegroup/xero-integration@v0.0.15
 - pkg:composer/dcodegroup/xero-integration@v0.0.16
+- pkg:composer/dcodegroup/xero-integration@v0.0.17
+- pkg:composer/dcodegroup/xero-integration@v0.0.18
 - pkg:composer/dcodegroup/xero-integration@v0.0.2
 - pkg:composer/dcodegroup/xero-integration@v0.0.3
 - pkg:composer/dcodegroup/xero-integration@v0.0.4
