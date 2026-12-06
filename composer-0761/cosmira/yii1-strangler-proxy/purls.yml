@@ -31,4 +31,14 @@
 - pkg:composer/cosmira/yii1-strangler-proxy@8.2.0
 - pkg:composer/cosmira/yii1-strangler-proxy@8.3.0
 - pkg:composer/cosmira/yii1-strangler-proxy@8.4.0
+- pkg:composer/cosmira/yii1-strangler-proxy@9.0.0
+- pkg:composer/cosmira/yii1-strangler-proxy@9.1.0
+- pkg:composer/cosmira/yii1-strangler-proxy@9.2.0
+- pkg:composer/cosmira/yii1-strangler-proxy@9.3.0
+- pkg:composer/cosmira/yii1-strangler-proxy@9.4.0
+- pkg:composer/cosmira/yii1-strangler-proxy@9.5.0
+- pkg:composer/cosmira/yii1-strangler-proxy@9.6.0
+- pkg:composer/cosmira/yii1-strangler-proxy@9.6.1
+- pkg:composer/cosmira/yii1-strangler-proxy@9.6.2
+- pkg:composer/cosmira/yii1-strangler-proxy@9.7.0
 - pkg:composer/cosmira/yii1-strangler-proxy@v0.1.0
