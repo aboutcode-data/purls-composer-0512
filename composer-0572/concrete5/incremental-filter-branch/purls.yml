@@ -1,3 +1,9 @@
 - pkg:composer/concrete5/incremental-filter-branch@1.0.0
 - pkg:composer/concrete5/incremental-filter-branch@1.0.1
 - pkg:composer/concrete5/incremental-filter-branch@1.0.2
+- pkg:composer/concrete5/incremental-filter-branch@1.0.3
+- pkg:composer/concrete5/incremental-filter-branch@2.0.0
+- pkg:composer/concrete5/incremental-filter-branch@2.1.0
+- pkg:composer/concrete5/incremental-filter-branch@2.2.0
+- pkg:composer/concrete5/incremental-filter-branch@2.2.1
+- pkg:composer/concrete5/incremental-filter-branch@2.2.2
