@@ -5,3 +5,5 @@
 - pkg:composer/dotkernel/dot-router@1.0.4
 - pkg:composer/dotkernel/dot-router@1.0.5
 - pkg:composer/dotkernel/dot-router@1.1.0
+- pkg:composer/dotkernel/dot-router@1.2.0
+- pkg:composer/dotkernel/dot-router@2.0.0

@@ -6,6 +6,7 @@
 - pkg:composer/dotkernel/dot-helpers@2.0.0
 - pkg:composer/dotkernel/dot-helpers@3.0.1
 - pkg:composer/dotkernel/dot-helpers@3.1.0
+- pkg:composer/dotkernel/dot-helpers@3.10.0
 - pkg:composer/dotkernel/dot-helpers@3.2.0
 - pkg:composer/dotkernel/dot-helpers@3.3.0
 - pkg:composer/dotkernel/dot-helpers@3.4.0
@@ -19,4 +20,5 @@
 - pkg:composer/dotkernel/dot-helpers@3.7.1
 - pkg:composer/dotkernel/dot-helpers@3.8.0
 - pkg:composer/dotkernel/dot-helpers@3.9.0
+- pkg:composer/dotkernel/dot-helpers@4.0.0
 - pkg:composer/dotkernel/dot-helpers@v3.0.0
