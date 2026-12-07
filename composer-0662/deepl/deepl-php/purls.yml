@@ -33,3 +33,4 @@
 - pkg:composer/deepl/deepl-php@v1.8.0
 - pkg:composer/deepl/deepl-php@v1.9.0
 - pkg:composer/deepl/deepl-php@v2.0.0
+- pkg:composer/deepl/deepl-php@v2.1.0
