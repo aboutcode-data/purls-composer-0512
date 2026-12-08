@@ -8,3 +8,4 @@
 - pkg:composer/egroupware/compress@2.2.2
 - pkg:composer/egroupware/compress@2.2.3
 - pkg:composer/egroupware/compress@2.3.0
+- pkg:composer/egroupware/compress@2.4.0
