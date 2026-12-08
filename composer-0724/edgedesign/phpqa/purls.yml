@@ -36,6 +36,7 @@
 - pkg:composer/edgedesign/phpqa@v1.27.0
 - pkg:composer/edgedesign/phpqa@v1.27.1
 - pkg:composer/edgedesign/phpqa@v1.27.2
+- pkg:composer/edgedesign/phpqa@v1.28.0
 - pkg:composer/edgedesign/phpqa@v1.3.0
 - pkg:composer/edgedesign/phpqa@v1.4.0
 - pkg:composer/edgedesign/phpqa@v1.5.0
