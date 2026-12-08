@@ -1,1 +1,3 @@
+- pkg:composer/ecuafact/sdk@1.1.0
 - pkg:composer/ecuafact/sdk@v1.0.0
+- pkg:composer/ecuafact/sdk@v1.0.1
