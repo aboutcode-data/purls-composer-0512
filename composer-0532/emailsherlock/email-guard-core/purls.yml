@@ -5,3 +5,4 @@
 - pkg:composer/emailsherlock/email-guard-core@v0.3.0
 - pkg:composer/emailsherlock/email-guard-core@v0.4.0
 - pkg:composer/emailsherlock/email-guard-core@v0.4.1
+- pkg:composer/emailsherlock/email-guard-core@v0.4.2
