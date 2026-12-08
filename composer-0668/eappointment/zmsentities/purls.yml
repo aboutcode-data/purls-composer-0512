@@ -89,3 +89,5 @@
 - pkg:composer/eappointment/zmsentities@3.0.0
 - pkg:composer/eappointment/zmsentities@3.0.1
 - pkg:composer/eappointment/zmsentities@3.1.0
+- pkg:composer/eappointment/zmsentities@3.2.0
+- pkg:composer/eappointment/zmsentities@3.2.1
