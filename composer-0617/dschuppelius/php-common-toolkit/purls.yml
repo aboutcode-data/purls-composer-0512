@@ -241,6 +241,12 @@
 - pkg:composer/dschuppelius/php-common-toolkit@v2.17.0
 - pkg:composer/dschuppelius/php-common-toolkit@v2.17.1
 - pkg:composer/dschuppelius/php-common-toolkit@v2.18.0
+- pkg:composer/dschuppelius/php-common-toolkit@v2.18.1
+- pkg:composer/dschuppelius/php-common-toolkit@v2.18.2
+- pkg:composer/dschuppelius/php-common-toolkit@v2.18.3
+- pkg:composer/dschuppelius/php-common-toolkit@v2.19.0
+- pkg:composer/dschuppelius/php-common-toolkit@v2.19.1
+- pkg:composer/dschuppelius/php-common-toolkit@v2.19.1.1
 - pkg:composer/dschuppelius/php-common-toolkit@v2.2.0
 - pkg:composer/dschuppelius/php-common-toolkit@v2.2.1
 - pkg:composer/dschuppelius/php-common-toolkit@v2.3.0
