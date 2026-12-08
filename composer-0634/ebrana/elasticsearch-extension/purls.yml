@@ -1,3 +1,4 @@
 - pkg:composer/ebrana/elasticsearch-extension@v1.0.0
 - pkg:composer/ebrana/elasticsearch-extension@v1.1.0
 - pkg:composer/ebrana/elasticsearch-extension@v1.2.1
+- pkg:composer/ebrana/elasticsearch-extension@v1.3.0
