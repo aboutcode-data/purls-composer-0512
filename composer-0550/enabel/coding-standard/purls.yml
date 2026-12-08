@@ -5,3 +5,5 @@
 - pkg:composer/enabel/coding-standard@v1.2.1
 - pkg:composer/enabel/coding-standard@v1.3.0
 - pkg:composer/enabel/coding-standard@v1.4.0
+- pkg:composer/enabel/coding-standard@v1.4.1
+- pkg:composer/enabel/coding-standard@v2.0.0
