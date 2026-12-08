@@ -17,3 +17,4 @@
 - pkg:composer/errly/laravel-errly@v1.2.1
 - pkg:composer/errly/laravel-errly@v1.2.2
 - pkg:composer/errly/laravel-errly@v2.0.0
+- pkg:composer/errly/laravel-errly@v2.1.0
