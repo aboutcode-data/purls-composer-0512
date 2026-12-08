@@ -25,3 +25,4 @@
 - pkg:composer/ecommit/crud-bundle@v2.5.5
 - pkg:composer/ecommit/crud-bundle@v2.6.0
 - pkg:composer/ecommit/crud-bundle@v3.0.0-BETA1
+- pkg:composer/ecommit/crud-bundle@v3.0.0-BETA2
