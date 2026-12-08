@@ -10,3 +10,4 @@
 - pkg:composer/centivadev/filament-google-workspace-auth@v1.2.0
 - pkg:composer/centivadev/filament-google-workspace-auth@v1.2.1
 - pkg:composer/centivadev/filament-google-workspace-auth@v2.0.0
+- pkg:composer/centivadev/filament-google-workspace-auth@v2.0.1
