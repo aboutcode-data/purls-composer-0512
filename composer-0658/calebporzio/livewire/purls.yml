@@ -278,6 +278,7 @@
 - pkg:composer/calebporzio/livewire@v3.8.11
 - pkg:composer/calebporzio/livewire@v3.8.12
 - pkg:composer/calebporzio/livewire@v3.8.13
+- pkg:composer/calebporzio/livewire@v3.8.14
 - pkg:composer/calebporzio/livewire@v3.8.2
 - pkg:composer/calebporzio/livewire@v3.8.3
 - pkg:composer/calebporzio/livewire@v3.8.4
@@ -317,6 +318,7 @@
 - pkg:composer/calebporzio/livewire@v4.4.1
 - pkg:composer/calebporzio/livewire@v4.4.10
 - pkg:composer/calebporzio/livewire@v4.4.11
+- pkg:composer/calebporzio/livewire@v4.4.12
 - pkg:composer/calebporzio/livewire@v4.4.2
 - pkg:composer/calebporzio/livewire@v4.4.3
 - pkg:composer/calebporzio/livewire@v4.4.4
