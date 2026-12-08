@@ -346,9 +346,12 @@
 - pkg:composer/eonx-com/easy-http-client@6.26.1
 - pkg:composer/eonx-com/easy-http-client@6.27.0
 - pkg:composer/eonx-com/easy-http-client@6.28.0
+- pkg:composer/eonx-com/easy-http-client@6.28.1
+- pkg:composer/eonx-com/easy-http-client@6.29.0
 - pkg:composer/eonx-com/easy-http-client@6.3.0
 - pkg:composer/eonx-com/easy-http-client@6.3.1
 - pkg:composer/eonx-com/easy-http-client@6.3.2
+- pkg:composer/eonx-com/easy-http-client@6.30.0
 - pkg:composer/eonx-com/easy-http-client@6.4.0
 - pkg:composer/eonx-com/easy-http-client@6.4.1
 - pkg:composer/eonx-com/easy-http-client@6.4.2
@@ -360,5 +363,6 @@
 - pkg:composer/eonx-com/easy-http-client@6.7.0
 - pkg:composer/eonx-com/easy-http-client@6.8.0
 - pkg:composer/eonx-com/easy-http-client@6.9.0
+- pkg:composer/eonx-com/easy-http-client@7.0.0
 - pkg:composer/eonx-com/easy-http-client@7.0.0-alpha.1
 - pkg:composer/eonx-com/easy-http-client@7.0.0-alpha.2
