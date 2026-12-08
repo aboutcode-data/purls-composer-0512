@@ -32,3 +32,5 @@
 - pkg:composer/eduplex-api/cake-api-assessment@0.2.8
 - pkg:composer/eduplex-api/cake-api-assessment@0.2.9
 - pkg:composer/eduplex-api/cake-api-assessment@0.3.0
+- pkg:composer/eduplex-api/cake-api-assessment@0.3.1
+- pkg:composer/eduplex-api/cake-api-assessment@0.3.2
