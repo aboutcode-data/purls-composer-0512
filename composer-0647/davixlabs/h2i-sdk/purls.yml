@@ -2,3 +2,6 @@
 - pkg:composer/davixlabs/h2i-sdk@1.2.1
 - pkg:composer/davixlabs/h2i-sdk@1.3.0
 - pkg:composer/davixlabs/h2i-sdk@1.4.0
+- pkg:composer/davixlabs/h2i-sdk@1.4.1
+- pkg:composer/davixlabs/h2i-sdk@1.4.2
+- pkg:composer/davixlabs/h2i-sdk@1.4.3
