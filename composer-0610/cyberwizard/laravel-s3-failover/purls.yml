@@ -1,0 +1,4 @@
+- pkg:composer/cyberwizard/laravel-s3-failover@v1.0.0
+- pkg:composer/cyberwizard/laravel-s3-failover@v1.0.1
+- pkg:composer/cyberwizard/laravel-s3-failover@v1.1.0
+- pkg:composer/cyberwizard/laravel-s3-failover@v1.1.1
