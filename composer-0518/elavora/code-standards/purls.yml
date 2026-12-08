@@ -5,3 +5,5 @@
 - pkg:composer/elavora/code-standards@1.1.1-beta.3
 - pkg:composer/elavora/code-standards@1.2.0
 - pkg:composer/elavora/code-standards@2.0.0
+- pkg:composer/elavora/code-standards@2.0.1-beta.1
+- pkg:composer/elavora/code-standards@2.0.1-beta.2

@@ -5,5 +5,12 @@
 - pkg:composer/elavora/api-queue-redis@3.0.0
 - pkg:composer/elavora/api-queue-redis@3.0.1
 - pkg:composer/elavora/api-queue-redis@3.0.2
+- pkg:composer/elavora/api-queue-redis@3.1.0
+- pkg:composer/elavora/api-queue-redis@3.1.0-beta.1
+- pkg:composer/elavora/api-queue-redis@3.1.1
+- pkg:composer/elavora/api-queue-redis@3.1.2
+- pkg:composer/elavora/api-queue-redis@3.1.3
+- pkg:composer/elavora/api-queue-redis@3.1.4
+- pkg:composer/elavora/api-queue-redis@3.1.5
 - pkg:composer/elavora/api-queue-redis@v0.1.1
 - pkg:composer/elavora/api-queue-redis@v0.2.0
