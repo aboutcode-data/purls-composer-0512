@@ -43,3 +43,4 @@
 - pkg:composer/fintecture/payment@3.6.0
 - pkg:composer/fintecture/payment@3.6.1
 - pkg:composer/fintecture/payment@3.6.2
+- pkg:composer/fintecture/payment@3.7.1
