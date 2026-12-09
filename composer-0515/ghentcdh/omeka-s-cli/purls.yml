@@ -22,6 +22,9 @@
 - pkg:composer/ghentcdh/omeka-s-cli@0.2.0
 - pkg:composer/ghentcdh/omeka-s-cli@0.2.1
 - pkg:composer/ghentcdh/omeka-s-cli@0.20.0
+- pkg:composer/ghentcdh/omeka-s-cli@0.21.0
+- pkg:composer/ghentcdh/omeka-s-cli@0.22.0-rc.0
+- pkg:composer/ghentcdh/omeka-s-cli@0.22.0-rc.1
 - pkg:composer/ghentcdh/omeka-s-cli@0.3.0
 - pkg:composer/ghentcdh/omeka-s-cli@0.3.5
 - pkg:composer/ghentcdh/omeka-s-cli@0.4.0
