@@ -14,8 +14,12 @@
 - pkg:composer/getherbie/herbie@v1.0.1
 - pkg:composer/getherbie/herbie@v1.1.0
 - pkg:composer/getherbie/herbie@v2.0.0
-- pkg:composer/getherbie/herbie@v2.0.0-RC1
 - pkg:composer/getherbie/herbie@v2.1.0
 - pkg:composer/getherbie/herbie@v2.2.0
 - pkg:composer/getherbie/herbie@v3.0.0
 - pkg:composer/getherbie/herbie@v3.0.1
+- pkg:composer/getherbie/herbie@v3.1.0
+- pkg:composer/getherbie/herbie@v3.2.0
+- pkg:composer/getherbie/herbie@v3.2.1
+- pkg:composer/getherbie/herbie@v3.3.0
+- pkg:composer/getherbie/herbie@v3.4.0

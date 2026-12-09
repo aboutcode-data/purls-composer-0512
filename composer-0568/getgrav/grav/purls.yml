@@ -285,6 +285,7 @@
 - pkg:composer/getgrav/grav@1.7.53.1
 - pkg:composer/getgrav/grav@1.7.53.10
 - pkg:composer/getgrav/grav@1.7.53.11
+- pkg:composer/getgrav/grav@1.7.53.12
 - pkg:composer/getgrav/grav@1.7.53.2
 - pkg:composer/getgrav/grav@1.7.53.3
 - pkg:composer/getgrav/grav@1.7.53.4
@@ -408,7 +409,16 @@
 - pkg:composer/getgrav/grav@2.2.30
 - pkg:composer/getgrav/grav@2.2.31
 - pkg:composer/getgrav/grav@2.2.32
+- pkg:composer/getgrav/grav@2.2.33
+- pkg:composer/getgrav/grav@2.2.34
+- pkg:composer/getgrav/grav@2.2.35
+- pkg:composer/getgrav/grav@2.2.36
+- pkg:composer/getgrav/grav@2.2.37
+- pkg:composer/getgrav/grav@2.2.38
+- pkg:composer/getgrav/grav@2.2.39
 - pkg:composer/getgrav/grav@2.2.4
+- pkg:composer/getgrav/grav@2.2.40
+- pkg:composer/getgrav/grav@2.2.41
 - pkg:composer/getgrav/grav@2.2.5
 - pkg:composer/getgrav/grav@2.2.6
 - pkg:composer/getgrav/grav@2.2.7
