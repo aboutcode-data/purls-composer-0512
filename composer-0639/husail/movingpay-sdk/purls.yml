@@ -16,3 +16,8 @@
 - pkg:composer/husail/movingpay-sdk@v1.7.0-alpha
 - pkg:composer/husail/movingpay-sdk@v1.7.1-alpha
 - pkg:composer/husail/movingpay-sdk@v1.7.2-alpha
+- pkg:composer/husail/movingpay-sdk@v2.0.0-alpha
+- pkg:composer/husail/movingpay-sdk@v2.0.1-alpha
+- pkg:composer/husail/movingpay-sdk@v2.1.0-alpha
+- pkg:composer/husail/movingpay-sdk@v2.2.0-alpha
+- pkg:composer/husail/movingpay-sdk@v2.2.1-alpha
