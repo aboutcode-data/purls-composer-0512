@@ -2,5 +2,9 @@
 - pkg:composer/gosuccess/enhance-api@3.1.0
 - pkg:composer/gosuccess/enhance-api@3.2.0
 - pkg:composer/gosuccess/enhance-api@3.3.0
+- pkg:composer/gosuccess/enhance-api@3.4.0
+- pkg:composer/gosuccess/enhance-api@3.4.1
+- pkg:composer/gosuccess/enhance-api@3.5.0
+- pkg:composer/gosuccess/enhance-api@3.5.1
 - pkg:composer/gosuccess/enhance-api@v1.0.0
 - pkg:composer/gosuccess/enhance-api@v2.0.0

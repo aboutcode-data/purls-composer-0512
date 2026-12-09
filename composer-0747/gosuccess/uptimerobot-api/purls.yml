@@ -8,3 +8,7 @@
 - pkg:composer/gosuccess/uptimerobot-api@0.6.0
 - pkg:composer/gosuccess/uptimerobot-api@0.7.0
 - pkg:composer/gosuccess/uptimerobot-api@0.8.0
+- pkg:composer/gosuccess/uptimerobot-api@0.8.1
+- pkg:composer/gosuccess/uptimerobot-api@0.8.2
+- pkg:composer/gosuccess/uptimerobot-api@0.8.3
+- pkg:composer/gosuccess/uptimerobot-api@0.8.4
