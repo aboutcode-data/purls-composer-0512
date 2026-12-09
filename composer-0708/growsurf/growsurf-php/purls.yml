@@ -33,6 +33,8 @@
 - pkg:composer/growsurf/growsurf-php@v1.22.0
 - pkg:composer/growsurf/growsurf-php@v1.23.0
 - pkg:composer/growsurf/growsurf-php@v1.24.0
+- pkg:composer/growsurf/growsurf-php@v1.24.1
+- pkg:composer/growsurf/growsurf-php@v1.25.0
 - pkg:composer/growsurf/growsurf-php@v1.3.0
 - pkg:composer/growsurf/growsurf-php@v1.4.0
 - pkg:composer/growsurf/growsurf-php@v1.5.0

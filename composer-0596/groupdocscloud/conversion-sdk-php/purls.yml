@@ -36,5 +36,6 @@
 - pkg:composer/groupdocscloud/conversion-sdk-php@25.6
 - pkg:composer/groupdocscloud/conversion-sdk-php@25.8
 - pkg:composer/groupdocscloud/conversion-sdk-php@25.9
+- pkg:composer/groupdocscloud/conversion-sdk-php@26.12
 - pkg:composer/groupdocscloud/conversion-sdk-php@26.4
 - pkg:composer/groupdocscloud/conversion-sdk-php@26.8
