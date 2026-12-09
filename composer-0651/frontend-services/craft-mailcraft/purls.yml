@@ -25,3 +25,5 @@
 - pkg:composer/frontend-services/craft-mailcraft@1.8.2.1
 - pkg:composer/frontend-services/craft-mailcraft@1.8.3
 - pkg:composer/frontend-services/craft-mailcraft@1.8.4
+- pkg:composer/frontend-services/craft-mailcraft@1.8.5
+- pkg:composer/frontend-services/craft-mailcraft@1.8.6
