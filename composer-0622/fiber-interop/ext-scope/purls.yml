@@ -10,3 +10,4 @@
 - pkg:composer/fiber-interop/ext-scope@v0.6.0
 - pkg:composer/fiber-interop/ext-scope@v0.6.0-RC1
 - pkg:composer/fiber-interop/ext-scope@v0.6.1
+- pkg:composer/fiber-interop/ext-scope@v0.6.2
