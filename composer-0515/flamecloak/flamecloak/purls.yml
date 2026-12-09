@@ -1,3 +1,5 @@
 - pkg:composer/flamecloak/flamecloak@v0.1.0
 - pkg:composer/flamecloak/flamecloak@v0.2.0
 - pkg:composer/flamecloak/flamecloak@v0.5.0
+- pkg:composer/flamecloak/flamecloak@v0.6.0
+- pkg:composer/flamecloak/flamecloak@v0.7.0
