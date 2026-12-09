@@ -12,3 +12,6 @@
 - pkg:composer/extcode/cart-paypal@v4.0.1
 - pkg:composer/extcode/cart-paypal@v4.0.2
 - pkg:composer/extcode/cart-paypal@v5.0.0
+- pkg:composer/extcode/cart-paypal@v8.0.0
+- pkg:composer/extcode/cart-paypal@v9.0.0
+- pkg:composer/extcode/cart-paypal@v9.1.0
