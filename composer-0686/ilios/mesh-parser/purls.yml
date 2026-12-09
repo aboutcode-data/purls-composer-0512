@@ -4,3 +4,4 @@
 - pkg:composer/ilios/mesh-parser@v3.0.0
 - pkg:composer/ilios/mesh-parser@v4.0.0
 - pkg:composer/ilios/mesh-parser@v5.0.0
+- pkg:composer/ilios/mesh-parser@v6.0.0
