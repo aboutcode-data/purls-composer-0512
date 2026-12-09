@@ -19,3 +19,5 @@
 - pkg:composer/infrangible/m2-catalog-product-price-calculation@3.3.0
 - pkg:composer/infrangible/m2-catalog-product-price-calculation@3.3.1
 - pkg:composer/infrangible/m2-catalog-product-price-calculation@4.0.0
+- pkg:composer/infrangible/m2-catalog-product-price-calculation@4.0.1
+- pkg:composer/infrangible/m2-catalog-product-price-calculation@4.0.2
