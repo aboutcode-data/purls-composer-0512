@@ -8,3 +8,5 @@
 - pkg:composer/grafite/query-cache@v1.4.0
 - pkg:composer/grafite/query-cache@v1.5.0
 - pkg:composer/grafite/query-cache@v1.6.0
+- pkg:composer/grafite/query-cache@v1.7.0
+- pkg:composer/grafite/query-cache@v2.0.0
