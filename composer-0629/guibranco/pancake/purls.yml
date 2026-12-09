@@ -191,6 +191,13 @@
 - pkg:composer/guibranco/pancake@v1.12.0
 - pkg:composer/guibranco/pancake@v1.12.1
 - pkg:composer/guibranco/pancake@v1.12.2
+- pkg:composer/guibranco/pancake@v1.12.3
+- pkg:composer/guibranco/pancake@v1.13.0
+- pkg:composer/guibranco/pancake@v1.13.1
+- pkg:composer/guibranco/pancake@v1.13.2
+- pkg:composer/guibranco/pancake@v1.13.3
+- pkg:composer/guibranco/pancake@v1.13.4
+- pkg:composer/guibranco/pancake@v1.13.5
 - pkg:composer/guibranco/pancake@v1.2.0
 - pkg:composer/guibranco/pancake@v1.2.1
 - pkg:composer/guibranco/pancake@v1.2.10
