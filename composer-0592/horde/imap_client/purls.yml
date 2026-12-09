@@ -117,3 +117,4 @@
 - pkg:composer/horde/imap_client@v3.3.1
 - pkg:composer/horde/imap_client@v3.3.2
 - pkg:composer/horde/imap_client@v3.3.3
+- pkg:composer/horde/imap_client@v3.3.4
