@@ -111,3 +111,5 @@
 - pkg:composer/fof/byobu@2.0.0-rc.1
 - pkg:composer/fof/byobu@2.0.1
 - pkg:composer/fof/byobu@2.0.2
+- pkg:composer/fof/byobu@2.0.3
+- pkg:composer/fof/byobu@2.1.0
