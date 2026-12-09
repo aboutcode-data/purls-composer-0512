@@ -1,3 +1,5 @@
 - pkg:composer/hudhaifas/silverstripe-librarian@1.0
 - pkg:composer/hudhaifas/silverstripe-librarian@1.1
 - pkg:composer/hudhaifas/silverstripe-librarian@2.0
+- pkg:composer/hudhaifas/silverstripe-librarian@6.0.0
+- pkg:composer/hudhaifas/silverstripe-librarian@6.0.1
