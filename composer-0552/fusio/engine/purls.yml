@@ -110,6 +110,7 @@
 - pkg:composer/fusio/engine@v6.11.1
 - pkg:composer/fusio/engine@v6.11.2
 - pkg:composer/fusio/engine@v6.11.3
+- pkg:composer/fusio/engine@v6.11.4
 - pkg:composer/fusio/engine@v6.2.0
 - pkg:composer/fusio/engine@v6.2.1
 - pkg:composer/fusio/engine@v6.2.2
