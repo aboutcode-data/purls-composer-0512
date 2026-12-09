@@ -1,4 +1,9 @@
 - pkg:composer/heavymetalavo/craft-aialttext@1.0.0
+- pkg:composer/heavymetalavo/craft-aialttext@5.5.0
+- pkg:composer/heavymetalavo/craft-aialttext@5.5.1
+- pkg:composer/heavymetalavo/craft-aialttext@5.5.2
+- pkg:composer/heavymetalavo/craft-aialttext@6.0.0-beta.1
+- pkg:composer/heavymetalavo/craft-aialttext@6.0.0-beta.2
 - pkg:composer/heavymetalavo/craft-aialttext@v1.0.2
 - pkg:composer/heavymetalavo/craft-aialttext@v1.0.3
 - pkg:composer/heavymetalavo/craft-aialttext@v1.0.4
