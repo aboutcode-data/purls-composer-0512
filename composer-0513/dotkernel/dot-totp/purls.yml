@@ -4,3 +4,4 @@
 - pkg:composer/dotkernel/dot-totp@0.4
 - pkg:composer/dotkernel/dot-totp@0.5
 - pkg:composer/dotkernel/dot-totp@1.0.0
+- pkg:composer/dotkernel/dot-totp@1.1.0
