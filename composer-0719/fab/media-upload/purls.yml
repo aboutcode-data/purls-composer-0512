@@ -14,3 +14,5 @@
 - pkg:composer/fab/media-upload@4.0.0
 - pkg:composer/fab/media-upload@4.1.0
 - pkg:composer/fab/media-upload@4.1.1
+- pkg:composer/fab/media-upload@4.1.2
+- pkg:composer/fab/media-upload@4.1.3
