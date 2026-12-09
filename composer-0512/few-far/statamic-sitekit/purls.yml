@@ -32,3 +32,7 @@
 - pkg:composer/few-far/statamic-sitekit@1.0.5
 - pkg:composer/few-far/statamic-sitekit@1.0.6
 - pkg:composer/few-far/statamic-sitekit@1.0.9
+- pkg:composer/few-far/statamic-sitekit@1.1.1
+- pkg:composer/few-far/statamic-sitekit@1.2.0
+- pkg:composer/few-far/statamic-sitekit@1.2.1
+- pkg:composer/few-far/statamic-sitekit@1.2.4

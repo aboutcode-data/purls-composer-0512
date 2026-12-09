@@ -13,3 +13,5 @@
 - pkg:composer/fewedev/base@2.3.0
 - pkg:composer/fewedev/base@2.4.0
 - pkg:composer/fewedev/base@2.4.1
+- pkg:composer/fewedev/base@2.4.2
+- pkg:composer/fewedev/base@2.4.3
