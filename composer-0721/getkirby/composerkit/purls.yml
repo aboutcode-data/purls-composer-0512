@@ -2,7 +2,10 @@
 - pkg:composer/getkirby/composerkit@2.0.0
 - pkg:composer/getkirby/composerkit@3.0.0
 - pkg:composer/getkirby/composerkit@3.1.0
+- pkg:composer/getkirby/composerkit@6.0.0
 - pkg:composer/getkirby/composerkit@6.0.0-beta.1
 - pkg:composer/getkirby/composerkit@6.0.0-beta.2
 - pkg:composer/getkirby/composerkit@6.0.0-beta.3
 - pkg:composer/getkirby/composerkit@6.0.0-beta.4
+- pkg:composer/getkirby/composerkit@6.0.1
+- pkg:composer/getkirby/composerkit@6.0.2
