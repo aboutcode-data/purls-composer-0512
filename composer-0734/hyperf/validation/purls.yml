@@ -108,3 +108,4 @@
 - pkg:composer/hyperf/validation@v3.2.4
 - pkg:composer/hyperf/validation@v3.2.5
 - pkg:composer/hyperf/validation@v3.2.6
+- pkg:composer/hyperf/validation@v3.2.7
