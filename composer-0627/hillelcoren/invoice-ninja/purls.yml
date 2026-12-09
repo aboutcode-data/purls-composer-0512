@@ -580,10 +580,14 @@
 - pkg:composer/hillelcoren/invoice-ninja@v5.13.51
 - pkg:composer/hillelcoren/invoice-ninja@v5.13.52
 - pkg:composer/hillelcoren/invoice-ninja@v5.13.53
+- pkg:composer/hillelcoren/invoice-ninja@v5.13.54
+- pkg:composer/hillelcoren/invoice-ninja@v5.13.55
+- pkg:composer/hillelcoren/invoice-ninja@v5.13.56
 - pkg:composer/hillelcoren/invoice-ninja@v5.13.6
 - pkg:composer/hillelcoren/invoice-ninja@v5.13.7
 - pkg:composer/hillelcoren/invoice-ninja@v5.13.8
 - pkg:composer/hillelcoren/invoice-ninja@v5.13.9
+- pkg:composer/hillelcoren/invoice-ninja@v5.14.0
 - pkg:composer/hillelcoren/invoice-ninja@v5.2.0
 - pkg:composer/hillelcoren/invoice-ninja@v5.2.1
 - pkg:composer/hillelcoren/invoice-ninja@v5.2.10
