@@ -1,2 +1,3 @@
 - pkg:composer/gemvc/connection-contracts@1.0.0
 - pkg:composer/gemvc/connection-contracts@1.0.1
+- pkg:composer/gemvc/connection-contracts@2.0.0
