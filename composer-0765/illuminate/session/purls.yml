@@ -334,6 +334,9 @@
 - pkg:composer/illuminate/session@v12.70.2
 - pkg:composer/illuminate/session@v12.72.0
 - pkg:composer/illuminate/session@v12.73.0
+- pkg:composer/illuminate/session@v12.74.0
+- pkg:composer/illuminate/session@v12.75.0
+- pkg:composer/illuminate/session@v12.76.0
 - pkg:composer/illuminate/session@v12.8.0
 - pkg:composer/illuminate/session@v12.8.1
 - pkg:composer/illuminate/session@v12.9.0
@@ -383,6 +386,9 @@
 - pkg:composer/illuminate/session@v13.40.0
 - pkg:composer/illuminate/session@v13.42.0
 - pkg:composer/illuminate/session@v13.43.0
+- pkg:composer/illuminate/session@v13.44.1
+- pkg:composer/illuminate/session@v13.45.0
+- pkg:composer/illuminate/session@v13.46.0
 - pkg:composer/illuminate/session@v13.5.0
 - pkg:composer/illuminate/session@v13.6.0
 - pkg:composer/illuminate/session@v13.7.0
