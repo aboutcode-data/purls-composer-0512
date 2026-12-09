@@ -159,3 +159,4 @@
 - pkg:composer/google/cloud-firestore@v2.3.3
 - pkg:composer/google/cloud-firestore@v2.3.4
 - pkg:composer/google/cloud-firestore@v2.4.0
+- pkg:composer/google/cloud-firestore@v2.4.1
