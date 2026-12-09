@@ -1,4 +1,7 @@
 - pkg:composer/glueful/payvia@0.1.0
+- pkg:composer/glueful/payvia@2.10.0
+- pkg:composer/glueful/payvia@2.10.1
+- pkg:composer/glueful/payvia@2.11.0
 - pkg:composer/glueful/payvia@2.4.0
 - pkg:composer/glueful/payvia@2.5.0
 - pkg:composer/glueful/payvia@2.6.0
