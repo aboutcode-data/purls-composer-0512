@@ -9,6 +9,10 @@
 - pkg:composer/gp247/s-cart@3.0.1
 - pkg:composer/gp247/s-cart@3.1
 - pkg:composer/gp247/s-cart@3.10.0
+- pkg:composer/gp247/s-cart@3.11.0
+- pkg:composer/gp247/s-cart@3.12.0
+- pkg:composer/gp247/s-cart@3.13.0
+- pkg:composer/gp247/s-cart@3.14.0
 - pkg:composer/gp247/s-cart@3.2
 - pkg:composer/gp247/s-cart@3.3.0
 - pkg:composer/gp247/s-cart@3.3.1
