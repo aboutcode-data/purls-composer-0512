@@ -2,3 +2,5 @@
 - pkg:composer/heimseiten/contao-osm-map-bundle@1.0.1
 - pkg:composer/heimseiten/contao-osm-map-bundle@1.1.0
 - pkg:composer/heimseiten/contao-osm-map-bundle@1.2.0
+- pkg:composer/heimseiten/contao-osm-map-bundle@1.3.0
+- pkg:composer/heimseiten/contao-osm-map-bundle@1.3.1
