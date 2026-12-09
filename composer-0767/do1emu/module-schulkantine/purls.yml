@@ -46,6 +46,8 @@
 - pkg:composer/do1emu/module-schulkantine@v1.116.0
 - pkg:composer/do1emu/module-schulkantine@v1.117.0
 - pkg:composer/do1emu/module-schulkantine@v1.118.0
+- pkg:composer/do1emu/module-schulkantine@v1.119.0
+- pkg:composer/do1emu/module-schulkantine@v1.119.1
 - pkg:composer/do1emu/module-schulkantine@v1.12.0
 - pkg:composer/do1emu/module-schulkantine@v1.12.1
 - pkg:composer/do1emu/module-schulkantine@v1.12.10
