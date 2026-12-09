@@ -35,3 +35,5 @@
 - pkg:composer/hydrat/grogu-cms@v2.0.5
 - pkg:composer/hydrat/grogu-cms@v2.1.0
 - pkg:composer/hydrat/grogu-cms@v2.1.1
+- pkg:composer/hydrat/grogu-cms@v2.1.2
+- pkg:composer/hydrat/grogu-cms@v2.1.3
