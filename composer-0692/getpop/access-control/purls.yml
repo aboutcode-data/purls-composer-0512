@@ -142,6 +142,8 @@
 - pkg:composer/getpop/access-control@20.0.0
 - pkg:composer/getpop/access-control@20.0.1
 - pkg:composer/getpop/access-control@20.0.2
+- pkg:composer/getpop/access-control@21.0.0
+- pkg:composer/getpop/access-control@21.1.0
 - pkg:composer/getpop/access-control@3.0.0
 - pkg:composer/getpop/access-control@4.0.0
 - pkg:composer/getpop/access-control@4.0.1
