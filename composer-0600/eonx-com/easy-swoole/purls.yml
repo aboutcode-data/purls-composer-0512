@@ -262,3 +262,4 @@
 - pkg:composer/eonx-com/easy-swoole@7.0.0
 - pkg:composer/eonx-com/easy-swoole@7.0.0-alpha.1
 - pkg:composer/eonx-com/easy-swoole@7.0.0-alpha.2
+- pkg:composer/eonx-com/easy-swoole@7.1.0
