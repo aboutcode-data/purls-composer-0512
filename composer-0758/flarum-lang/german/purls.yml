@@ -92,7 +92,9 @@
 - pkg:composer/flarum-lang/german@1.25.36
 - pkg:composer/flarum-lang/german@1.25.37
 - pkg:composer/flarum-lang/german@1.25.38
+- pkg:composer/flarum-lang/german@1.25.39
 - pkg:composer/flarum-lang/german@1.25.4
+- pkg:composer/flarum-lang/german@1.25.40
 - pkg:composer/flarum-lang/german@1.25.5
 - pkg:composer/flarum-lang/german@1.25.6
 - pkg:composer/flarum-lang/german@1.25.7
@@ -147,6 +149,11 @@
 - pkg:composer/flarum-lang/german@2.0.31
 - pkg:composer/flarum-lang/german@2.0.32
 - pkg:composer/flarum-lang/german@2.0.33
+- pkg:composer/flarum-lang/german@2.0.34
+- pkg:composer/flarum-lang/german@2.0.35
+- pkg:composer/flarum-lang/german@2.0.36
+- pkg:composer/flarum-lang/german@2.0.37
+- pkg:composer/flarum-lang/german@2.0.38
 - pkg:composer/flarum-lang/german@2.0.4
 - pkg:composer/flarum-lang/german@2.0.5
 - pkg:composer/flarum-lang/german@2.0.6

@@ -1,5 +1,9 @@
 - pkg:composer/flarum-lang/estonian@1.0.0
+- pkg:composer/flarum-lang/estonian@1.0.1
+- pkg:composer/flarum-lang/estonian@1.0.2
 - pkg:composer/flarum-lang/estonian@2.0.0
 - pkg:composer/flarum-lang/estonian@2.0.1
 - pkg:composer/flarum-lang/estonian@2.0.2
 - pkg:composer/flarum-lang/estonian@2.0.3
+- pkg:composer/flarum-lang/estonian@2.0.4
+- pkg:composer/flarum-lang/estonian@2.0.5
