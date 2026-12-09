@@ -1,3 +1,4 @@
 - pkg:composer/georgesks/facter-sdk-php@v0.1.0
 - pkg:composer/georgesks/facter-sdk-php@v2.0.0
 - pkg:composer/georgesks/facter-sdk-php@v2.1.0
+- pkg:composer/georgesks/facter-sdk-php@v2.2.0
