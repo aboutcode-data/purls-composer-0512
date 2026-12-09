@@ -916,7 +916,11 @@
 - pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.55
 - pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.56
 - pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.57
+- pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.58
+- pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.59
 - pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.6
+- pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.60
+- pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.61
 - pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.7
 - pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.8
 - pkg:composer/filament/spatie-laravel-translatable-plugin@v3.3.9
