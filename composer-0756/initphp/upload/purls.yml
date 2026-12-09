@@ -1,2 +1,4 @@
 - pkg:composer/initphp/upload@1.0
+- pkg:composer/initphp/upload@3.0.0
+- pkg:composer/initphp/upload@3.0.1
 - pkg:composer/initphp/upload@v2.0.0

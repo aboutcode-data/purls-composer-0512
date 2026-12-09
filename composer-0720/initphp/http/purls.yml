@@ -9,3 +9,6 @@
 - pkg:composer/initphp/http@2.2.2
 - pkg:composer/initphp/http@3.0.0
 - pkg:composer/initphp/http@3.1.0
+- pkg:composer/initphp/http@4.0.0
+- pkg:composer/initphp/http@5.0.0
+- pkg:composer/initphp/http@5.0.1
