@@ -33,3 +33,5 @@
 - pkg:composer/fdt2k/laravel-taggable@3.1.1
 - pkg:composer/fdt2k/laravel-taggable@4.0.0
 - pkg:composer/fdt2k/laravel-taggable@4.0.1
+- pkg:composer/fdt2k/laravel-taggable@4.0.2
+- pkg:composer/fdt2k/laravel-taggable@4.1.0
