@@ -119,6 +119,7 @@
 - pkg:composer/dereuromark/cakephp-queue@8.16.0
 - pkg:composer/dereuromark/cakephp-queue@8.17.0
 - pkg:composer/dereuromark/cakephp-queue@8.18.0
+- pkg:composer/dereuromark/cakephp-queue@8.18.1
 - pkg:composer/dereuromark/cakephp-queue@8.2.0
 - pkg:composer/dereuromark/cakephp-queue@8.2.1
 - pkg:composer/dereuromark/cakephp-queue@8.2.2
