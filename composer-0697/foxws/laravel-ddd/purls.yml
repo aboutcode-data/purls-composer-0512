@@ -10,3 +10,4 @@
 - pkg:composer/foxws/laravel-ddd@1.0.0
 - pkg:composer/foxws/laravel-ddd@1.1.0
 - pkg:composer/foxws/laravel-ddd@2.0.0
+- pkg:composer/foxws/laravel-ddd@2.0.1

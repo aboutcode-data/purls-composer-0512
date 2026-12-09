@@ -14,3 +14,4 @@
 - pkg:composer/foxws/laravel-modelcache@1.5.0
 - pkg:composer/foxws/laravel-modelcache@1.6.0
 - pkg:composer/foxws/laravel-modelcache@2.0.0
+- pkg:composer/foxws/laravel-modelcache@3.0.0
