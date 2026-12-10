@@ -419,6 +419,7 @@
 - pkg:composer/getgrav/grav@2.2.4
 - pkg:composer/getgrav/grav@2.2.40
 - pkg:composer/getgrav/grav@2.2.41
+- pkg:composer/getgrav/grav@2.2.42
 - pkg:composer/getgrav/grav@2.2.5
 - pkg:composer/getgrav/grav@2.2.6
 - pkg:composer/getgrav/grav@2.2.7
