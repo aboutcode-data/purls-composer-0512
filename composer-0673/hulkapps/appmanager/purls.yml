@@ -80,3 +80,4 @@
 - pkg:composer/hulkapps/appmanager@3.6.3
 - pkg:composer/hulkapps/appmanager@3.7.0
 - pkg:composer/hulkapps/appmanager@3.8.0
+- pkg:composer/hulkapps/appmanager@3.8.1
