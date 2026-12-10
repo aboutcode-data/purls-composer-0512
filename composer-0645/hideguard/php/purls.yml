@@ -1,1 +1,2 @@
 - pkg:composer/hideguard/php@v0.2.1
+- pkg:composer/hideguard/php@v0.4.0
