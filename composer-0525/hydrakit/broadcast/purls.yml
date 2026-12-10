@@ -20,3 +20,4 @@
 - pkg:composer/hydrakit/broadcast@v0.33.1
 - pkg:composer/hydrakit/broadcast@v0.33.2
 - pkg:composer/hydrakit/broadcast@v0.33.3
+- pkg:composer/hydrakit/broadcast@v0.34.0

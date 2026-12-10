@@ -30,6 +30,7 @@
 - pkg:composer/hydrakit/symfony-console@v0.33.1
 - pkg:composer/hydrakit/symfony-console@v0.33.2
 - pkg:composer/hydrakit/symfony-console@v0.33.3
+- pkg:composer/hydrakit/symfony-console@v0.34.0
 - pkg:composer/hydrakit/symfony-console@v0.7.0
 - pkg:composer/hydrakit/symfony-console@v0.7.1
 - pkg:composer/hydrakit/symfony-console@v0.7.2
