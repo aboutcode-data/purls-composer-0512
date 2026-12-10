@@ -103,6 +103,12 @@
 - pkg:composer/irongate/chief@v0.131.0
 - pkg:composer/irongate/chief@v0.132.0
 - pkg:composer/irongate/chief@v0.132.1
+- pkg:composer/irongate/chief@v0.133.0
+- pkg:composer/irongate/chief@v0.133.1
+- pkg:composer/irongate/chief@v0.133.2
+- pkg:composer/irongate/chief@v0.133.3
+- pkg:composer/irongate/chief@v0.134.0
+- pkg:composer/irongate/chief@v0.135.0
 - pkg:composer/irongate/chief@v0.14.0
 - pkg:composer/irongate/chief@v0.14.1
 - pkg:composer/irongate/chief@v0.14.2
