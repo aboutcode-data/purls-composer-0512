@@ -49,3 +49,7 @@
 - pkg:composer/issuesphp/framework@v1.4.7
 - pkg:composer/issuesphp/framework@v1.4.8
 - pkg:composer/issuesphp/framework@v1.4.9
+- pkg:composer/issuesphp/framework@v1.5.0
+- pkg:composer/issuesphp/framework@v1.5.1
+- pkg:composer/issuesphp/framework@v1.5.2
+- pkg:composer/issuesphp/framework@v1.5.3
