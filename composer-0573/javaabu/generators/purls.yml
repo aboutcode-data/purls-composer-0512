@@ -44,3 +44,4 @@
 - pkg:composer/javaabu/generators@v1.8.1
 - pkg:composer/javaabu/generators@v1.8.2
 - pkg:composer/javaabu/generators@v1.9.0
+- pkg:composer/javaabu/generators@v2.0.0-alpha.1
