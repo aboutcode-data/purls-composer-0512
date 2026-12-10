@@ -30,3 +30,4 @@
 - pkg:composer/jeckerson/phalcon-migrations@v2.2.4
 - pkg:composer/jeckerson/phalcon-migrations@v3.0.0
 - pkg:composer/jeckerson/phalcon-migrations@v3.0.1
+- pkg:composer/jeckerson/phalcon-migrations@v5.0.0
