@@ -21,6 +21,7 @@
 - pkg:composer/idct/symfony-nats-messenger@v5.15.0
 - pkg:composer/idct/symfony-nats-messenger@v5.16.0
 - pkg:composer/idct/symfony-nats-messenger@v5.17.0
+- pkg:composer/idct/symfony-nats-messenger@v5.18.0
 - pkg:composer/idct/symfony-nats-messenger@v5.2.0
 - pkg:composer/idct/symfony-nats-messenger@v5.2.1
 - pkg:composer/idct/symfony-nats-messenger@v5.2.2
