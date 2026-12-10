@@ -40,3 +40,5 @@
 - pkg:composer/jacerider/neo_loader@1.0.9
 - pkg:composer/jacerider/neo_loader@1.1.0
 - pkg:composer/jacerider/neo_loader@1.1.1
+- pkg:composer/jacerider/neo_loader@1.2.0
+- pkg:composer/jacerider/neo_loader@1.2.1
