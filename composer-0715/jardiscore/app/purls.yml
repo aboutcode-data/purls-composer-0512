@@ -39,3 +39,7 @@
 - pkg:composer/jardiscore/app@v3.3.2
 - pkg:composer/jardiscore/app@v3.4.0
 - pkg:composer/jardiscore/app@v3.5.0
+- pkg:composer/jardiscore/app@v3.6.0
+- pkg:composer/jardiscore/app@v3.7.0
+- pkg:composer/jardiscore/app@v3.7.1
+- pkg:composer/jardiscore/app@v3.8.0
