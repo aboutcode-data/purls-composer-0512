@@ -223,6 +223,10 @@
 - pkg:composer/hostinger/api-php-sdk@6.14.0
 - pkg:composer/hostinger/api-php-sdk@6.15.0
 - pkg:composer/hostinger/api-php-sdk@6.16.0
+- pkg:composer/hostinger/api-php-sdk@6.17.0
+- pkg:composer/hostinger/api-php-sdk@6.17.1
+- pkg:composer/hostinger/api-php-sdk@6.17.2
+- pkg:composer/hostinger/api-php-sdk@6.18.0
 - pkg:composer/hostinger/api-php-sdk@6.2.0
 - pkg:composer/hostinger/api-php-sdk@6.3.0
 - pkg:composer/hostinger/api-php-sdk@6.4.0
