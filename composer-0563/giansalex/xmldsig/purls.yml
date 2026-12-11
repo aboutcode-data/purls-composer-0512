@@ -6,3 +6,6 @@
 - pkg:composer/giansalex/xmldsig@v5.0.0
 - pkg:composer/giansalex/xmldsig@v5.0.1
 - pkg:composer/giansalex/xmldsig@v5.0.2
+- pkg:composer/giansalex/xmldsig@v5.0.3
+- pkg:composer/giansalex/xmldsig@v5.1.0
+- pkg:composer/giansalex/xmldsig@v6.0.0
