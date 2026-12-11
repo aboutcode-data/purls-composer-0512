@@ -1,3 +1,7 @@
 - pkg:composer/hypejunction/hypestash@1.0.0
 - pkg:composer/hypejunction/hypestash@1.0.1
 - pkg:composer/hypejunction/hypestash@1.0.2
+- pkg:composer/hypejunction/hypestash@3.0
+- pkg:composer/hypejunction/hypestash@4.0.0
+- pkg:composer/hypejunction/hypestash@5.0.0
+- pkg:composer/hypejunction/hypestash@6.0.0

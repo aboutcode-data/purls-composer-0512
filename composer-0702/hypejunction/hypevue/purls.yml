@@ -1,3 +1,7 @@
 - pkg:composer/hypejunction/hypevue@1.0.0
 - pkg:composer/hypejunction/hypevue@1.0.1
 - pkg:composer/hypejunction/hypevue@1.1.0
+- pkg:composer/hypejunction/hypevue@3.0.0
+- pkg:composer/hypejunction/hypevue@4.0.0
+- pkg:composer/hypejunction/hypevue@5.0.0
+- pkg:composer/hypejunction/hypevue@6.0.0
