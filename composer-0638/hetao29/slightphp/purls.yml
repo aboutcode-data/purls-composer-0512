@@ -80,6 +80,9 @@
 - pkg:composer/hetao29/slightphp@6.7.3
 - pkg:composer/hetao29/slightphp@6.7.4
 - pkg:composer/hetao29/slightphp@6.7.5
+- pkg:composer/hetao29/slightphp@6.8.0
+- pkg:composer/hetao29/slightphp@6.8.1
+- pkg:composer/hetao29/slightphp@6.8.2
 - pkg:composer/hetao29/slightphp@v3.0
 - pkg:composer/hetao29/slightphp@v3.1
 - pkg:composer/hetao29/slightphp@v3.2
