@@ -34,6 +34,8 @@
 - pkg:composer/exolnet/envoy@v1.2.0
 - pkg:composer/exolnet/envoy@v1.2.1
 - pkg:composer/exolnet/envoy@v1.2.2
+- pkg:composer/exolnet/envoy@v1.200.0
+- pkg:composer/exolnet/envoy@v1.200.1
 - pkg:composer/exolnet/envoy@v1.3.0
 - pkg:composer/exolnet/envoy@v1.3.1
 - pkg:composer/exolnet/envoy@v1.3.2
