@@ -70,6 +70,7 @@
 - pkg:composer/hwkdo/intranet-app-base@v1.16.3
 - pkg:composer/hwkdo/intranet-app-base@v1.16.4
 - pkg:composer/hwkdo/intranet-app-base@v1.16.5
+- pkg:composer/hwkdo/intranet-app-base@v1.17.0
 - pkg:composer/hwkdo/intranet-app-base@v1.2.0
 - pkg:composer/hwkdo/intranet-app-base@v1.3.0
 - pkg:composer/hwkdo/intranet-app-base@v1.3.1
