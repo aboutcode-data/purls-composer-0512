@@ -667,6 +667,10 @@
 - pkg:composer/helsingborg-stad/styleguide@4.1.4
 - pkg:composer/helsingborg-stad/styleguide@4.2.3
 - pkg:composer/helsingborg-stad/styleguide@4.2.4
+- pkg:composer/helsingborg-stad/styleguide@4.2.5
+- pkg:composer/helsingborg-stad/styleguide@4.3.4
+- pkg:composer/helsingborg-stad/styleguide@4.3.5
+- pkg:composer/helsingborg-stad/styleguide@4.3.7
 - pkg:composer/helsingborg-stad/styleguide@v0.11.0
 - pkg:composer/helsingborg-stad/styleguide@v0.11.1
 - pkg:composer/helsingborg-stad/styleguide@v0.11.10
