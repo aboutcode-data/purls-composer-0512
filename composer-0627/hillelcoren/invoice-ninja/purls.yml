@@ -588,6 +588,7 @@
 - pkg:composer/hillelcoren/invoice-ninja@v5.13.8
 - pkg:composer/hillelcoren/invoice-ninja@v5.13.9
 - pkg:composer/hillelcoren/invoice-ninja@v5.14.0
+- pkg:composer/hillelcoren/invoice-ninja@v5.14.1
 - pkg:composer/hillelcoren/invoice-ninja@v5.2.0
 - pkg:composer/hillelcoren/invoice-ninja@v5.2.1
 - pkg:composer/hillelcoren/invoice-ninja@v5.2.10
