@@ -40,4 +40,5 @@
 - pkg:composer/foolz/sphinxql-query-builder@4.0.1
 - pkg:composer/foolz/sphinxql-query-builder@4.1.0
 - pkg:composer/foolz/sphinxql-query-builder@4.2.0
+- pkg:composer/foolz/sphinxql-query-builder@4.3.0
 - pkg:composer/foolz/sphinxql-query-builder@v4.0.0
