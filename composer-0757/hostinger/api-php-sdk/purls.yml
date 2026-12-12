@@ -254,3 +254,6 @@
 - pkg:composer/hostinger/api-php-sdk@8.2.0
 - pkg:composer/hostinger/api-php-sdk@8.2.1
 - pkg:composer/hostinger/api-php-sdk@8.3.0
+- pkg:composer/hostinger/api-php-sdk@8.3.1
+- pkg:composer/hostinger/api-php-sdk@8.4.0
+- pkg:composer/hostinger/api-php-sdk@8.4.1
