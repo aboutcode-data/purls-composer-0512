@@ -1,2 +1,4 @@
 - pkg:composer/jimtools/basic-auth@v1.0.0
 - pkg:composer/jimtools/basic-auth@v1.0.1
+- pkg:composer/jimtools/basic-auth@v1.1.0
+- pkg:composer/jimtools/basic-auth@v1.2.0
