@@ -52,6 +52,7 @@
 - pkg:composer/leuchtdiode/mezzio-common@2.0.0
 - pkg:composer/leuchtdiode/mezzio-common@2.0.1
 - pkg:composer/leuchtdiode/mezzio-common@2.0.10
+- pkg:composer/leuchtdiode/mezzio-common@2.0.11
 - pkg:composer/leuchtdiode/mezzio-common@2.0.2
 - pkg:composer/leuchtdiode/mezzio-common@2.0.3
 - pkg:composer/leuchtdiode/mezzio-common@2.0.4
