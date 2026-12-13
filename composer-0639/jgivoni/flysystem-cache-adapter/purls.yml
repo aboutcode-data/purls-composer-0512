@@ -13,3 +13,4 @@
 - pkg:composer/jgivoni/flysystem-cache-adapter@3.2.3
 - pkg:composer/jgivoni/flysystem-cache-adapter@3.3
 - pkg:composer/jgivoni/flysystem-cache-adapter@3.4.0
+- pkg:composer/jgivoni/flysystem-cache-adapter@3.5.0
