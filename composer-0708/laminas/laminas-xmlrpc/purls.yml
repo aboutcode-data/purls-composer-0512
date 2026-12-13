@@ -87,3 +87,4 @@
 - pkg:composer/laminas/laminas-xmlrpc@3.0.1
 - pkg:composer/laminas/laminas-xmlrpc@3.1.0
 - pkg:composer/laminas/laminas-xmlrpc@3.1.1
+- pkg:composer/laminas/laminas-xmlrpc@3.2.0
