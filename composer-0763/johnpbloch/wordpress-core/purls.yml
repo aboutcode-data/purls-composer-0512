@@ -1008,3 +1008,4 @@
 - pkg:composer/johnpbloch/wordpress-core@7.1.3
 - pkg:composer/johnpbloch/wordpress-core@7.1.4
 - pkg:composer/johnpbloch/wordpress-core@7.1.5
+- pkg:composer/johnpbloch/wordpress-core@7.2.0
