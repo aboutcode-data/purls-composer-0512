@@ -28,3 +28,5 @@
 - pkg:composer/levgenij/translatable@2.0.4
 - pkg:composer/levgenij/translatable@2.0.5
 - pkg:composer/levgenij/translatable@2.0.6
+- pkg:composer/levgenij/translatable@3.0.0
+- pkg:composer/levgenij/translatable@3.1.0
