@@ -9,6 +9,8 @@
 - pkg:composer/ithilbert/laravel-kit@1.15.0
 - pkg:composer/ithilbert/laravel-kit@1.15.1
 - pkg:composer/ithilbert/laravel-kit@1.16.0
+- pkg:composer/ithilbert/laravel-kit@1.17.0
+- pkg:composer/ithilbert/laravel-kit@1.18.0
 - pkg:composer/ithilbert/laravel-kit@1.2.0
 - pkg:composer/ithilbert/laravel-kit@1.3.0
 - pkg:composer/ithilbert/laravel-kit@1.3.1
