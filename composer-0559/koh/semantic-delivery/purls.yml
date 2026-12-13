@@ -6,3 +6,8 @@
 - pkg:composer/koh/semantic-delivery@v3.2.5
 - pkg:composer/koh/semantic-delivery@v3.2.6
 - pkg:composer/koh/semantic-delivery@v3.2.7
+- pkg:composer/koh/semantic-delivery@v3.3.0
+- pkg:composer/koh/semantic-delivery@v3.4.0
+- pkg:composer/koh/semantic-delivery@v3.5.0
+- pkg:composer/koh/semantic-delivery@v3.6.0
+- pkg:composer/koh/semantic-delivery@v3.7.0
