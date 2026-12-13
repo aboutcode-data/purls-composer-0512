@@ -85,6 +85,8 @@
 - pkg:composer/lacodix/laravel-model-filter@v4.10.1
 - pkg:composer/lacodix/laravel-model-filter@v4.10.2
 - pkg:composer/lacodix/laravel-model-filter@v4.11.0
+- pkg:composer/lacodix/laravel-model-filter@v4.12.0
+- pkg:composer/lacodix/laravel-model-filter@v4.13.0
 - pkg:composer/lacodix/laravel-model-filter@v4.2.0
 - pkg:composer/lacodix/laravel-model-filter@v4.3.0
 - pkg:composer/lacodix/laravel-model-filter@v4.4.0
