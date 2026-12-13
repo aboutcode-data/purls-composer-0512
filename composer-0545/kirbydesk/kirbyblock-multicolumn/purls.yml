@@ -5,6 +5,7 @@
 - pkg:composer/kirbydesk/kirbyblock-multicolumn@1.0.12
 - pkg:composer/kirbydesk/kirbyblock-multicolumn@1.0.13
 - pkg:composer/kirbydesk/kirbyblock-multicolumn@1.0.15
+- pkg:composer/kirbydesk/kirbyblock-multicolumn@1.0.16
 - pkg:composer/kirbydesk/kirbyblock-multicolumn@1.0.2
 - pkg:composer/kirbydesk/kirbyblock-multicolumn@1.0.3
 - pkg:composer/kirbydesk/kirbyblock-multicolumn@1.0.5
@@ -12,3 +13,6 @@
 - pkg:composer/kirbydesk/kirbyblock-multicolumn@1.0.7
 - pkg:composer/kirbydesk/kirbyblock-multicolumn@1.0.8
 - pkg:composer/kirbydesk/kirbyblock-multicolumn@1.0.9
+- pkg:composer/kirbydesk/kirbyblock-multicolumn@1.1.0
+- pkg:composer/kirbydesk/kirbyblock-multicolumn@2.0.0
+- pkg:composer/kirbydesk/kirbyblock-multicolumn@2.0.1
