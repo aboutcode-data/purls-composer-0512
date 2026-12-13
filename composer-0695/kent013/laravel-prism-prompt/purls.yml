@@ -18,6 +18,10 @@
 - pkg:composer/kent013/laravel-prism-prompt@0.19.1
 - pkg:composer/kent013/laravel-prism-prompt@0.20.0
 - pkg:composer/kent013/laravel-prism-prompt@0.20.1
+- pkg:composer/kent013/laravel-prism-prompt@0.20.3
+- pkg:composer/kent013/laravel-prism-prompt@0.21.0
+- pkg:composer/kent013/laravel-prism-prompt@0.22.0
+- pkg:composer/kent013/laravel-prism-prompt@0.22.1
 - pkg:composer/kent013/laravel-prism-prompt@0.9.0
 - pkg:composer/kent013/laravel-prism-prompt@v0.1.0
 - pkg:composer/kent013/laravel-prism-prompt@v0.2.0
