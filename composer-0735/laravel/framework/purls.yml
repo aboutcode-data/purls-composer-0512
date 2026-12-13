@@ -118,6 +118,7 @@
 - pkg:composer/laravel/framework@v10.50.1
 - pkg:composer/laravel/framework@v10.50.3
 - pkg:composer/laravel/framework@v10.50.4
+- pkg:composer/laravel/framework@v10.50.5
 - pkg:composer/laravel/framework@v10.6.0
 - pkg:composer/laravel/framework@v10.6.1
 - pkg:composer/laravel/framework@v10.6.2
@@ -231,6 +232,7 @@
 - pkg:composer/laravel/framework@v11.56.1
 - pkg:composer/laravel/framework@v11.57.0
 - pkg:composer/laravel/framework@v11.57.1
+- pkg:composer/laravel/framework@v11.57.2
 - pkg:composer/laravel/framework@v11.6.0
 - pkg:composer/laravel/framework@v11.7.0
 - pkg:composer/laravel/framework@v11.8.0
@@ -356,6 +358,10 @@
 - pkg:composer/laravel/framework@v12.71.0
 - pkg:composer/laravel/framework@v12.72.0
 - pkg:composer/laravel/framework@v12.73.0
+- pkg:composer/laravel/framework@v12.74.0
+- pkg:composer/laravel/framework@v12.75.0
+- pkg:composer/laravel/framework@v12.76.0
+- pkg:composer/laravel/framework@v12.77.0
 - pkg:composer/laravel/framework@v12.8.0
 - pkg:composer/laravel/framework@v12.8.1
 - pkg:composer/laravel/framework@v12.9.0
@@ -408,6 +414,10 @@
 - pkg:composer/laravel/framework@v13.41.0
 - pkg:composer/laravel/framework@v13.42.0
 - pkg:composer/laravel/framework@v13.43.0
+- pkg:composer/laravel/framework@v13.44.0
+- pkg:composer/laravel/framework@v13.44.1
+- pkg:composer/laravel/framework@v13.45.0
+- pkg:composer/laravel/framework@v13.46.0
 - pkg:composer/laravel/framework@v13.5.0
 - pkg:composer/laravel/framework@v13.6.0
 - pkg:composer/laravel/framework@v13.7.0
@@ -1301,6 +1311,7 @@
 - pkg:composer/laravel/framework@v9.52.21
 - pkg:composer/laravel/framework@v9.52.22
 - pkg:composer/laravel/framework@v9.52.23
+- pkg:composer/laravel/framework@v9.52.24
 - pkg:composer/laravel/framework@v9.52.3
 - pkg:composer/laravel/framework@v9.52.4
 - pkg:composer/laravel/framework@v9.52.5

@@ -128,3 +128,4 @@
 - pkg:composer/laravel/breeze@v2.4.0
 - pkg:composer/laravel/breeze@v2.4.1
 - pkg:composer/laravel/breeze@v2.4.2
+- pkg:composer/laravel/breeze@v2.4.3
