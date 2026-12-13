@@ -9,3 +9,6 @@
 - pkg:composer/labs64/laravel-boilerplate@1.0.1
 - pkg:composer/labs64/laravel-boilerplate@1.0.2
 - pkg:composer/labs64/laravel-boilerplate@1.1.0
+- pkg:composer/labs64/laravel-boilerplate@2.0.0
+- pkg:composer/labs64/laravel-boilerplate@2.0.0-rc.1
+- pkg:composer/labs64/laravel-boilerplate@2.1.0
