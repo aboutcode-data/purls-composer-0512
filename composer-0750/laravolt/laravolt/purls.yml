@@ -120,3 +120,6 @@
 - pkg:composer/laravolt/laravolt@v8.3.2
 - pkg:composer/laravolt/laravolt@v8.3.3
 - pkg:composer/laravolt/laravolt@v8.3.4
+- pkg:composer/laravolt/laravolt@v8.3.5
+- pkg:composer/laravolt/laravolt@v8.4.0
+- pkg:composer/laravolt/laravolt@v8.4.1
