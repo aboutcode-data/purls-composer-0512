@@ -29,3 +29,7 @@
 - pkg:composer/koramit/laravel-line-bot@v0.5.7
 - pkg:composer/koramit/laravel-line-bot@v0.5.8
 - pkg:composer/koramit/laravel-line-bot@v0.5.9
+- pkg:composer/koramit/laravel-line-bot@v0.6.0
+- pkg:composer/koramit/laravel-line-bot@v0.6.1
+- pkg:composer/koramit/laravel-line-bot@v0.6.2
+- pkg:composer/koramit/laravel-line-bot@v0.7.0
