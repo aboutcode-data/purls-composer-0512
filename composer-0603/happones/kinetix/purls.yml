@@ -351,6 +351,8 @@
 - pkg:composer/happones/kinetix@v0.313.4
 - pkg:composer/happones/kinetix@v0.313.5
 - pkg:composer/happones/kinetix@v0.313.6
+- pkg:composer/happones/kinetix@v0.314.0
+- pkg:composer/happones/kinetix@v0.315.0
 - pkg:composer/happones/kinetix@v0.32.0
 - pkg:composer/happones/kinetix@v0.33.0
 - pkg:composer/happones/kinetix@v0.34.0
