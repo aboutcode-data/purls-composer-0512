@@ -1,1 +1,5 @@
 - pkg:composer/katmore/flat-webapp@v1.0.0
+- pkg:composer/katmore/flat-webapp@v1.72.0
+- pkg:composer/katmore/flat-webapp@v1.73.0
+- pkg:composer/katmore/flat-webapp@v1.74.0
+- pkg:composer/katmore/flat-webapp@v1.80.0
