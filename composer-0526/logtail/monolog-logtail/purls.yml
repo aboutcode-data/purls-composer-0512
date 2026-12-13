@@ -18,3 +18,4 @@
 - pkg:composer/logtail/monolog-logtail@v3.3.3
 - pkg:composer/logtail/monolog-logtail@v3.3.4
 - pkg:composer/logtail/monolog-logtail@v3.4.0
+- pkg:composer/logtail/monolog-logtail@v3.4.1
