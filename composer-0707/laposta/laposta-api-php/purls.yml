@@ -6,5 +6,6 @@
 - pkg:composer/laposta/laposta-api-php@2.2.0
 - pkg:composer/laposta/laposta-api-php@2.3.0
 - pkg:composer/laposta/laposta-api-php@2.4.0
+- pkg:composer/laposta/laposta-api-php@2.5.0
 - pkg:composer/laposta/laposta-api-php@v1.5
 - pkg:composer/laposta/laposta-api-php@v1.8
