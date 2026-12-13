@@ -40,6 +40,7 @@
 - pkg:composer/lekoala/silverstripe-cms-actions@1.7.11
 - pkg:composer/lekoala/silverstripe-cms-actions@1.7.12
 - pkg:composer/lekoala/silverstripe-cms-actions@1.7.13
+- pkg:composer/lekoala/silverstripe-cms-actions@1.7.14
 - pkg:composer/lekoala/silverstripe-cms-actions@1.7.2
 - pkg:composer/lekoala/silverstripe-cms-actions@1.7.3
 - pkg:composer/lekoala/silverstripe-cms-actions@1.7.4
@@ -50,3 +51,4 @@
 - pkg:composer/lekoala/silverstripe-cms-actions@1.7.9
 - pkg:composer/lekoala/silverstripe-cms-actions@2.0.0
 - pkg:composer/lekoala/silverstripe-cms-actions@2.0.1
+- pkg:composer/lekoala/silverstripe-cms-actions@2.0.2
