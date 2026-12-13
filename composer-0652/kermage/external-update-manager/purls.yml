@@ -8,3 +8,4 @@
 - pkg:composer/kermage/external-update-manager@v2.6.0
 - pkg:composer/kermage/external-update-manager@v2.6.1
 - pkg:composer/kermage/external-update-manager@v3.0.0
+- pkg:composer/kermage/external-update-manager@v3.1.0
