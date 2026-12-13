@@ -22,3 +22,4 @@
 - pkg:composer/konradmichalik/typo3-environment-indicator@3.5.0
 - pkg:composer/konradmichalik/typo3-environment-indicator@3.5.1
 - pkg:composer/konradmichalik/typo3-environment-indicator@3.5.2
+- pkg:composer/konradmichalik/typo3-environment-indicator@4.0.0

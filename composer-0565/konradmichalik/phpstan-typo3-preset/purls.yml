@@ -10,3 +10,5 @@
 - pkg:composer/konradmichalik/phpstan-typo3-preset@0.5.0
 - pkg:composer/konradmichalik/phpstan-typo3-preset@0.6.0
 - pkg:composer/konradmichalik/phpstan-typo3-preset@0.6.1
+- pkg:composer/konradmichalik/phpstan-typo3-preset@0.7.0
+- pkg:composer/konradmichalik/phpstan-typo3-preset@0.7.1
