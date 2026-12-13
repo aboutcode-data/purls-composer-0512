@@ -10,3 +10,4 @@
 - pkg:composer/kafka-bus/laravel-bridge@v2.0.0
 - pkg:composer/kafka-bus/laravel-bridge@v2.1.0
 - pkg:composer/kafka-bus/laravel-bridge@v2.2.0
+- pkg:composer/kafka-bus/laravel-bridge@v2.3.0
