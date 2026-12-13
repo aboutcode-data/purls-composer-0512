@@ -108,3 +108,4 @@
 - pkg:composer/hyde/cli@v0.9.8
 - pkg:composer/hyde/cli@v0.9.9
 - pkg:composer/hyde/cli@v2.0.0
+- pkg:composer/hyde/cli@v2.0.1
