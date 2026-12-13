@@ -41,3 +41,7 @@
 - pkg:composer/johannschopplich/kirby-seo-audit@3.4.2
 - pkg:composer/johannschopplich/kirby-seo-audit@3.5.0
 - pkg:composer/johannschopplich/kirby-seo-audit@3.5.1
+- pkg:composer/johannschopplich/kirby-seo-audit@3.5.2
+- pkg:composer/johannschopplich/kirby-seo-audit@4.0.0
+- pkg:composer/johannschopplich/kirby-seo-audit@4.0.1
+- pkg:composer/johannschopplich/kirby-seo-audit@4.0.2
