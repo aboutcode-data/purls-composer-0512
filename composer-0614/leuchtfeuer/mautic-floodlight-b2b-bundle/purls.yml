@@ -14,6 +14,9 @@
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@5.10.1
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@5.10.2
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@5.10.3
+- pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@5.10.4
+- pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@5.10.5
+- pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@5.10.7
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@5.6.2
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@5.7.0
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@5.8.0
@@ -26,6 +29,9 @@
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@7.2.2
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@7.2.3
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@7.2.4
+- pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@7.2.5
+- pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@7.2.6
+- pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@7.2.7
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@v0.0.1
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@v0.0.2
 - pkg:composer/leuchtfeuer/mautic-floodlight-b2b-bundle@v0.0.3

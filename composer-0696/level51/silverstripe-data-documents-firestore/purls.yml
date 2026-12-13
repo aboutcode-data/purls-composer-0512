@@ -1,2 +1,3 @@
 - pkg:composer/level51/silverstripe-data-documents-firestore@0.1.0
 - pkg:composer/level51/silverstripe-data-documents-firestore@0.1.1
+- pkg:composer/level51/silverstripe-data-documents-firestore@0.2.0
