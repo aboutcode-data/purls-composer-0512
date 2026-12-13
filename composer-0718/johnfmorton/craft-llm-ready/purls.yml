@@ -9,6 +9,11 @@
 - pkg:composer/johnfmorton/craft-llm-ready@1.14.0
 - pkg:composer/johnfmorton/craft-llm-ready@1.14.1
 - pkg:composer/johnfmorton/craft-llm-ready@1.15.0
+- pkg:composer/johnfmorton/craft-llm-ready@1.16.0
+- pkg:composer/johnfmorton/craft-llm-ready@1.16.1
+- pkg:composer/johnfmorton/craft-llm-ready@1.16.2
+- pkg:composer/johnfmorton/craft-llm-ready@1.16.3
+- pkg:composer/johnfmorton/craft-llm-ready@1.16.4
 - pkg:composer/johnfmorton/craft-llm-ready@1.2.0
 - pkg:composer/johnfmorton/craft-llm-ready@1.2.1
 - pkg:composer/johnfmorton/craft-llm-ready@1.2.2
