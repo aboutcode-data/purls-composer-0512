@@ -13,3 +13,4 @@
 - pkg:composer/laravel-interaction/block@3.3.0
 - pkg:composer/laravel-interaction/block@3.4.0
 - pkg:composer/laravel-interaction/block@3.5.0
+- pkg:composer/laravel-interaction/block@4.0.0
