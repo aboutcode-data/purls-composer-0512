@@ -150,6 +150,17 @@
 - pkg:composer/imagewize/nynaeve@v4.14.2
 - pkg:composer/imagewize/nynaeve@v4.14.3
 - pkg:composer/imagewize/nynaeve@v4.14.4
+- pkg:composer/imagewize/nynaeve@v4.14.5
+- pkg:composer/imagewize/nynaeve@v4.14.6
+- pkg:composer/imagewize/nynaeve@v4.14.7
+- pkg:composer/imagewize/nynaeve@v4.14.8
+- pkg:composer/imagewize/nynaeve@v4.14.9
+- pkg:composer/imagewize/nynaeve@v4.15.0
+- pkg:composer/imagewize/nynaeve@v4.15.1
+- pkg:composer/imagewize/nynaeve@v4.15.2
+- pkg:composer/imagewize/nynaeve@v4.15.3
+- pkg:composer/imagewize/nynaeve@v4.15.4
+- pkg:composer/imagewize/nynaeve@v4.16.0
 - pkg:composer/imagewize/nynaeve@v4.2.0
 - pkg:composer/imagewize/nynaeve@v4.2.1
 - pkg:composer/imagewize/nynaeve@v4.2.2
