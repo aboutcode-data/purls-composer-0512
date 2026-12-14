@@ -278,6 +278,7 @@
 - pkg:composer/gs2/gs2-php-sdk@1.4.361
 - pkg:composer/gs2/gs2-php-sdk@1.4.362
 - pkg:composer/gs2/gs2-php-sdk@1.4.363
+- pkg:composer/gs2/gs2-php-sdk@1.4.364
 - pkg:composer/gs2/gs2-php-sdk@1.4.4
 - pkg:composer/gs2/gs2-php-sdk@1.4.41
 - pkg:composer/gs2/gs2-php-sdk@1.4.42
