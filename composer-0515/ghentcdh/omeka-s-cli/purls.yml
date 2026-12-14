@@ -45,3 +45,4 @@
 - pkg:composer/ghentcdh/omeka-s-cli@0.9.2
 - pkg:composer/ghentcdh/omeka-s-cli@0.9.3
 - pkg:composer/ghentcdh/omeka-s-cli@1.0.0
+- pkg:composer/ghentcdh/omeka-s-cli@1.0.1
