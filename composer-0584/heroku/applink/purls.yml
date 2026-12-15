@@ -1,1 +1,2 @@
 - pkg:composer/heroku/applink@v0.1.0
+- pkg:composer/heroku/applink@v2.0.0
