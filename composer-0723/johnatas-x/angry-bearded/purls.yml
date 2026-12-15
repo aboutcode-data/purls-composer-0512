@@ -33,6 +33,7 @@
 - pkg:composer/johnatas-x/angry-bearded@2.10.0
 - pkg:composer/johnatas-x/angry-bearded@2.10.1
 - pkg:composer/johnatas-x/angry-bearded@2.11.0
+- pkg:composer/johnatas-x/angry-bearded@2.11.1
 - pkg:composer/johnatas-x/angry-bearded@2.2.0
 - pkg:composer/johnatas-x/angry-bearded@2.2.1
 - pkg:composer/johnatas-x/angry-bearded@2.2.2
@@ -121,6 +122,7 @@
 - pkg:composer/johnatas-x/angry-bearded@3.16.0
 - pkg:composer/johnatas-x/angry-bearded@3.16.1
 - pkg:composer/johnatas-x/angry-bearded@3.17.0
+- pkg:composer/johnatas-x/angry-bearded@3.17.1
 - pkg:composer/johnatas-x/angry-bearded@3.2.0
 - pkg:composer/johnatas-x/angry-bearded@3.2.1
 - pkg:composer/johnatas-x/angry-bearded@3.2.2
@@ -147,3 +149,4 @@
 - pkg:composer/johnatas-x/angry-bearded@4.0.0-rc1
 - pkg:composer/johnatas-x/angry-bearded@4.0.0-rc2
 - pkg:composer/johnatas-x/angry-bearded@4.1.0
+- pkg:composer/johnatas-x/angry-bearded@4.1.1
