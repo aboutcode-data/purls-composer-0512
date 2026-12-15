@@ -121,6 +121,7 @@
 - pkg:composer/laravel/octane@v2.25.0
 - pkg:composer/laravel/octane@v2.26.0
 - pkg:composer/laravel/octane@v2.27.0
+- pkg:composer/laravel/octane@v2.28.0
 - pkg:composer/laravel/octane@v2.3.0
 - pkg:composer/laravel/octane@v2.3.1
 - pkg:composer/laravel/octane@v2.3.10
