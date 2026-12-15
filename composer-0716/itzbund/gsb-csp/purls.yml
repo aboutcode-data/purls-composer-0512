@@ -174,6 +174,8 @@
 - pkg:composer/itzbund/gsb-csp@v2.2.3
 - pkg:composer/itzbund/gsb-csp@v2.2.3-rc.1
 - pkg:composer/itzbund/gsb-csp@v2.2.4-rc.1
+- pkg:composer/itzbund/gsb-csp@v2.2.4-rc.2
+- pkg:composer/itzbund/gsb-csp@v2.2.4-rc.3
 - pkg:composer/itzbund/gsb-csp@v2.3.0-beta.1
 - pkg:composer/itzbund/gsb-csp@v2.3.0-beta.2
 - pkg:composer/itzbund/gsb-csp@v2.3.0-beta.3
@@ -182,3 +184,4 @@
 - pkg:composer/itzbund/gsb-csp@v2.3.0-beta.6
 - pkg:composer/itzbund/gsb-csp@v2.3.0-beta.7
 - pkg:composer/itzbund/gsb-csp@v2.3.0-beta.8
+- pkg:composer/itzbund/gsb-csp@v2.3.0-beta.9
