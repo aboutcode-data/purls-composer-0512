@@ -35,7 +35,11 @@
 - pkg:composer/lexislav/get-station0@v0.25.3
 - pkg:composer/lexislav/get-station0@v0.26.0
 - pkg:composer/lexislav/get-station0@v0.27.0
+- pkg:composer/lexislav/get-station0@v0.28.0
+- pkg:composer/lexislav/get-station0@v0.28.1
+- pkg:composer/lexislav/get-station0@v0.29.0
 - pkg:composer/lexislav/get-station0@v0.3.0
+- pkg:composer/lexislav/get-station0@v0.30.0
 - pkg:composer/lexislav/get-station0@v0.5.7
 - pkg:composer/lexislav/get-station0@v0.5.9
 - pkg:composer/lexislav/get-station0@v0.6.0
