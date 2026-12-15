@@ -23,6 +23,7 @@
 - pkg:composer/kinetis/pingpong@v1.4.2
 - pkg:composer/kinetis/pingpong@v1.4.20
 - pkg:composer/kinetis/pingpong@v1.4.21
+- pkg:composer/kinetis/pingpong@v1.4.22
 - pkg:composer/kinetis/pingpong@v1.4.3
 - pkg:composer/kinetis/pingpong@v1.4.4
 - pkg:composer/kinetis/pingpong@v1.4.5
@@ -30,3 +31,4 @@
 - pkg:composer/kinetis/pingpong@v1.4.7
 - pkg:composer/kinetis/pingpong@v1.4.8
 - pkg:composer/kinetis/pingpong@v1.4.9
+- pkg:composer/kinetis/pingpong@v1.5.0

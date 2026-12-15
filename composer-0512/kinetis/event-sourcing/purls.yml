@@ -2,3 +2,5 @@
 - pkg:composer/kinetis/event-sourcing@v1.0.1
 - pkg:composer/kinetis/event-sourcing@v1.0.2
 - pkg:composer/kinetis/event-sourcing@v1.0.3
+- pkg:composer/kinetis/event-sourcing@v1.0.4
+- pkg:composer/kinetis/event-sourcing@v1.1.0
