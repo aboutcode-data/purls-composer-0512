@@ -142,6 +142,7 @@
 - pkg:composer/kiwa/core@1.0.0-RC1
 - pkg:composer/kiwa/core@1.0.0-RC2
 - pkg:composer/kiwa/core@1.1.0
+- pkg:composer/kiwa/core@1.10.0
 - pkg:composer/kiwa/core@1.2.0
 - pkg:composer/kiwa/core@1.3.0
 - pkg:composer/kiwa/core@1.3.1
