@@ -124,3 +124,4 @@
 - pkg:composer/lucinda/framework@v4.2.3
 - pkg:composer/lucinda/framework@v4.2.4
 - pkg:composer/lucinda/framework@v4.2.5
+- pkg:composer/lucinda/framework@v5.0.0
