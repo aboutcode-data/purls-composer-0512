@@ -33,6 +33,7 @@
 - pkg:composer/kipchak/driver-filecache@1.38
 - pkg:composer/kipchak/driver-filecache@1.39
 - pkg:composer/kipchak/driver-filecache@1.4
+- pkg:composer/kipchak/driver-filecache@1.40
 - pkg:composer/kipchak/driver-filecache@1.5
 - pkg:composer/kipchak/driver-filecache@1.6
 - pkg:composer/kipchak/driver-filecache@1.7

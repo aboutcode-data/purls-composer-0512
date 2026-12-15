@@ -36,6 +36,7 @@
 - pkg:composer/kipchak/driver-cloudns@1.40
 - pkg:composer/kipchak/driver-cloudns@1.41
 - pkg:composer/kipchak/driver-cloudns@1.42
+- pkg:composer/kipchak/driver-cloudns@1.43
 - pkg:composer/kipchak/driver-cloudns@1.5
 - pkg:composer/kipchak/driver-cloudns@1.6
 - pkg:composer/kipchak/driver-cloudns@1.7
