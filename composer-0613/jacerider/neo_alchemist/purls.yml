@@ -182,6 +182,9 @@
 - pkg:composer/jacerider/neo_alchemist@2.3.5
 - pkg:composer/jacerider/neo_alchemist@3.0.0
 - pkg:composer/jacerider/neo_alchemist@3.0.1
+- pkg:composer/jacerider/neo_alchemist@3.0.10
+- pkg:composer/jacerider/neo_alchemist@3.0.11
+- pkg:composer/jacerider/neo_alchemist@3.0.12
 - pkg:composer/jacerider/neo_alchemist@3.0.2
 - pkg:composer/jacerider/neo_alchemist@3.0.3
 - pkg:composer/jacerider/neo_alchemist@3.0.4
