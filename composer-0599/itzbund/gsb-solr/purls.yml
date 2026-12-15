@@ -752,10 +752,13 @@
 - pkg:composer/itzbund/gsb-solr@v2.11.1-rc.7
 - pkg:composer/itzbund/gsb-solr@v2.11.1-rc.8
 - pkg:composer/itzbund/gsb-solr@v2.11.1-rc.9
+- pkg:composer/itzbund/gsb-solr@v2.11.2
 - pkg:composer/itzbund/gsb-solr@v2.11.2-beta.1
 - pkg:composer/itzbund/gsb-solr@v2.11.2-beta.10
 - pkg:composer/itzbund/gsb-solr@v2.11.2-beta.11
 - pkg:composer/itzbund/gsb-solr@v2.11.2-beta.12
+- pkg:composer/itzbund/gsb-solr@v2.11.2-beta.13
+- pkg:composer/itzbund/gsb-solr@v2.11.2-beta.14
 - pkg:composer/itzbund/gsb-solr@v2.11.2-beta.2
 - pkg:composer/itzbund/gsb-solr@v2.11.2-beta.3
 - pkg:composer/itzbund/gsb-solr@v2.11.2-beta.4
@@ -767,6 +770,10 @@
 - pkg:composer/itzbund/gsb-solr@v2.11.2-rc.1
 - pkg:composer/itzbund/gsb-solr@v2.11.2-rc.10
 - pkg:composer/itzbund/gsb-solr@v2.11.2-rc.11
+- pkg:composer/itzbund/gsb-solr@v2.11.2-rc.12
+- pkg:composer/itzbund/gsb-solr@v2.11.2-rc.13
+- pkg:composer/itzbund/gsb-solr@v2.11.2-rc.14
+- pkg:composer/itzbund/gsb-solr@v2.11.2-rc.15
 - pkg:composer/itzbund/gsb-solr@v2.11.2-rc.2
 - pkg:composer/itzbund/gsb-solr@v2.11.2-rc.3
 - pkg:composer/itzbund/gsb-solr@v2.11.2-rc.4
