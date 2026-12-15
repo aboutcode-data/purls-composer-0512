@@ -355,7 +355,13 @@
 - pkg:composer/happones/kinetix@v0.315.0
 - pkg:composer/happones/kinetix@v0.316.0
 - pkg:composer/happones/kinetix@v0.317.0
+- pkg:composer/happones/kinetix@v0.318.0
+- pkg:composer/happones/kinetix@v0.319.0
+- pkg:composer/happones/kinetix@v0.319.1
 - pkg:composer/happones/kinetix@v0.32.0
+- pkg:composer/happones/kinetix@v0.320.0
+- pkg:composer/happones/kinetix@v0.320.1
+- pkg:composer/happones/kinetix@v0.321.0
 - pkg:composer/happones/kinetix@v0.33.0
 - pkg:composer/happones/kinetix@v0.34.0
 - pkg:composer/happones/kinetix@v0.35.0
