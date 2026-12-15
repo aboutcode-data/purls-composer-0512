@@ -17,3 +17,6 @@
 - pkg:composer/liberusoftware/browser-game-laravel@v8.1.0
 - pkg:composer/liberusoftware/browser-game-laravel@v8.2.0
 - pkg:composer/liberusoftware/browser-game-laravel@v8.3.0
+- pkg:composer/liberusoftware/browser-game-laravel@v8.4.0
+- pkg:composer/liberusoftware/browser-game-laravel@v8.5.0
+- pkg:composer/liberusoftware/browser-game-laravel@v8.6.0
