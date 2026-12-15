@@ -99,3 +99,5 @@
 - pkg:composer/lunarphp/stripe@2.0.0-alpha.7
 - pkg:composer/lunarphp/stripe@2.0.0-alpha.8
 - pkg:composer/lunarphp/stripe@2.0.0-alpha.9
+- pkg:composer/lunarphp/stripe@2.0.0-beta.1
+- pkg:composer/lunarphp/stripe@2.0.0-beta.2
