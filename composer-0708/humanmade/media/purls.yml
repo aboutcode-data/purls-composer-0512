@@ -151,6 +151,7 @@
 - pkg:composer/humanmade/media@26.0.10
 - pkg:composer/humanmade/media@26.0.11
 - pkg:composer/humanmade/media@26.0.12
+- pkg:composer/humanmade/media@26.0.13
 - pkg:composer/humanmade/media@26.0.2
 - pkg:composer/humanmade/media@26.0.3
 - pkg:composer/humanmade/media@26.0.4
@@ -163,6 +164,7 @@
 - pkg:composer/humanmade/media@27.0.0-beta.1
 - pkg:composer/humanmade/media@27.0.1
 - pkg:composer/humanmade/media@27.0.10
+- pkg:composer/humanmade/media@27.0.11
 - pkg:composer/humanmade/media@27.0.2
 - pkg:composer/humanmade/media@27.0.3
 - pkg:composer/humanmade/media@27.0.4
@@ -181,10 +183,12 @@
 - pkg:composer/humanmade/media@28.0.6
 - pkg:composer/humanmade/media@28.0.7
 - pkg:composer/humanmade/media@28.0.8
+- pkg:composer/humanmade/media@28.0.9
 - pkg:composer/humanmade/media@29.0.0
 - pkg:composer/humanmade/media@29.0.0-beta.1
 - pkg:composer/humanmade/media@29.0.1
 - pkg:composer/humanmade/media@29.0.2
+- pkg:composer/humanmade/media@29.0.3
 - pkg:composer/humanmade/media@3.0.0
 - pkg:composer/humanmade/media@3.0.0-beta1
 - pkg:composer/humanmade/media@3.0.0-beta2
