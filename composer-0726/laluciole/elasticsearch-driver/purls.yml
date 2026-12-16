@@ -1,2 +1,3 @@
+- pkg:composer/laluciole/elasticsearch-driver@0.2.0
 - pkg:composer/laluciole/elasticsearch-driver@v0.1.0
 - pkg:composer/laluciole/elasticsearch-driver@v0.1.1
