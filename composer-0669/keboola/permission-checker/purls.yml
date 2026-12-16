@@ -26,3 +26,4 @@
 - pkg:composer/keboola/permission-checker@3.4.0
 - pkg:composer/keboola/permission-checker@3.5.0
 - pkg:composer/keboola/permission-checker@3.6.0
+- pkg:composer/keboola/permission-checker@3.7.0
