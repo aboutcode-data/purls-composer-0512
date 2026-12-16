@@ -40,4 +40,5 @@
 - pkg:composer/horde/horde-installer-plugin@v3.6.1RC2
 - pkg:composer/horde/horde-installer-plugin@v3.6.1RC3
 - pkg:composer/horde/horde-installer-plugin@v3.6.2
+- pkg:composer/horde/horde-installer-plugin@v3.6.3
 - pkg:composer/horde/horde-installer-plugin@v3.7.0alpha2
