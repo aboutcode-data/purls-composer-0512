@@ -26,3 +26,4 @@
 - pkg:composer/ianm/twofactor@2.0.0-beta.6
 - pkg:composer/ianm/twofactor@2.0.1
 - pkg:composer/ianm/twofactor@2.1.0
+- pkg:composer/ianm/twofactor@2.1.1
