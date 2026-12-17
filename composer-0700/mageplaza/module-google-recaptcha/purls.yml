@@ -15,3 +15,4 @@
 - pkg:composer/mageplaza/module-google-recaptcha@4.0.3
 - pkg:composer/mageplaza/module-google-recaptcha@4.0.4
 - pkg:composer/mageplaza/module-google-recaptcha@4.0.5
+- pkg:composer/mageplaza/module-google-recaptcha@4.0.6
