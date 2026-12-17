@@ -7,7 +7,9 @@
 - pkg:composer/marshmallow/live-update@v2.1.1
 - pkg:composer/marshmallow/live-update@v2.2.0
 - pkg:composer/marshmallow/live-update@v2.3.0
+- pkg:composer/marshmallow/live-update@v2.3.1
 - pkg:composer/marshmallow/live-update@v2.4.0
 - pkg:composer/marshmallow/live-update@v2.5.0
 - pkg:composer/marshmallow/live-update@v2.5.1
 - pkg:composer/marshmallow/live-update@v2.6.0
+- pkg:composer/marshmallow/live-update@v2.6.1
