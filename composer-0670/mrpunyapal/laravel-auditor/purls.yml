@@ -11,3 +11,6 @@
 - pkg:composer/mrpunyapal/laravel-auditor@v0.3.1
 - pkg:composer/mrpunyapal/laravel-auditor@v0.4.0
 - pkg:composer/mrpunyapal/laravel-auditor@v0.5.0
+- pkg:composer/mrpunyapal/laravel-auditor@v0.6.0
+- pkg:composer/mrpunyapal/laravel-auditor@v0.7.0
+- pkg:composer/mrpunyapal/laravel-auditor@v0.8.0
