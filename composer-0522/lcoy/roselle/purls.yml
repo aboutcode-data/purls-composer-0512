@@ -36,6 +36,11 @@
 - pkg:composer/lcoy/roselle@v2.15.2
 - pkg:composer/lcoy/roselle@v2.16.0
 - pkg:composer/lcoy/roselle@v2.16.1
+- pkg:composer/lcoy/roselle@v2.17.0
+- pkg:composer/lcoy/roselle@v2.18.0
+- pkg:composer/lcoy/roselle@v2.19.0
+- pkg:composer/lcoy/roselle@v2.19.1
+- pkg:composer/lcoy/roselle@v2.19.2
 - pkg:composer/lcoy/roselle@v2.2.0
 - pkg:composer/lcoy/roselle@v2.2.1
 - pkg:composer/lcoy/roselle@v2.2.2
