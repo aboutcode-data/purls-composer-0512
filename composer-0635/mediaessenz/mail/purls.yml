@@ -87,6 +87,8 @@
 - pkg:composer/mediaessenz/mail@v3.12.3
 - pkg:composer/mediaessenz/mail@v3.12.4
 - pkg:composer/mediaessenz/mail@v3.12.5
+- pkg:composer/mediaessenz/mail@v3.12.6
+- pkg:composer/mediaessenz/mail@v3.12.7
 - pkg:composer/mediaessenz/mail@v3.2.0
 - pkg:composer/mediaessenz/mail@v3.2.1
 - pkg:composer/mediaessenz/mail@v3.2.2
@@ -119,3 +121,7 @@
 - pkg:composer/mediaessenz/mail@v4.1.0
 - pkg:composer/mediaessenz/mail@v4.2.0
 - pkg:composer/mediaessenz/mail@v4.3.0
+- pkg:composer/mediaessenz/mail@v4.3.1
+- pkg:composer/mediaessenz/mail@v4.3.2
+- pkg:composer/mediaessenz/mail@v4.4.0
+- pkg:composer/mediaessenz/mail@v4.5.0
