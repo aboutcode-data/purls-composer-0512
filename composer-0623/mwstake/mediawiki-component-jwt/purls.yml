@@ -2,3 +2,4 @@
 - pkg:composer/mwstake/mediawiki-component-jwt@2.0.0
 - pkg:composer/mwstake/mediawiki-component-jwt@2.0.1
 - pkg:composer/mwstake/mediawiki-component-jwt@2.0.2
+- pkg:composer/mwstake/mediawiki-component-jwt@2.0.3
