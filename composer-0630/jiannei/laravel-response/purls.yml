@@ -52,3 +52,4 @@
 - pkg:composer/jiannei/laravel-response@v5.2.0
 - pkg:composer/jiannei/laravel-response@v6.0.0
 - pkg:composer/jiannei/laravel-response@v6.0.1
+- pkg:composer/jiannei/laravel-response@v7.0.0
