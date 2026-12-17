@@ -235,6 +235,7 @@
 - pkg:composer/laravel-lang/lang@20.3.0
 - pkg:composer/laravel-lang/lang@20.3.1
 - pkg:composer/laravel-lang/lang@20.4.0
+- pkg:composer/laravel-lang/lang@20.5.0
 - pkg:composer/laravel-lang/lang@3.0.0
 - pkg:composer/laravel-lang/lang@3.0.1
 - pkg:composer/laravel-lang/lang@3.0.10

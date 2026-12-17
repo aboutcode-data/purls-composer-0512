@@ -31,6 +31,7 @@
 - pkg:composer/laravel-lang/models@20.3.0
 - pkg:composer/laravel-lang/models@20.3.1
 - pkg:composer/laravel-lang/models@20.4.0
+- pkg:composer/laravel-lang/models@20.5.0
 - pkg:composer/laravel-lang/models@v1.0-ALPHA1
 - pkg:composer/laravel-lang/models@v1.0-BETA1
 - pkg:composer/laravel-lang/models@v1.0-BETA2

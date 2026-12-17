@@ -61,3 +61,4 @@
 - pkg:composer/laravel-lang/attributes@20.3.0
 - pkg:composer/laravel-lang/attributes@20.3.1
 - pkg:composer/laravel-lang/attributes@20.4.0
+- pkg:composer/laravel-lang/attributes@20.5.0
