@@ -24,6 +24,7 @@
 - pkg:composer/nadar/quill-delta-parser@2.9.0
 - pkg:composer/nadar/quill-delta-parser@3.0.0
 - pkg:composer/nadar/quill-delta-parser@3.1.0
+- pkg:composer/nadar/quill-delta-parser@3.10.0
 - pkg:composer/nadar/quill-delta-parser@3.2.0
 - pkg:composer/nadar/quill-delta-parser@3.2.1
 - pkg:composer/nadar/quill-delta-parser@3.3.0
@@ -36,3 +37,6 @@
 - pkg:composer/nadar/quill-delta-parser@3.7.0
 - pkg:composer/nadar/quill-delta-parser@3.7.1
 - pkg:composer/nadar/quill-delta-parser@3.8
+- pkg:composer/nadar/quill-delta-parser@3.9
+- pkg:composer/nadar/quill-delta-parser@3.9.1
+- pkg:composer/nadar/quill-delta-parser@3.9.2
