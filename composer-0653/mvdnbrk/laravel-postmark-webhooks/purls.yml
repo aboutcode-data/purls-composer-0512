@@ -19,3 +19,4 @@
 - pkg:composer/mvdnbrk/laravel-postmark-webhooks@v1.5.1
 - pkg:composer/mvdnbrk/laravel-postmark-webhooks@v1.6.0
 - pkg:composer/mvdnbrk/laravel-postmark-webhooks@v1.7.0
+- pkg:composer/mvdnbrk/laravel-postmark-webhooks@v2.0.0
