@@ -2,3 +2,5 @@
 - pkg:composer/manonkindt/craft-csv-export@1.0.1
 - pkg:composer/manonkindt/craft-csv-export@1.1.0
 - pkg:composer/manonkindt/craft-csv-export@1.1.1
+- pkg:composer/manonkindt/craft-csv-export@1.1.2
+- pkg:composer/manonkindt/craft-csv-export@1.1.3
