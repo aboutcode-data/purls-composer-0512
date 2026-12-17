@@ -11,3 +11,4 @@
 - pkg:composer/mantle-framework/testing-dependencies@v1.23.0
 - pkg:composer/mantle-framework/testing-dependencies@v1.24.0
 - pkg:composer/mantle-framework/testing-dependencies@v1.24.1
+- pkg:composer/mantle-framework/testing-dependencies@v1.25.0

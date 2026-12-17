@@ -32,6 +32,7 @@
 - pkg:composer/mantle-framework/framework-views@v1.23.0
 - pkg:composer/mantle-framework/framework-views@v1.24.0
 - pkg:composer/mantle-framework/framework-views@v1.24.1
+- pkg:composer/mantle-framework/framework-views@v1.25.0
 - pkg:composer/mantle-framework/framework-views@v1.8.2
 - pkg:composer/mantle-framework/framework-views@v1.8.3
 - pkg:composer/mantle-framework/framework-views@v1.8.4
