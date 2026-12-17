@@ -1,1 +1,4 @@
 - pkg:composer/mammothwp/wp-self-test@v2.2.5
+- pkg:composer/mammothwp/wp-self-test@v2.3.0
+- pkg:composer/mammothwp/wp-self-test@v2.3.1
+- pkg:composer/mammothwp/wp-self-test@v2.3.2
