@@ -22,7 +22,12 @@
 - pkg:composer/liberu-maintenance/maintenance-laravel@v2.0.5
 - pkg:composer/liberu-maintenance/maintenance-laravel@v2.0.6
 - pkg:composer/liberu-maintenance/maintenance-laravel@v2.1.0
+- pkg:composer/liberu-maintenance/maintenance-laravel@v2.10.0
 - pkg:composer/liberu-maintenance/maintenance-laravel@v2.2.0
 - pkg:composer/liberu-maintenance/maintenance-laravel@v2.3.0
 - pkg:composer/liberu-maintenance/maintenance-laravel@v2.4.0
 - pkg:composer/liberu-maintenance/maintenance-laravel@v2.5.0
+- pkg:composer/liberu-maintenance/maintenance-laravel@v2.6.0
+- pkg:composer/liberu-maintenance/maintenance-laravel@v2.7.0
+- pkg:composer/liberu-maintenance/maintenance-laravel@v2.8.0
+- pkg:composer/liberu-maintenance/maintenance-laravel@v2.9.0
