@@ -34,3 +34,5 @@
 - pkg:composer/liberusoftware/identity-filament@1.7.5
 - pkg:composer/liberusoftware/identity-filament@1.8.0
 - pkg:composer/liberusoftware/identity-filament@1.8.1
+- pkg:composer/liberusoftware/identity-filament@1.8.2
+- pkg:composer/liberusoftware/identity-filament@1.8.3
