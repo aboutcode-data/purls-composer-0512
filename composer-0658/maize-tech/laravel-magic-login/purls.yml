@@ -11,3 +11,7 @@
 - pkg:composer/maize-tech/laravel-magic-login@2.3.0
 - pkg:composer/maize-tech/laravel-magic-login@2.4.0
 - pkg:composer/maize-tech/laravel-magic-login@2.5.0
+- pkg:composer/maize-tech/laravel-magic-login@2.6.0
+- pkg:composer/maize-tech/laravel-magic-login@2.7.0
+- pkg:composer/maize-tech/laravel-magic-login@2.7.1
+- pkg:composer/maize-tech/laravel-magic-login@2.7.2
