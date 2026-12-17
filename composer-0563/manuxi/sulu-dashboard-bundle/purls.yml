@@ -10,3 +10,5 @@
 - pkg:composer/manuxi/sulu-dashboard-bundle@v1.6.3
 - pkg:composer/manuxi/sulu-dashboard-bundle@v1.6.4
 - pkg:composer/manuxi/sulu-dashboard-bundle@v1.6.5
+- pkg:composer/manuxi/sulu-dashboard-bundle@v1.7.0
+- pkg:composer/manuxi/sulu-dashboard-bundle@v1.8.0
