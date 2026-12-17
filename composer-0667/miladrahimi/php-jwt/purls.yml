@@ -22,3 +22,4 @@
 - pkg:composer/miladrahimi/php-jwt@v3.3.0
 - pkg:composer/miladrahimi/php-jwt@v3.3.1
 - pkg:composer/miladrahimi/php-jwt@v3.4.0
+- pkg:composer/miladrahimi/php-jwt@v3.5.0
