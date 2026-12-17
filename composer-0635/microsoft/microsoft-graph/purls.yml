@@ -209,6 +209,8 @@
 - pkg:composer/microsoft/microsoft-graph@v3.1.0
 - pkg:composer/microsoft/microsoft-graph@v3.10.0
 - pkg:composer/microsoft/microsoft-graph@v3.11.0
+- pkg:composer/microsoft/microsoft-graph@v3.12.0
+- pkg:composer/microsoft/microsoft-graph@v3.13.0
 - pkg:composer/microsoft/microsoft-graph@v3.2.0
 - pkg:composer/microsoft/microsoft-graph@v3.3.0
 - pkg:composer/microsoft/microsoft-graph@v3.4.0
