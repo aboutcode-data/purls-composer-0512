@@ -394,6 +394,7 @@
 - pkg:composer/moonshine/moonshine@4.20.0
 - pkg:composer/moonshine/moonshine@4.20.1
 - pkg:composer/moonshine/moonshine@4.21.0
+- pkg:composer/moonshine/moonshine@4.21.1
 - pkg:composer/moonshine/moonshine@4.3.0
 - pkg:composer/moonshine/moonshine@4.3.1
 - pkg:composer/moonshine/moonshine@4.3.2
@@ -415,4 +416,5 @@
 - pkg:composer/moonshine/moonshine@4.9.0
 - pkg:composer/moonshine/moonshine@4.9.1
 - pkg:composer/moonshine/moonshine@5.0.0
+- pkg:composer/moonshine/moonshine@5.1.0
 - pkg:composer/moonshine/moonshine@v2.23.4
