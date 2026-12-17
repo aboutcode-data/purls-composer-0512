@@ -35,3 +35,4 @@
 - pkg:composer/magefan/module-google-tag-manager@2.7.3
 - pkg:composer/magefan/module-google-tag-manager@2.7.4
 - pkg:composer/magefan/module-google-tag-manager@2.8.0
+- pkg:composer/magefan/module-google-tag-manager@2.8.2
