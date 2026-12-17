@@ -10,3 +10,4 @@
 - pkg:composer/mock-server/mockserver-client@9.2.0
 - pkg:composer/mock-server/mockserver-client@9.3.0
 - pkg:composer/mock-server/mockserver-client@9.4.0
+- pkg:composer/mock-server/mockserver-client@9.4.1
