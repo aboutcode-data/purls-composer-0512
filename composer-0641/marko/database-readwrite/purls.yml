@@ -3,6 +3,10 @@
 - pkg:composer/marko/database-readwrite@0.12.0
 - pkg:composer/marko/database-readwrite@0.13.0
 - pkg:composer/marko/database-readwrite@0.14.0
+- pkg:composer/marko/database-readwrite@0.15.0
+- pkg:composer/marko/database-readwrite@0.16.0
+- pkg:composer/marko/database-readwrite@0.16.1
+- pkg:composer/marko/database-readwrite@0.17.0
 - pkg:composer/marko/database-readwrite@0.7.0
 - pkg:composer/marko/database-readwrite@0.8.0
 - pkg:composer/marko/database-readwrite@0.8.1
