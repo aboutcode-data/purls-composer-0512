@@ -81,6 +81,7 @@
 - pkg:composer/miptliot/vps-tools@1.43.1
 - pkg:composer/miptliot/vps-tools@1.43.2
 - pkg:composer/miptliot/vps-tools@1.43.3
+- pkg:composer/miptliot/vps-tools@1.43.4
 - pkg:composer/miptliot/vps-tools@1.5.0
 - pkg:composer/miptliot/vps-tools@1.5.1
 - pkg:composer/miptliot/vps-tools@1.5.2
