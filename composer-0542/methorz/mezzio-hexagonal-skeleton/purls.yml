@@ -7,3 +7,8 @@
 - pkg:composer/methorz/mezzio-hexagonal-skeleton@v2.0.0
 - pkg:composer/methorz/mezzio-hexagonal-skeleton@v3.0.0
 - pkg:composer/methorz/mezzio-hexagonal-skeleton@v3.1.0
+- pkg:composer/methorz/mezzio-hexagonal-skeleton@v3.1.1
+- pkg:composer/methorz/mezzio-hexagonal-skeleton@v3.2.0
+- pkg:composer/methorz/mezzio-hexagonal-skeleton@v3.3.0
+- pkg:composer/methorz/mezzio-hexagonal-skeleton@v3.3.1
+- pkg:composer/methorz/mezzio-hexagonal-skeleton@v3.3.2

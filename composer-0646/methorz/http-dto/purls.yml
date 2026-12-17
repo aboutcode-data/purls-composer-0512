@@ -7,3 +7,8 @@
 - pkg:composer/methorz/http-dto@v2.1.3
 - pkg:composer/methorz/http-dto@v2.2.0
 - pkg:composer/methorz/http-dto@v2.2.1
+- pkg:composer/methorz/http-dto@v3.0.0
+- pkg:composer/methorz/http-dto@v3.0.1
+- pkg:composer/methorz/http-dto@v4.0.0
+- pkg:composer/methorz/http-dto@v4.1.0
+- pkg:composer/methorz/http-dto@v4.1.1
