@@ -23,6 +23,7 @@
 - pkg:composer/maikuolan/phpmussel@v1.15.4
 - pkg:composer/maikuolan/phpmussel@v1.15.5
 - pkg:composer/maikuolan/phpmussel@v1.15.6
+- pkg:composer/maikuolan/phpmussel@v1.15.7
 - pkg:composer/maikuolan/phpmussel@v1.2.0
 - pkg:composer/maikuolan/phpmussel@v1.3.0
 - pkg:composer/maikuolan/phpmussel@v1.3.1
@@ -51,6 +52,7 @@
 - pkg:composer/maikuolan/phpmussel@v2.4.4
 - pkg:composer/maikuolan/phpmussel@v2.4.5
 - pkg:composer/maikuolan/phpmussel@v2.4.6
+- pkg:composer/maikuolan/phpmussel@v2.4.7
 - pkg:composer/maikuolan/phpmussel@v3.0.0
 - pkg:composer/maikuolan/phpmussel@v3.0.1
 - pkg:composer/maikuolan/phpmussel@v3.0.2
@@ -77,3 +79,6 @@
 - pkg:composer/maikuolan/phpmussel@v3.7.1
 - pkg:composer/maikuolan/phpmussel@v3.7.2
 - pkg:composer/maikuolan/phpmussel@v3.7.3
+- pkg:composer/maikuolan/phpmussel@v3.8.0
+- pkg:composer/maikuolan/phpmussel@v3.9.0
+- pkg:composer/maikuolan/phpmussel@v3.9.1
