@@ -129,6 +129,7 @@
 - pkg:composer/mpl/matomo@5.14.1
 - pkg:composer/mpl/matomo@5.14.2
 - pkg:composer/mpl/matomo@5.14.3
+- pkg:composer/mpl/matomo@5.14.4
 - pkg:composer/mpl/matomo@5.2.0
 - pkg:composer/mpl/matomo@5.2.1
 - pkg:composer/mpl/matomo@5.2.2
@@ -147,3 +148,4 @@
 - pkg:composer/mpl/matomo@5.8.0
 - pkg:composer/mpl/matomo@5.9.0
 - pkg:composer/mpl/matomo@6.0.0
+- pkg:composer/mpl/matomo@6.0.1
