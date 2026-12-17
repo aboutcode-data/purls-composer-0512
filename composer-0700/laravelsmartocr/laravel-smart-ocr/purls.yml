@@ -1,3 +1,4 @@
+- pkg:composer/laravelsmartocr/laravel-smart-ocr@4.2.1
 - pkg:composer/laravelsmartocr/laravel-smart-ocr@v1.0.0
 - pkg:composer/laravelsmartocr/laravel-smart-ocr@v1.0.1
 - pkg:composer/laravelsmartocr/laravel-smart-ocr@v1.0.2
@@ -7,3 +8,6 @@
 - pkg:composer/laravelsmartocr/laravel-smart-ocr@v2.1.0
 - pkg:composer/laravelsmartocr/laravel-smart-ocr@v2.2.0
 - pkg:composer/laravelsmartocr/laravel-smart-ocr@v3.0.0
+- pkg:composer/laravelsmartocr/laravel-smart-ocr@v4.0.0
+- pkg:composer/laravelsmartocr/laravel-smart-ocr@v4.1.0
+- pkg:composer/laravelsmartocr/laravel-smart-ocr@v4.2.0
