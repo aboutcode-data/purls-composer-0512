@@ -48,6 +48,9 @@
 - pkg:composer/monei/module-monei-payment@2.5.3
 - pkg:composer/monei/module-monei-payment@2.5.4
 - pkg:composer/monei/module-monei-payment@2.5.5
+- pkg:composer/monei/module-monei-payment@2.6.0
+- pkg:composer/monei/module-monei-payment@2.6.1
+- pkg:composer/monei/module-monei-payment@2.6.2
 - pkg:composer/monei/module-monei-payment@v1.0.0
 - pkg:composer/monei/module-monei-payment@v1.1.0
 - pkg:composer/monei/module-monei-payment@v1.1.1
