@@ -22,3 +22,5 @@
 - pkg:composer/mgamadeus/ddd-argus@1.5.2
 - pkg:composer/mgamadeus/ddd-argus@1.6.0
 - pkg:composer/mgamadeus/ddd-argus@1.7.0
+- pkg:composer/mgamadeus/ddd-argus@2.0.0
+- pkg:composer/mgamadeus/ddd-argus@2.0.1
