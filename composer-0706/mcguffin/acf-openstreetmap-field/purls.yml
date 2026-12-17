@@ -29,3 +29,4 @@
 - pkg:composer/mcguffin/acf-openstreetmap-field@1.5.7
 - pkg:composer/mcguffin/acf-openstreetmap-field@1.6.0
 - pkg:composer/mcguffin/acf-openstreetmap-field@1.6.1
+- pkg:composer/mcguffin/acf-openstreetmap-field@1.6.2
