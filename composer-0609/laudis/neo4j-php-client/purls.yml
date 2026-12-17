@@ -78,3 +78,4 @@
 - pkg:composer/laudis/neo4j-php-client@3.6.1
 - pkg:composer/laudis/neo4j-php-client@3.7.0
 - pkg:composer/laudis/neo4j-php-client@3.7.1
+- pkg:composer/laudis/neo4j-php-client@3.8.0
