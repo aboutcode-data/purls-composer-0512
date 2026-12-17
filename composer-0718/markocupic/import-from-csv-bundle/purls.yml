@@ -85,3 +85,4 @@
 - pkg:composer/markocupic/import-from-csv-bundle@5.5.0
 - pkg:composer/markocupic/import-from-csv-bundle@5.5.1
 - pkg:composer/markocupic/import-from-csv-bundle@5.5.2
+- pkg:composer/markocupic/import-from-csv-bundle@5.5.3
