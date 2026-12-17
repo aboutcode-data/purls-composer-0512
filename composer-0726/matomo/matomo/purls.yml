@@ -1059,4 +1059,5 @@
 - pkg:composer/matomo/matomo@6.1.0-b5.20261214180431
 - pkg:composer/matomo/matomo@6.1.0-b5.20261215180501
 - pkg:composer/matomo/matomo@6.1.0-b5.20261216180340
+- pkg:composer/matomo/matomo@6.1.0-b5.20261217180309
 - pkg:composer/matomo/matomo@6.1.0-rc1
