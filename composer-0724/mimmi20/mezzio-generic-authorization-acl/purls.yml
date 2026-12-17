@@ -23,6 +23,7 @@
 - pkg:composer/mimmi20/mezzio-generic-authorization-acl@4.0.7
 - pkg:composer/mimmi20/mezzio-generic-authorization-acl@4.0.8
 - pkg:composer/mimmi20/mezzio-generic-authorization-acl@4.0.9
+- pkg:composer/mimmi20/mezzio-generic-authorization-acl@4.10.0
 - pkg:composer/mimmi20/mezzio-generic-authorization-acl@5.0.0
 - pkg:composer/mimmi20/mezzio-generic-authorization-acl@5.0.1
 - pkg:composer/mimmi20/mezzio-generic-authorization-acl@5.0.2
@@ -31,3 +32,4 @@
 - pkg:composer/mimmi20/mezzio-generic-authorization-acl@5.0.5
 - pkg:composer/mimmi20/mezzio-generic-authorization-acl@5.0.6
 - pkg:composer/mimmi20/mezzio-generic-authorization-acl@5.0.7
+- pkg:composer/mimmi20/mezzio-generic-authorization-acl@5.0.8
