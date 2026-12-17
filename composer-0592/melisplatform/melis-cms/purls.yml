@@ -100,6 +100,9 @@
 - pkg:composer/melisplatform/melis-cms@v5.3.9
 - pkg:composer/melisplatform/melis-cms@v6.0.0
 - pkg:composer/melisplatform/melis-cms@v6.0.1
+- pkg:composer/melisplatform/melis-cms@v6.0.10
+- pkg:composer/melisplatform/melis-cms@v6.0.11
+- pkg:composer/melisplatform/melis-cms@v6.0.12
 - pkg:composer/melisplatform/melis-cms@v6.0.2
 - pkg:composer/melisplatform/melis-cms@v6.0.3
 - pkg:composer/melisplatform/melis-cms@v6.0.4
@@ -107,3 +110,4 @@
 - pkg:composer/melisplatform/melis-cms@v6.0.6
 - pkg:composer/melisplatform/melis-cms@v6.0.7
 - pkg:composer/melisplatform/melis-cms@v6.0.8
+- pkg:composer/melisplatform/melis-cms@v6.0.9
