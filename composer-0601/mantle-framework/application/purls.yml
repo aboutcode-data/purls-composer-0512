@@ -68,6 +68,7 @@
 - pkg:composer/mantle-framework/application@v1.23.0
 - pkg:composer/mantle-framework/application@v1.24.0
 - pkg:composer/mantle-framework/application@v1.24.1
+- pkg:composer/mantle-framework/application@v1.25.0
 - pkg:composer/mantle-framework/application@v1.3.0
 - pkg:composer/mantle-framework/application@v1.3.1
 - pkg:composer/mantle-framework/application@v1.3.2
