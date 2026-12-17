@@ -26,3 +26,6 @@
 - pkg:composer/masterpuffin/dbstore@3.4.0
 - pkg:composer/masterpuffin/dbstore@4.0.0
 - pkg:composer/masterpuffin/dbstore@4.0.1
+- pkg:composer/masterpuffin/dbstore@5.0.0
+- pkg:composer/masterpuffin/dbstore@5.0.1
+- pkg:composer/masterpuffin/dbstore@6.0.0
