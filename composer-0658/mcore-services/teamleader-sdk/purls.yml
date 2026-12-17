@@ -39,10 +39,6 @@
 - pkg:composer/mcore-services/teamleader-sdk@v2.3.1
 - pkg:composer/mcore-services/teamleader-sdk@v2.3.2
 - pkg:composer/mcore-services/teamleader-sdk@v3.0.0
-- pkg:composer/mcore-services/teamleader-sdk@v3.0.0-beta.1
-- pkg:composer/mcore-services/teamleader-sdk@v3.0.0-beta.2
-- pkg:composer/mcore-services/teamleader-sdk@v3.0.0-rc.1
-- pkg:composer/mcore-services/teamleader-sdk@v3.0.0-rc.2
 - pkg:composer/mcore-services/teamleader-sdk@v3.1.0
 - pkg:composer/mcore-services/teamleader-sdk@v3.2.0
 - pkg:composer/mcore-services/teamleader-sdk@v3.3.0
@@ -56,3 +52,7 @@
 - pkg:composer/mcore-services/teamleader-sdk@v3.6.0
 - pkg:composer/mcore-services/teamleader-sdk@v3.6.1
 - pkg:composer/mcore-services/teamleader-sdk@v3.7.0
+- pkg:composer/mcore-services/teamleader-sdk@v3.7.1
+- pkg:composer/mcore-services/teamleader-sdk@v3.7.2
+- pkg:composer/mcore-services/teamleader-sdk@v3.8.0
+- pkg:composer/mcore-services/teamleader-sdk@v3.8.0-beta.1
