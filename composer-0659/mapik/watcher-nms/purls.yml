@@ -80,6 +80,9 @@
 - pkg:composer/mapik/watcher-nms@5.0.0
 - pkg:composer/mapik/watcher-nms@5.1.0
 - pkg:composer/mapik/watcher-nms@5.1.1
+- pkg:composer/mapik/watcher-nms@5.10.0
+- pkg:composer/mapik/watcher-nms@5.11.0
+- pkg:composer/mapik/watcher-nms@5.11.1
 - pkg:composer/mapik/watcher-nms@5.2.0
 - pkg:composer/mapik/watcher-nms@5.3.0
 - pkg:composer/mapik/watcher-nms@5.3.1
@@ -101,3 +104,5 @@
 - pkg:composer/mapik/watcher-nms@5.8.0
 - pkg:composer/mapik/watcher-nms@5.8.1
 - pkg:composer/mapik/watcher-nms@5.9.0
+- pkg:composer/mapik/watcher-nms@5.9.1
+- pkg:composer/mapik/watcher-nms@5.9.2
