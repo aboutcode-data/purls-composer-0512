@@ -12,3 +12,4 @@
 - pkg:composer/marketdataapp/sdk-php@v0.6.2-beta
 - pkg:composer/marketdataapp/sdk-php@v1.0.0
 - pkg:composer/marketdataapp/sdk-php@v1.1.0
+- pkg:composer/marketdataapp/sdk-php@v1.2.0
