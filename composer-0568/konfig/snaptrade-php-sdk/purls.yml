@@ -320,3 +320,4 @@
 - pkg:composer/konfig/snaptrade-php-sdk@v3.0.81
 - pkg:composer/konfig/snaptrade-php-sdk@v3.0.9
 - pkg:composer/konfig/snaptrade-php-sdk@v3.1.0
+- pkg:composer/konfig/snaptrade-php-sdk@v3.1.1
