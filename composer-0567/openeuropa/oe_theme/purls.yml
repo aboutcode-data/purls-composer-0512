@@ -306,6 +306,7 @@
 - pkg:composer/openeuropa/oe_theme@0.6.202611100750
 - pkg:composer/openeuropa/oe_theme@0.6.202611131250
 - pkg:composer/openeuropa/oe_theme@0.6.202611171720
+- pkg:composer/openeuropa/oe_theme@0.6.202612071140
 - pkg:composer/openeuropa/oe_theme@0.6.3
 - pkg:composer/openeuropa/oe_theme@0.6046.202510011502
 - pkg:composer/openeuropa/oe_theme@0.6046.202510011514
@@ -420,6 +421,20 @@
 - pkg:composer/openeuropa/oe_theme@0.7504.202611091020
 - pkg:composer/openeuropa/oe_theme@0.7529.202611101445
 - pkg:composer/openeuropa/oe_theme@0.7550.202611131845
+- pkg:composer/openeuropa/oe_theme@0.7633.202611271235
+- pkg:composer/openeuropa/oe_theme@0.7633.202611271410
+- pkg:composer/openeuropa/oe_theme@0.7633.202611271510
+- pkg:composer/openeuropa/oe_theme@0.7633.202612011355
+- pkg:composer/openeuropa/oe_theme@0.7633.202612041045
+- pkg:composer/openeuropa/oe_theme@0.7647.202612041410
+- pkg:composer/openeuropa/oe_theme@0.7647.202612041415
+- pkg:composer/openeuropa/oe_theme@0.7647.202612041530
+- pkg:composer/openeuropa/oe_theme@0.7647.202612141215
+- pkg:composer/openeuropa/oe_theme@0.7647.202612141220
+- pkg:composer/openeuropa/oe_theme@0.7709.202612101120
+- pkg:composer/openeuropa/oe_theme@0.7744.202612171710
+- pkg:composer/openeuropa/oe_theme@0.7744.202612181405
+- pkg:composer/openeuropa/oe_theme@0.7744.202612181445
 - pkg:composer/openeuropa/oe_theme@0.8.0
 - pkg:composer/openeuropa/oe_theme@0.9.0
 - pkg:composer/openeuropa/oe_theme@1.0.0
@@ -559,3 +574,4 @@
 - pkg:composer/openeuropa/oe_theme@6.0.0-alpha3
 - pkg:composer/openeuropa/oe_theme@6.1.0
 - pkg:composer/openeuropa/oe_theme@6.2.0
+- pkg:composer/openeuropa/oe_theme@6.3.0
