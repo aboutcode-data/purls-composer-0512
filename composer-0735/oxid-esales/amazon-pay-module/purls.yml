@@ -95,6 +95,9 @@
 - pkg:composer/oxid-esales/amazon-pay-module@v2.3.0-rc.6
 - pkg:composer/oxid-esales/amazon-pay-module@v2.3.1
 - pkg:composer/oxid-esales/amazon-pay-module@v2.3.1-rc.1
+- pkg:composer/oxid-esales/amazon-pay-module@v2.4.0
+- pkg:composer/oxid-esales/amazon-pay-module@v2.4.0-rc.1
+- pkg:composer/oxid-esales/amazon-pay-module@v2.4.0-rc.2
 - pkg:composer/oxid-esales/amazon-pay-module@v3.1.5
 - pkg:composer/oxid-esales/amazon-pay-module@v3.1.5-rc1
 - pkg:composer/oxid-esales/amazon-pay-module@v3.1.6
@@ -124,3 +127,7 @@
 - pkg:composer/oxid-esales/amazon-pay-module@v3.3.1
 - pkg:composer/oxid-esales/amazon-pay-module@v3.3.1-rc.1
 - pkg:composer/oxid-esales/amazon-pay-module@v3.3.2-rc.1
+- pkg:composer/oxid-esales/amazon-pay-module@v3.4.0
+- pkg:composer/oxid-esales/amazon-pay-module@v3.4.0-rc.1
+- pkg:composer/oxid-esales/amazon-pay-module@v3.4.0-rc.2
+- pkg:composer/oxid-esales/amazon-pay-module@v3.4.0-rc.3
