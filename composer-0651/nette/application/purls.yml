@@ -81,3 +81,4 @@
 - pkg:composer/nette/application@v3.3.0
 - pkg:composer/nette/application@v3.3.0-RC
 - pkg:composer/nette/application@v3.3.1
+- pkg:composer/nette/application@v3.3.2-RC1
