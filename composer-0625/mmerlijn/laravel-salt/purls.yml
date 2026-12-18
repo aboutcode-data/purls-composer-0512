@@ -44,6 +44,7 @@
 - pkg:composer/mmerlijn/laravel-salt@v1.1.58
 - pkg:composer/mmerlijn/laravel-salt@v1.2
 - pkg:composer/mmerlijn/laravel-salt@v1.2.1
+- pkg:composer/mmerlijn/laravel-salt@v1.2.10
 - pkg:composer/mmerlijn/laravel-salt@v1.2.2
 - pkg:composer/mmerlijn/laravel-salt@v1.2.3
 - pkg:composer/mmerlijn/laravel-salt@v1.2.4
