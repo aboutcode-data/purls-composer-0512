@@ -6,3 +6,5 @@
 - pkg:composer/omnipack/marketplace@v2.0.1
 - pkg:composer/omnipack/marketplace@v2.1.0
 - pkg:composer/omnipack/marketplace@v3.0.0
+- pkg:composer/omnipack/marketplace@v4.0.0
+- pkg:composer/omnipack/marketplace@v4.0.1
