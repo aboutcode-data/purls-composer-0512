@@ -86,6 +86,8 @@
 - pkg:composer/milpa/devtools@v0.53.0
 - pkg:composer/milpa/devtools@v0.54.0
 - pkg:composer/milpa/devtools@v0.54.1
+- pkg:composer/milpa/devtools@v0.55.0
+- pkg:composer/milpa/devtools@v0.55.1
 - pkg:composer/milpa/devtools@v0.6.0
 - pkg:composer/milpa/devtools@v0.7.0
 - pkg:composer/milpa/devtools@v0.7.1
