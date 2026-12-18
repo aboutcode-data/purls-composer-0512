@@ -44,3 +44,8 @@
 - pkg:composer/open-y-subprojects/openy_node_alert@2.4.2
 - pkg:composer/open-y-subprojects/openy_node_alert@2.4.3
 - pkg:composer/open-y-subprojects/openy_node_alert@2.5.0
+- pkg:composer/open-y-subprojects/openy_node_alert@2.6.0
+- pkg:composer/open-y-subprojects/openy_node_alert@2.6.1
+- pkg:composer/open-y-subprojects/openy_node_alert@3.0.0
+- pkg:composer/open-y-subprojects/openy_node_alert@3.0.1
+- pkg:composer/open-y-subprojects/openy_node_alert@3.0.2
