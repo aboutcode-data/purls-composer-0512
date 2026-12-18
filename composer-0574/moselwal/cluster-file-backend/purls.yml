@@ -52,6 +52,7 @@
 - pkg:composer/moselwal/cluster-file-backend@v2.8.14
 - pkg:composer/moselwal/cluster-file-backend@v2.8.15
 - pkg:composer/moselwal/cluster-file-backend@v2.8.16
+- pkg:composer/moselwal/cluster-file-backend@v2.8.17
 - pkg:composer/moselwal/cluster-file-backend@v2.8.2
 - pkg:composer/moselwal/cluster-file-backend@v2.8.3
 - pkg:composer/moselwal/cluster-file-backend@v2.8.4
