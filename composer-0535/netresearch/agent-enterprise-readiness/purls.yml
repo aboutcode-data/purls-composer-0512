@@ -31,6 +31,8 @@
 - pkg:composer/netresearch/agent-enterprise-readiness@v4.2.1
 - pkg:composer/netresearch/agent-enterprise-readiness@v4.20.0
 - pkg:composer/netresearch/agent-enterprise-readiness@v4.20.1
+- pkg:composer/netresearch/agent-enterprise-readiness@v4.20.2
+- pkg:composer/netresearch/agent-enterprise-readiness@v4.20.3
 - pkg:composer/netresearch/agent-enterprise-readiness@v4.3.0
 - pkg:composer/netresearch/agent-enterprise-readiness@v4.3.1
 - pkg:composer/netresearch/agent-enterprise-readiness@v4.3.2
