@@ -9,6 +9,9 @@
 - pkg:composer/paysera/lib-checkout-integration-sdk@3.13.1
 - pkg:composer/paysera/lib-checkout-integration-sdk@3.2.0
 - pkg:composer/paysera/lib-checkout-integration-sdk@3.2.1
+- pkg:composer/paysera/lib-checkout-integration-sdk@3.20.0
+- pkg:composer/paysera/lib-checkout-integration-sdk@3.21.0
+- pkg:composer/paysera/lib-checkout-integration-sdk@3.22.0
 - pkg:composer/paysera/lib-checkout-integration-sdk@3.4.0
 - pkg:composer/paysera/lib-checkout-integration-sdk@3.5.0
 - pkg:composer/paysera/lib-checkout-integration-sdk@3.6.0
