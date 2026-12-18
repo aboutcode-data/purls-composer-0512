@@ -13,6 +13,7 @@
 - pkg:composer/oliweb/statamic-cap@v1.17.1
 - pkg:composer/oliweb/statamic-cap@v1.17.2
 - pkg:composer/oliweb/statamic-cap@v1.17.3
+- pkg:composer/oliweb/statamic-cap@v1.17.4
 - pkg:composer/oliweb/statamic-cap@v1.2.0
 - pkg:composer/oliweb/statamic-cap@v1.3.0
 - pkg:composer/oliweb/statamic-cap@v1.4.0
