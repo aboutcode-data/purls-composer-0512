@@ -15,3 +15,6 @@
 - pkg:composer/ownerpro/nfsen-php-sdk@v3.0.0-rc2
 - pkg:composer/ownerpro/nfsen-php-sdk@v3.0.0-rc3
 - pkg:composer/ownerpro/nfsen-php-sdk@v3.0.0-rc4
+- pkg:composer/ownerpro/nfsen-php-sdk@v3.0.0-rc5
+- pkg:composer/ownerpro/nfsen-php-sdk@v3.0.0-rc6
+- pkg:composer/ownerpro/nfsen-php-sdk@v3.0.0-rc7
