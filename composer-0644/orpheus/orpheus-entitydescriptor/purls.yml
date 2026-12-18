@@ -30,3 +30,4 @@
 - pkg:composer/orpheus/orpheus-entitydescriptor@v4.0.0
 - pkg:composer/orpheus/orpheus-entitydescriptor@v4.0.1
 - pkg:composer/orpheus/orpheus-entitydescriptor@v4.1.0
+- pkg:composer/orpheus/orpheus-entitydescriptor@v4.1.1
