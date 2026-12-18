@@ -3,6 +3,7 @@
 - pkg:composer/nodus-it/livewire-datatables@v0.10.1
 - pkg:composer/nodus-it/livewire-datatables@v0.10.2
 - pkg:composer/nodus-it/livewire-datatables@v0.10.3
+- pkg:composer/nodus-it/livewire-datatables@v0.10.4
 - pkg:composer/nodus-it/livewire-datatables@v0.2
 - pkg:composer/nodus-it/livewire-datatables@v0.3
 - pkg:composer/nodus-it/livewire-datatables@v0.4
