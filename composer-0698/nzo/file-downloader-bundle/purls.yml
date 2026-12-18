@@ -13,3 +13,4 @@
 - pkg:composer/nzo/file-downloader-bundle@v4.1.0
 - pkg:composer/nzo/file-downloader-bundle@v4.2.0
 - pkg:composer/nzo/file-downloader-bundle@v4.3.0
+- pkg:composer/nzo/file-downloader-bundle@v5.0.0
