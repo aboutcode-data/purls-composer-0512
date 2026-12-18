@@ -1,2 +1,3 @@
 - pkg:composer/o3-shop/shop-demodata-installer@v1.0.0
 - pkg:composer/o3-shop/shop-demodata-installer@v1.0.1
+- pkg:composer/o3-shop/shop-demodata-installer@v2.0.0-beta1
