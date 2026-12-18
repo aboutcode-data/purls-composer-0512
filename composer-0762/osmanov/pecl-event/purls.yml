@@ -1,3 +1,6 @@
 - pkg:composer/osmanov/pecl-event@3.1.5
 - pkg:composer/osmanov/pecl-event@3.1.6
 - pkg:composer/osmanov/pecl-event@3.2.0
+- pkg:composer/osmanov/pecl-event@4.0.0
+- pkg:composer/osmanov/pecl-event@4.0.1
+- pkg:composer/osmanov/pecl-event@4.0.2
