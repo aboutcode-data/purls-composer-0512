@@ -36,6 +36,10 @@
 - pkg:composer/netresearch/nr-vault@v1.1.0
 - pkg:composer/netresearch/nr-vault@v1.10.0
 - pkg:composer/netresearch/nr-vault@v1.11.0
+- pkg:composer/netresearch/nr-vault@v1.12.0
+- pkg:composer/netresearch/nr-vault@v1.13.0
+- pkg:composer/netresearch/nr-vault@v1.13.1
+- pkg:composer/netresearch/nr-vault@v1.13.2
 - pkg:composer/netresearch/nr-vault@v1.2.0
 - pkg:composer/netresearch/nr-vault@v1.3.0
 - pkg:composer/netresearch/nr-vault@v1.4.0

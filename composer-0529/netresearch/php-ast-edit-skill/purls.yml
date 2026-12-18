@@ -14,3 +14,5 @@
 - pkg:composer/netresearch/php-ast-edit-skill@v2.0.0
 - pkg:composer/netresearch/php-ast-edit-skill@v2.0.1
 - pkg:composer/netresearch/php-ast-edit-skill@v2.0.2
+- pkg:composer/netresearch/php-ast-edit-skill@v3.0.0
+- pkg:composer/netresearch/php-ast-edit-skill@v3.0.1
