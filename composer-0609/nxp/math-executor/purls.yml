@@ -20,6 +20,7 @@
 - pkg:composer/nxp/math-executor@V2.1.7
 - pkg:composer/nxp/math-executor@V2.1.8
 - pkg:composer/nxp/math-executor@V2.1.9
+- pkg:composer/nxp/math-executor@V2.5.0
 - pkg:composer/nxp/math-executor@v0.1
 - pkg:composer/nxp/math-executor@v0.2
 - pkg:composer/nxp/math-executor@v0.3
@@ -43,3 +44,4 @@
 - pkg:composer/nxp/math-executor@v2.3.7
 - pkg:composer/nxp/math-executor@v2.3.8
 - pkg:composer/nxp/math-executor@v2.4.0
+- pkg:composer/nxp/math-executor@v2.4.1
