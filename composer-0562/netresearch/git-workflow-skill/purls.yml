@@ -71,6 +71,7 @@
 - pkg:composer/netresearch/git-workflow-skill@v1.46.1
 - pkg:composer/netresearch/git-workflow-skill@v1.46.2
 - pkg:composer/netresearch/git-workflow-skill@v1.47.0
+- pkg:composer/netresearch/git-workflow-skill@v1.48.0
 - pkg:composer/netresearch/git-workflow-skill@v1.5.0
 - pkg:composer/netresearch/git-workflow-skill@v1.5.1
 - pkg:composer/netresearch/git-workflow-skill@v1.5.2
