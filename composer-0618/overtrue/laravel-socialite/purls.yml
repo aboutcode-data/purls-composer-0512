@@ -9,3 +9,4 @@
 - pkg:composer/overtrue/laravel-socialite@4.0.0
 - pkg:composer/overtrue/laravel-socialite@4.0.1
 - pkg:composer/overtrue/laravel-socialite@4.1.0
+- pkg:composer/overtrue/laravel-socialite@4.1.1
