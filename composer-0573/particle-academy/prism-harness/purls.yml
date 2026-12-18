@@ -33,12 +33,16 @@
 - pkg:composer/particle-academy/prism-harness@v0.25.0
 - pkg:composer/particle-academy/prism-harness@v0.26.0
 - pkg:composer/particle-academy/prism-harness@v0.26.1
+- pkg:composer/particle-academy/prism-harness@v0.26.10
+- pkg:composer/particle-academy/prism-harness@v0.26.11
 - pkg:composer/particle-academy/prism-harness@v0.26.2
 - pkg:composer/particle-academy/prism-harness@v0.26.3
 - pkg:composer/particle-academy/prism-harness@v0.26.4
 - pkg:composer/particle-academy/prism-harness@v0.26.5
 - pkg:composer/particle-academy/prism-harness@v0.26.6
 - pkg:composer/particle-academy/prism-harness@v0.26.7
+- pkg:composer/particle-academy/prism-harness@v0.26.8
+- pkg:composer/particle-academy/prism-harness@v0.26.9
 - pkg:composer/particle-academy/prism-harness@v0.3.0
 - pkg:composer/particle-academy/prism-harness@v0.4.0
 - pkg:composer/particle-academy/prism-harness@v0.5.0
