@@ -50,3 +50,9 @@
 - pkg:composer/northwestern-sysdev/northwestern-laravel-starter@v3.2.0
 - pkg:composer/northwestern-sysdev/northwestern-laravel-starter@v3.3.0
 - pkg:composer/northwestern-sysdev/northwestern-laravel-starter@v3.4.0
+- pkg:composer/northwestern-sysdev/northwestern-laravel-starter@v3.5.0
+- pkg:composer/northwestern-sysdev/northwestern-laravel-starter@v3.6.0
+- pkg:composer/northwestern-sysdev/northwestern-laravel-starter@v3.7.0
+- pkg:composer/northwestern-sysdev/northwestern-laravel-starter@v3.7.1
+- pkg:composer/northwestern-sysdev/northwestern-laravel-starter@v3.8.0
+- pkg:composer/northwestern-sysdev/northwestern-laravel-starter@v3.8.1
