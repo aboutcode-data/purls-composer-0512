@@ -62,6 +62,8 @@
 - pkg:composer/openfed/openfed@12.5.5
 - pkg:composer/openfed/openfed@12.6.0
 - pkg:composer/openfed/openfed@12.6.1
+- pkg:composer/openfed/openfed@12.6.10
+- pkg:composer/openfed/openfed@12.6.11
 - pkg:composer/openfed/openfed@12.6.2
 - pkg:composer/openfed/openfed@12.6.3
 - pkg:composer/openfed/openfed@12.6.4
@@ -69,10 +71,15 @@
 - pkg:composer/openfed/openfed@12.6.6
 - pkg:composer/openfed/openfed@12.6.7
 - pkg:composer/openfed/openfed@12.6.8
+- pkg:composer/openfed/openfed@12.6.9
 - pkg:composer/openfed/openfed@13.6.0
 - pkg:composer/openfed/openfed@13.6.1
 - pkg:composer/openfed/openfed@13.6.10
 - pkg:composer/openfed/openfed@13.6.11
+- pkg:composer/openfed/openfed@13.6.12
+- pkg:composer/openfed/openfed@13.6.13
+- pkg:composer/openfed/openfed@13.6.14
+- pkg:composer/openfed/openfed@13.6.15
 - pkg:composer/openfed/openfed@13.6.2
 - pkg:composer/openfed/openfed@13.6.3
 - pkg:composer/openfed/openfed@13.6.4
@@ -85,3 +92,5 @@
 - pkg:composer/openfed/openfed@14.0.0-alpha2
 - pkg:composer/openfed/openfed@14.0.0-alpha3
 - pkg:composer/openfed/openfed@14.0.0-alpha4
+- pkg:composer/openfed/openfed@14.0.0-alpha5
+- pkg:composer/openfed/openfed@14.0.0-alpha6
