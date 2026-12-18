@@ -28,3 +28,4 @@
 - pkg:composer/overtrue/flysystem-cos@5.1.9
 - pkg:composer/overtrue/flysystem-cos@5.2.0
 - pkg:composer/overtrue/flysystem-cos@5.2.1
+- pkg:composer/overtrue/flysystem-cos@5.2.2
