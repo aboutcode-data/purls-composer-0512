@@ -87,6 +87,7 @@
 - pkg:composer/parsely/wp-parsely@3.25.0
 - pkg:composer/parsely/wp-parsely@3.25.1
 - pkg:composer/parsely/wp-parsely@3.26.0
+- pkg:composer/parsely/wp-parsely@3.26.1
 - pkg:composer/parsely/wp-parsely@3.3.0
 - pkg:composer/parsely/wp-parsely@3.3.1
 - pkg:composer/parsely/wp-parsely@3.3.2
