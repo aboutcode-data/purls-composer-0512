@@ -36,3 +36,5 @@
 - pkg:composer/paymenter/paymenter@v1.5.7
 - pkg:composer/paymenter/paymenter@v1.5.8
 - pkg:composer/paymenter/paymenter@v1.5.9
+- pkg:composer/paymenter/paymenter@v1.6.0
+- pkg:composer/paymenter/paymenter@v1.6.1
