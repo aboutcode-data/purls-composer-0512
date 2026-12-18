@@ -38,3 +38,4 @@
 - pkg:composer/om/icalparser@v4.1.4
 - pkg:composer/om/icalparser@v5.0.0
 - pkg:composer/om/icalparser@v5.0.1
+- pkg:composer/om/icalparser@v5.0.2
