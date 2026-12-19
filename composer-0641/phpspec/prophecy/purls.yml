@@ -43,6 +43,7 @@
 - pkg:composer/phpspec/prophecy@v1.25.0
 - pkg:composer/phpspec/prophecy@v1.26.0
 - pkg:composer/phpspec/prophecy@v1.26.1
+- pkg:composer/phpspec/prophecy@v1.27.0
 - pkg:composer/phpspec/prophecy@v1.3.0
 - pkg:composer/phpspec/prophecy@v1.3.1
 - pkg:composer/phpspec/prophecy@v1.4.1
