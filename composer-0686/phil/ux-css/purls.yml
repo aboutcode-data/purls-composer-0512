@@ -5,3 +5,6 @@
 - pkg:composer/phil/ux-css@0.4.0-alpha
 - pkg:composer/phil/ux-css@0.5.0-alpha
 - pkg:composer/phil/ux-css@0.6.0-alpha
+- pkg:composer/phil/ux-css@0.6.1-alpha
+- pkg:composer/phil/ux-css@0.6.2-alpha
+- pkg:composer/phil/ux-css@0.7.0-alpha

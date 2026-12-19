@@ -1,2 +1,4 @@
 - pkg:composer/phil/text-diff@0.1.0-alpha
 - pkg:composer/phil/text-diff@0.1.1-alpha
+- pkg:composer/phil/text-diff@0.2.0-alpha
+- pkg:composer/phil/text-diff@0.3.0-alpha
