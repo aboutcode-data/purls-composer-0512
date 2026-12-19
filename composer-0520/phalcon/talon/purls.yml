@@ -12,3 +12,5 @@
 - pkg:composer/phalcon/talon@v1.0.2
 - pkg:composer/phalcon/talon@v1.0.3
 - pkg:composer/phalcon/talon@v1.0.4
+- pkg:composer/phalcon/talon@v1.0.5
+- pkg:composer/phalcon/talon@v2.0.0
