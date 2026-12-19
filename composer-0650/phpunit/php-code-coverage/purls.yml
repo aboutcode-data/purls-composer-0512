@@ -71,6 +71,7 @@
 - pkg:composer/phpunit/php-code-coverage@12.4.0
 - pkg:composer/phpunit/php-code-coverage@12.5.0
 - pkg:composer/phpunit/php-code-coverage@12.5.1
+- pkg:composer/phpunit/php-code-coverage@12.5.10
 - pkg:composer/phpunit/php-code-coverage@12.5.2
 - pkg:composer/phpunit/php-code-coverage@12.5.3
 - pkg:composer/phpunit/php-code-coverage@12.5.4
@@ -78,6 +79,7 @@
 - pkg:composer/phpunit/php-code-coverage@12.5.6
 - pkg:composer/phpunit/php-code-coverage@12.5.7
 - pkg:composer/phpunit/php-code-coverage@12.5.8
+- pkg:composer/phpunit/php-code-coverage@12.5.9
 - pkg:composer/phpunit/php-code-coverage@13.0.0
 - pkg:composer/phpunit/php-code-coverage@13.0.1
 - pkg:composer/phpunit/php-code-coverage@13.0.2
@@ -109,6 +111,11 @@
 - pkg:composer/phpunit/php-code-coverage@14.5.0
 - pkg:composer/phpunit/php-code-coverage@14.5.1
 - pkg:composer/phpunit/php-code-coverage@14.5.2
+- pkg:composer/phpunit/php-code-coverage@14.6.0
+- pkg:composer/phpunit/php-code-coverage@14.6.1
+- pkg:composer/phpunit/php-code-coverage@14.6.2
+- pkg:composer/phpunit/php-code-coverage@14.6.3
+- pkg:composer/phpunit/php-code-coverage@14.6.4
 - pkg:composer/phpunit/php-code-coverage@2.0.0
 - pkg:composer/phpunit/php-code-coverage@2.0.1
 - pkg:composer/phpunit/php-code-coverage@2.0.10
