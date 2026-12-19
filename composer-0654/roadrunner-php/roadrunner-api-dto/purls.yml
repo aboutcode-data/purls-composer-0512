@@ -22,3 +22,6 @@
 - pkg:composer/roadrunner-php/roadrunner-api-dto@v2.1.0
 - pkg:composer/roadrunner-php/roadrunner-api-dto@v2.2.0
 - pkg:composer/roadrunner-php/roadrunner-api-dto@v2.3.0
+- pkg:composer/roadrunner-php/roadrunner-api-dto@v2.4.0
+- pkg:composer/roadrunner-php/roadrunner-api-dto@v2.5.0
+- pkg:composer/roadrunner-php/roadrunner-api-dto@v2.6.0
