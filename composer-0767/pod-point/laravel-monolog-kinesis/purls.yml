@@ -8,3 +8,6 @@
 - pkg:composer/pod-point/laravel-monolog-kinesis@v4.0.0
 - pkg:composer/pod-point/laravel-monolog-kinesis@v4.0.1
 - pkg:composer/pod-point/laravel-monolog-kinesis@v4.0.2
+- pkg:composer/pod-point/laravel-monolog-kinesis@v4.1.0
+- pkg:composer/pod-point/laravel-monolog-kinesis@v4.2.0
+- pkg:composer/pod-point/laravel-monolog-kinesis@v4.3.0
