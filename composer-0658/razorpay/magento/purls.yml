@@ -75,4 +75,5 @@
 - pkg:composer/razorpay/magento@4.2.3
 - pkg:composer/razorpay/magento@4.2.4
 - pkg:composer/razorpay/magento@4.2.5
+- pkg:composer/razorpay/magento@4.3.0
 - pkg:composer/razorpay/magento@v2.2.0
