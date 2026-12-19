@@ -56,3 +56,4 @@
 - pkg:composer/reinfi/zf-dependency-injection@7.2.0
 - pkg:composer/reinfi/zf-dependency-injection@7.3.0
 - pkg:composer/reinfi/zf-dependency-injection@7.3.1
+- pkg:composer/reinfi/zf-dependency-injection@v8.0.0
