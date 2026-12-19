@@ -1,1 +1,2 @@
 - pkg:composer/php-io-extensions/gstreamer@v0.11.0
+- pkg:composer/php-io-extensions/gstreamer@v0.11.3
