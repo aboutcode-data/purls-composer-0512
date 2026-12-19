@@ -59,3 +59,5 @@
 - pkg:composer/predis/predis@v3.7.0
 - pkg:composer/predis/predis@v3.7.1
 - pkg:composer/predis/predis@v3.8.0
+- pkg:composer/predis/predis@v3.8.1
+- pkg:composer/predis/predis@v3.8.2
