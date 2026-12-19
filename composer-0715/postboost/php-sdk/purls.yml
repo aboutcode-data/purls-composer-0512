@@ -60,6 +60,7 @@
 - pkg:composer/postboost/php-sdk@1.64.2
 - pkg:composer/postboost/php-sdk@1.66.1
 - pkg:composer/postboost/php-sdk@1.66.3
+- pkg:composer/postboost/php-sdk@1.66.4
 - pkg:composer/postboost/php-sdk@1.8.0
 - pkg:composer/postboost/php-sdk@v1.0.0
 - pkg:composer/postboost/php-sdk@v1.1.0
