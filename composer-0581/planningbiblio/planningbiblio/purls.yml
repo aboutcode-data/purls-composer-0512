@@ -196,6 +196,8 @@
 - pkg:composer/planningbiblio/planningbiblio@v25.10.28
 - pkg:composer/planningbiblio/planningbiblio@v25.10.29
 - pkg:composer/planningbiblio/planningbiblio@v25.10.30
+- pkg:composer/planningbiblio/planningbiblio@v25.10.31
+- pkg:composer/planningbiblio/planningbiblio@v25.10.32
 - pkg:composer/planningbiblio/planningbiblio@v26.04.00
 - pkg:composer/planningbiblio/planningbiblio@v26.04.01
 - pkg:composer/planningbiblio/planningbiblio@v26.04.02
@@ -211,7 +213,15 @@
 - pkg:composer/planningbiblio/planningbiblio@v26.04.12
 - pkg:composer/planningbiblio/planningbiblio@v26.04.13
 - pkg:composer/planningbiblio/planningbiblio@v26.04.14
+- pkg:composer/planningbiblio/planningbiblio@v26.04.15
+- pkg:composer/planningbiblio/planningbiblio@v26.04.16
+- pkg:composer/planningbiblio/planningbiblio@v26.04.17
+- pkg:composer/planningbiblio/planningbiblio@v26.04.18
 - pkg:composer/planningbiblio/planningbiblio@v26.10.00
 - pkg:composer/planningbiblio/planningbiblio@v26.10.01
 - pkg:composer/planningbiblio/planningbiblio@v26.10.02
 - pkg:composer/planningbiblio/planningbiblio@v26.10.03
+- pkg:composer/planningbiblio/planningbiblio@v26.10.04
+- pkg:composer/planningbiblio/planningbiblio@v26.10.05
+- pkg:composer/planningbiblio/planningbiblio@v26.10.06
+- pkg:composer/planningbiblio/planningbiblio@v26.10.07
