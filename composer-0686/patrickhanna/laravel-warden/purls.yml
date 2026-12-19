@@ -34,6 +34,7 @@
 - pkg:composer/patrickhanna/laravel-warden@v4.14.1
 - pkg:composer/patrickhanna/laravel-warden@v4.15.0
 - pkg:composer/patrickhanna/laravel-warden@v4.15.1
+- pkg:composer/patrickhanna/laravel-warden@v4.15.2
 - pkg:composer/patrickhanna/laravel-warden@v4.2.0
 - pkg:composer/patrickhanna/laravel-warden@v4.3.0
 - pkg:composer/patrickhanna/laravel-warden@v4.3.1
