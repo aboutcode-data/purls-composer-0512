@@ -17,3 +17,7 @@
 - pkg:composer/raxos/barcode@3.1.0
 - pkg:composer/raxos/barcode@3.2.0
 - pkg:composer/raxos/barcode@3.3.0
+- pkg:composer/raxos/barcode@3.3.1
+- pkg:composer/raxos/barcode@3.3.2
+- pkg:composer/raxos/barcode@3.3.3
+- pkg:composer/raxos/barcode@3.3.4
