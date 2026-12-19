@@ -23,3 +23,4 @@
 - pkg:composer/playerarm123/laravel-workflow-kit@v0.2.8
 - pkg:composer/playerarm123/laravel-workflow-kit@v0.2.9
 - pkg:composer/playerarm123/laravel-workflow-kit@v0.3.0
+- pkg:composer/playerarm123/laravel-workflow-kit@v0.3.1

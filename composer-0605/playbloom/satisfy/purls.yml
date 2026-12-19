@@ -35,3 +35,5 @@
 - pkg:composer/playbloom/satisfy@3.6.2
 - pkg:composer/playbloom/satisfy@3.6.3
 - pkg:composer/playbloom/satisfy@3.7.0
+- pkg:composer/playbloom/satisfy@3.8.0
+- pkg:composer/playbloom/satisfy@3.9.0
