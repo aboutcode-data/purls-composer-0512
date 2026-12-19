@@ -10,3 +10,6 @@
 - pkg:composer/proxyrequest/php-sdk@v4.4.0
 - pkg:composer/proxyrequest/php-sdk@v4.4.1
 - pkg:composer/proxyrequest/php-sdk@v4.4.2
+- pkg:composer/proxyrequest/php-sdk@v4.5.0
+- pkg:composer/proxyrequest/php-sdk@v4.6.0
+- pkg:composer/proxyrequest/php-sdk@v4.7.0
