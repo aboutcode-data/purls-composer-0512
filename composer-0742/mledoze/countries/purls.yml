@@ -16,3 +16,4 @@
 - pkg:composer/mledoze/countries@4.1.1
 - pkg:composer/mledoze/countries@5.0.0
 - pkg:composer/mledoze/countries@5.1.0
+- pkg:composer/mledoze/countries@v6.0.0-beta1
