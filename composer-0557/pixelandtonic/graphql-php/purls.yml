@@ -68,6 +68,9 @@
 - pkg:composer/pixelandtonic/graphql-php@v14.11.1
 - pkg:composer/pixelandtonic/graphql-php@v14.11.10
 - pkg:composer/pixelandtonic/graphql-php@v14.11.10.1
+- pkg:composer/pixelandtonic/graphql-php@v14.11.10.2
+- pkg:composer/pixelandtonic/graphql-php@v14.11.10.3
+- pkg:composer/pixelandtonic/graphql-php@v14.11.10.4
 - pkg:composer/pixelandtonic/graphql-php@v14.11.2
 - pkg:composer/pixelandtonic/graphql-php@v14.11.3
 - pkg:composer/pixelandtonic/graphql-php@v14.11.4
