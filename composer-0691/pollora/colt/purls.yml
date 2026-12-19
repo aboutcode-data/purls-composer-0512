@@ -3,3 +3,4 @@
 - pkg:composer/pollora/colt@11.0.0
 - pkg:composer/pollora/colt@11.1.0
 - pkg:composer/pollora/colt@9.0
+- pkg:composer/pollora/colt@v11.1.1

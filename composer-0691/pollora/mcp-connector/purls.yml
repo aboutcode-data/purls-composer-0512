@@ -7,3 +7,6 @@
 - pkg:composer/pollora/mcp-connector@v1.6.0
 - pkg:composer/pollora/mcp-connector@v1.6.1
 - pkg:composer/pollora/mcp-connector@v1.7.0
+- pkg:composer/pollora/mcp-connector@v1.8.0
+- pkg:composer/pollora/mcp-connector@v1.8.1
+- pkg:composer/pollora/mcp-connector@v3.0.0
