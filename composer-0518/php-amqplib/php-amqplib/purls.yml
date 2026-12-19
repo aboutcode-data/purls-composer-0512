@@ -80,3 +80,4 @@
 - pkg:composer/php-amqplib/php-amqplib@v3.7.3
 - pkg:composer/php-amqplib/php-amqplib@v3.7.4
 - pkg:composer/php-amqplib/php-amqplib@v3.7.5
+- pkg:composer/php-amqplib/php-amqplib@v3.8.0
