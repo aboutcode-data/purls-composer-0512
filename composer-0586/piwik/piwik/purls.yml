@@ -1061,4 +1061,5 @@
 - pkg:composer/piwik/piwik@6.1.0-b5.20261216180340
 - pkg:composer/piwik/piwik@6.1.0-b5.20261217180309
 - pkg:composer/piwik/piwik@6.1.0-b5.20261218180313
+- pkg:composer/piwik/piwik@6.1.0-b5.20261219180311
 - pkg:composer/piwik/piwik@6.1.0-rc1
