@@ -5,6 +5,13 @@
 - pkg:composer/power-components/turbine@v0.13.0
 - pkg:composer/power-components/turbine@v0.14.0
 - pkg:composer/power-components/turbine@v0.14.1
+- pkg:composer/power-components/turbine@v0.14.2
+- pkg:composer/power-components/turbine@v0.14.3
+- pkg:composer/power-components/turbine@v0.15.0
+- pkg:composer/power-components/turbine@v0.16.0
+- pkg:composer/power-components/turbine@v0.17.0
+- pkg:composer/power-components/turbine@v0.17.1
+- pkg:composer/power-components/turbine@v0.17.2
 - pkg:composer/power-components/turbine@v0.2.0
 - pkg:composer/power-components/turbine@v0.3.0
 - pkg:composer/power-components/turbine@v0.4.0
