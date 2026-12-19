@@ -7,3 +7,5 @@
 - pkg:composer/putyourlightson/craft-cache-igniter@2.0.0
 - pkg:composer/putyourlightson/craft-cache-igniter@2.0.0-beta.1
 - pkg:composer/putyourlightson/craft-cache-igniter@2.1.0
+- pkg:composer/putyourlightson/craft-cache-igniter@2.2.0
+- pkg:composer/putyourlightson/craft-cache-igniter@2.2.1
