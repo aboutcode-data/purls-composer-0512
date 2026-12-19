@@ -56,3 +56,4 @@
 - pkg:composer/robuust/craft-heroku-internal@3.2.3
 - pkg:composer/robuust/craft-heroku-internal@3.2.4
 - pkg:composer/robuust/craft-heroku-internal@3.2.5
+- pkg:composer/robuust/craft-heroku-internal@3.3.0
