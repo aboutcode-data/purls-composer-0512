@@ -33,3 +33,4 @@
 - pkg:composer/ratepay/php-library@1.8.4
 - pkg:composer/ratepay/php-library@1.8.5
 - pkg:composer/ratepay/php-library@2.0.0
+- pkg:composer/ratepay/php-library@2.0.2
