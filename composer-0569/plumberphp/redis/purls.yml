@@ -1,2 +1,4 @@
 - pkg:composer/plumberphp/redis@v0.8.1
 - pkg:composer/plumberphp/redis@v0.8.2
+- pkg:composer/plumberphp/redis@v1.0.0
+- pkg:composer/plumberphp/redis@v1.0.0-RC1
