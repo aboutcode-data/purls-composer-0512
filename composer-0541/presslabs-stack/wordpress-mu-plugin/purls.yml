@@ -14,6 +14,8 @@
 - pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.1.7
 - pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.1.8
 - pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.1.9
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.10.0
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.11.0-rc.1
 - pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.2.0
 - pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.3.0
 - pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.3.1
@@ -22,3 +24,13 @@
 - pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.5.1
 - pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.5.2
 - pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.5.3
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.5.4
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.5.5
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.6.0
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.7.0
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.7.1
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.7.2
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.7.3
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.8.0
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.9.0
+- pkg:composer/presslabs-stack/wordpress-mu-plugin@v0.9.1
