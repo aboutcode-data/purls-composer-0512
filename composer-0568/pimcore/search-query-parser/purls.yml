@@ -24,3 +24,4 @@
 - pkg:composer/pimcore/search-query-parser@v2026.1.0
 - pkg:composer/pimcore/search-query-parser@v2026.2.0
 - pkg:composer/pimcore/search-query-parser@v2026.3.0
+- pkg:composer/pimcore/search-query-parser@v2026.4.0

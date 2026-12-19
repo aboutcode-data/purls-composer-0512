@@ -30,6 +30,7 @@
 - pkg:composer/pimcore/object-merger@v2026.3.1
 - pkg:composer/pimcore/object-merger@v2026.3.5
 - pkg:composer/pimcore/object-merger@v2026.3.6
+- pkg:composer/pimcore/object-merger@v2026.4.0
 - pkg:composer/pimcore/object-merger@v3.0.0
 - pkg:composer/pimcore/object-merger@v3.0.1
 - pkg:composer/pimcore/object-merger@v3.0.10
