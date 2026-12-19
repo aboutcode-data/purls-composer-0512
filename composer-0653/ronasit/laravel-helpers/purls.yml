@@ -173,3 +173,4 @@
 - pkg:composer/ronasit/laravel-helpers@3.8.1
 - pkg:composer/ronasit/laravel-helpers@3.8.2
 - pkg:composer/ronasit/laravel-helpers@3.8.3
+- pkg:composer/ronasit/laravel-helpers@3.9.0
