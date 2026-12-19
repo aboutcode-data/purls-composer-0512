@@ -1,3 +1,4 @@
+- pkg:composer/phake/phake@4.6.3
 - pkg:composer/phake/phake@V2.0.0
 - pkg:composer/phake/phake@v1.0.3
 - pkg:composer/phake/phake@v1.0.4
@@ -49,4 +50,9 @@
 - pkg:composer/phake/phake@v4.6.0
 - pkg:composer/phake/phake@v4.6.1
 - pkg:composer/phake/phake@v4.6.2
+- pkg:composer/phake/phake@v4.6.4
+- pkg:composer/phake/phake@v4.6.5
 - pkg:composer/phake/phake@v4.7.0
+- pkg:composer/phake/phake@v4.7.1
+- pkg:composer/phake/phake@v4.7.2
+- pkg:composer/phake/phake@v4.7.3
