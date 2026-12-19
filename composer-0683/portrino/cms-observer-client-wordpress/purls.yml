@@ -3,3 +3,6 @@
 - pkg:composer/portrino/cms-observer-client-wordpress@2.0.2
 - pkg:composer/portrino/cms-observer-client-wordpress@2.0.3
 - pkg:composer/portrino/cms-observer-client-wordpress@2.0.4
+- pkg:composer/portrino/cms-observer-client-wordpress@2.0.5
+- pkg:composer/portrino/cms-observer-client-wordpress@2.0.6
+- pkg:composer/portrino/cms-observer-client-wordpress@2.1.0
