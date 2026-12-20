@@ -14,3 +14,5 @@
 - pkg:composer/smile/module-store-delivery@1.1.9
 - pkg:composer/smile/module-store-delivery@2.0.0
 - pkg:composer/smile/module-store-delivery@2.0.1
+- pkg:composer/smile/module-store-delivery@2.0.2
+- pkg:composer/smile/module-store-delivery@2.1.0
