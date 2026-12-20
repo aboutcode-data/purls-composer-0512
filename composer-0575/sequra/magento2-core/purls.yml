@@ -80,3 +80,4 @@
 - pkg:composer/sequra/magento2-core@3.2.0
 - pkg:composer/sequra/magento2-core@3.2.1
 - pkg:composer/sequra/magento2-core@3.2.2
+- pkg:composer/sequra/magento2-core@3.3.0
