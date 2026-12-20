@@ -39,3 +39,5 @@
 - pkg:composer/scalapay/scalapay-magento-2@4.3.4
 - pkg:composer/scalapay/scalapay-magento-2@4.3.5
 - pkg:composer/scalapay/scalapay-magento-2@4.3.6
+- pkg:composer/scalapay/scalapay-magento-2@4.3.7
+- pkg:composer/scalapay/scalapay-magento-2@4.4.0
