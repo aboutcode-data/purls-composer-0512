@@ -51,3 +51,4 @@
 - pkg:composer/small/swoole-patterns@26.0.0
 - pkg:composer/small/swoole-patterns@26.1.0
 - pkg:composer/small/swoole-patterns@26.1.1
+- pkg:composer/small/swoole-patterns@26.1.2
