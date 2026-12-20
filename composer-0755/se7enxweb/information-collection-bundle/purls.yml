@@ -1,3 +1,4 @@
+- pkg:composer/se7enxweb/information-collection-bundle@4.0.0.1
 - pkg:composer/se7enxweb/information-collection-bundle@v0.1
 - pkg:composer/se7enxweb/information-collection-bundle@v0.2
 - pkg:composer/se7enxweb/information-collection-bundle@v0.3
@@ -63,3 +64,4 @@
 - pkg:composer/se7enxweb/information-collection-bundle@v3.0.0-alpha6
 - pkg:composer/se7enxweb/information-collection-bundle@v3.0.0-alpha7
 - pkg:composer/se7enxweb/information-collection-bundle@v3.0.1
+- pkg:composer/se7enxweb/information-collection-bundle@v5.0.0

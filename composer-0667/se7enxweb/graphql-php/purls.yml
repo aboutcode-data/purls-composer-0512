@@ -22,6 +22,8 @@
 - pkg:composer/se7enxweb/graphql-php@v0.13.10
 - pkg:composer/se7enxweb/graphql-php@v0.13.11
 - pkg:composer/se7enxweb/graphql-php@v0.13.12
+- pkg:composer/se7enxweb/graphql-php@v0.13.13
+- pkg:composer/se7enxweb/graphql-php@v0.13.14
 - pkg:composer/se7enxweb/graphql-php@v0.13.2
 - pkg:composer/se7enxweb/graphql-php@v0.13.3
 - pkg:composer/se7enxweb/graphql-php@v0.13.4
@@ -76,6 +78,7 @@
 - pkg:composer/se7enxweb/graphql-php@v14.11.0
 - pkg:composer/se7enxweb/graphql-php@v14.11.1
 - pkg:composer/se7enxweb/graphql-php@v14.11.11
+- pkg:composer/se7enxweb/graphql-php@v14.11.12
 - pkg:composer/se7enxweb/graphql-php@v14.11.2
 - pkg:composer/se7enxweb/graphql-php@v14.11.3
 - pkg:composer/se7enxweb/graphql-php@v14.11.4
