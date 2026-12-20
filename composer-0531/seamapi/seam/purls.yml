@@ -221,7 +221,16 @@
 - pkg:composer/seamapi/seam@v4.40.0
 - pkg:composer/seamapi/seam@v4.41.0
 - pkg:composer/seamapi/seam@v4.42.0
+- pkg:composer/seamapi/seam@v4.43.0
+- pkg:composer/seamapi/seam@v4.44.0
+- pkg:composer/seamapi/seam@v4.45.0
+- pkg:composer/seamapi/seam@v4.46.0
+- pkg:composer/seamapi/seam@v4.47.0
+- pkg:composer/seamapi/seam@v4.47.1
+- pkg:composer/seamapi/seam@v4.48.0
+- pkg:composer/seamapi/seam@v4.49.0
 - pkg:composer/seamapi/seam@v4.5.0
+- pkg:composer/seamapi/seam@v4.50.0
 - pkg:composer/seamapi/seam@v4.6.0
 - pkg:composer/seamapi/seam@v4.7.0
 - pkg:composer/seamapi/seam@v4.8.0
