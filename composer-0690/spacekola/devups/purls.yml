@@ -43,3 +43,7 @@
 - pkg:composer/spacekola/devups@v6.1.0
 - pkg:composer/spacekola/devups@v7.0.0
 - pkg:composer/spacekola/devups@v7.1.0
+- pkg:composer/spacekola/devups@v8.0.0
+- pkg:composer/spacekola/devups@v8.0.1
+- pkg:composer/spacekola/devups@v8.0.2
+- pkg:composer/spacekola/devups@v8.1.0
