@@ -13,3 +13,4 @@
 - pkg:composer/simple-as-fuck/php-performance-log@0.6.4
 - pkg:composer/simple-as-fuck/php-performance-log@0.6.5
 - pkg:composer/simple-as-fuck/php-performance-log@0.7.0
+- pkg:composer/simple-as-fuck/php-performance-log@0.8.0
