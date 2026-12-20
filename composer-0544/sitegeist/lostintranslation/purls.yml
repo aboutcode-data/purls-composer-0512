@@ -4,6 +4,8 @@
 - pkg:composer/sitegeist/lostintranslation@v2.0.0
 - pkg:composer/sitegeist/lostintranslation@v2.0.1
 - pkg:composer/sitegeist/lostintranslation@v2.1.0
+- pkg:composer/sitegeist/lostintranslation@v2.10.0
+- pkg:composer/sitegeist/lostintranslation@v2.10.1
 - pkg:composer/sitegeist/lostintranslation@v2.2.0
 - pkg:composer/sitegeist/lostintranslation@v2.3.0
 - pkg:composer/sitegeist/lostintranslation@v2.3.1
@@ -30,3 +32,4 @@
 - pkg:composer/sitegeist/lostintranslation@v3.3.0
 - pkg:composer/sitegeist/lostintranslation@v3.3.1
 - pkg:composer/sitegeist/lostintranslation@v3.3.2
+- pkg:composer/sitegeist/lostintranslation@v3.3.3
