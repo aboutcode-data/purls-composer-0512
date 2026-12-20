@@ -41,6 +41,13 @@
 - pkg:composer/se7enxweb/explayouts-ui-api@v1.3.39
 - pkg:composer/se7enxweb/explayouts-ui-api@v1.3.4
 - pkg:composer/se7enxweb/explayouts-ui-api@v1.3.40
+- pkg:composer/se7enxweb/explayouts-ui-api@v1.3.41
+- pkg:composer/se7enxweb/explayouts-ui-api@v1.3.42
+- pkg:composer/se7enxweb/explayouts-ui-api@v1.3.43
+- pkg:composer/se7enxweb/explayouts-ui-api@v1.3.44
+- pkg:composer/se7enxweb/explayouts-ui-api@v1.3.45
+- pkg:composer/se7enxweb/explayouts-ui-api@v1.3.46
+- pkg:composer/se7enxweb/explayouts-ui-api@v1.3.47
 - pkg:composer/se7enxweb/explayouts-ui-api@v1.3.5
 - pkg:composer/se7enxweb/explayouts-ui-api@v1.3.6
 - pkg:composer/se7enxweb/explayouts-ui-api@v1.3.7
