@@ -21,3 +21,5 @@
 - pkg:composer/simplesamlphp/saml11@v2.3.0
 - pkg:composer/simplesamlphp/saml11@v2.3.1
 - pkg:composer/simplesamlphp/saml11@v3.0.0
+- pkg:composer/simplesamlphp/saml11@v3.1.0
+- pkg:composer/simplesamlphp/saml11@v3.1.1
