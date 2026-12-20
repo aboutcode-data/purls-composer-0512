@@ -12,3 +12,4 @@
 - pkg:composer/sidecar/craft-analytics@2.0.1
 - pkg:composer/sidecar/craft-analytics@2.2.0
 - pkg:composer/sidecar/craft-analytics@2.3.0
+- pkg:composer/sidecar/craft-analytics@2.3.1
