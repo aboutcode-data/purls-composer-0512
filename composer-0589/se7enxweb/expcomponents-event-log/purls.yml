@@ -19,3 +19,5 @@
 - pkg:composer/se7enxweb/expcomponents-event-log@1.4rc1
 - pkg:composer/se7enxweb/expcomponents-event-log@1.5
 - pkg:composer/se7enxweb/expcomponents-event-log@1.5.1
+- pkg:composer/se7enxweb/expcomponents-event-log@1.5.2
+- pkg:composer/se7enxweb/expcomponents-event-log@1.5.3
