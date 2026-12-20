@@ -22,3 +22,5 @@
 - pkg:composer/splitbrain/php-archive@1.5.0
 - pkg:composer/splitbrain/php-archive@1.5.1
 - pkg:composer/splitbrain/php-archive@1.6.0
+- pkg:composer/splitbrain/php-archive@1.6.1
+- pkg:composer/splitbrain/php-archive@1.6.2
