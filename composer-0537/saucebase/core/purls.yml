@@ -43,3 +43,16 @@
 - pkg:composer/saucebase/core@v3.1.0
 - pkg:composer/saucebase/core@v3.1.1
 - pkg:composer/saucebase/core@v3.1.2
+- pkg:composer/saucebase/core@v3.2.1
+- pkg:composer/saucebase/core@v3.3.0
+- pkg:composer/saucebase/core@v3.3.1
+- pkg:composer/saucebase/core@v3.3.2
+- pkg:composer/saucebase/core@v3.3.3
+- pkg:composer/saucebase/core@v3.3.5
+- pkg:composer/saucebase/core@v3.4.0
+- pkg:composer/saucebase/core@v3.5.0
+- pkg:composer/saucebase/core@v3.5.1
+- pkg:composer/saucebase/core@v3.5.2
+- pkg:composer/saucebase/core@v3.5.3
+- pkg:composer/saucebase/core@v3.6.0
+- pkg:composer/saucebase/core@v3.7.0
