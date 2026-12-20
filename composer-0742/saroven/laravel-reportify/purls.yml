@@ -7,3 +7,5 @@
 - pkg:composer/saroven/laravel-reportify@v1.0.6
 - pkg:composer/saroven/laravel-reportify@v1.0.7
 - pkg:composer/saroven/laravel-reportify@v1.1.0
+- pkg:composer/saroven/laravel-reportify@v1.2.0
+- pkg:composer/saroven/laravel-reportify@v1.2.1
