@@ -8,3 +8,4 @@
 - pkg:composer/solophp/contracts@v1.7.0
 - pkg:composer/solophp/contracts@v1.8.0
 - pkg:composer/solophp/contracts@v1.9.0
+- pkg:composer/solophp/contracts@v1.9.1

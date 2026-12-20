@@ -10,3 +10,4 @@
 - pkg:composer/solophp/application@v3.2.0
 - pkg:composer/solophp/application@v4.0.0
 - pkg:composer/solophp/application@v4.0.1
+- pkg:composer/solophp/application@v4.1.0
