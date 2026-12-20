@@ -23,3 +23,5 @@
 - pkg:composer/silverstripe/silverstripe-search-sdk@4.0.1
 - pkg:composer/silverstripe/silverstripe-search-sdk@4.1.0
 - pkg:composer/silverstripe/silverstripe-search-sdk@4.2.0
+- pkg:composer/silverstripe/silverstripe-search-sdk@4.2.1
+- pkg:composer/silverstripe/silverstripe-search-sdk@4.3.0
