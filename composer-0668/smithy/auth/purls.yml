@@ -1,5 +1,10 @@
 - pkg:composer/smithy/auth@0.1.0-RC.1
+- pkg:composer/smithy/auth@0.1.0-RC.10
 - pkg:composer/smithy/auth@0.1.0-RC.2
 - pkg:composer/smithy/auth@0.1.0-RC.3
 - pkg:composer/smithy/auth@0.1.0-RC.4
 - pkg:composer/smithy/auth@0.1.0-RC.5
+- pkg:composer/smithy/auth@0.1.0-RC.6
+- pkg:composer/smithy/auth@0.1.0-RC.7
+- pkg:composer/smithy/auth@0.1.0-RC.8
+- pkg:composer/smithy/auth@0.1.0-RC.9
