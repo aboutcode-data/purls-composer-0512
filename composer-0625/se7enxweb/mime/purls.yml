@@ -138,6 +138,7 @@
 - pkg:composer/se7enxweb/mime@v5.4.43
 - pkg:composer/se7enxweb/mime@v5.4.45
 - pkg:composer/se7enxweb/mime@v5.4.55
+- pkg:composer/se7enxweb/mime@v5.4.59
 - pkg:composer/se7enxweb/mime@v5.4.7
 - pkg:composer/se7enxweb/mime@v5.4.8
 - pkg:composer/se7enxweb/mime@v5.4.9
