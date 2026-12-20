@@ -87,6 +87,7 @@
 - pkg:composer/shopgate/cart-integration-shopware6@3.10.4
 - pkg:composer/shopgate/cart-integration-shopware6@3.10.5
 - pkg:composer/shopgate/cart-integration-shopware6@3.10.6
+- pkg:composer/shopgate/cart-integration-shopware6@3.10.7
 - pkg:composer/shopgate/cart-integration-shopware6@3.2.0
 - pkg:composer/shopgate/cart-integration-shopware6@3.2.1
 - pkg:composer/shopgate/cart-integration-shopware6@3.3.0
