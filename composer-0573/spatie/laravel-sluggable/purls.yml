@@ -63,3 +63,4 @@
 - pkg:composer/spatie/laravel-sluggable@5.0.0
 - pkg:composer/spatie/laravel-sluggable@5.0.1
 - pkg:composer/spatie/laravel-sluggable@6.0.0
+- pkg:composer/spatie/laravel-sluggable@6.0.1
