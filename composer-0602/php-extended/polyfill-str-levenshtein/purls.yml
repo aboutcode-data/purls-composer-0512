@@ -63,6 +63,7 @@
 - pkg:composer/php-extended/polyfill-str-levenshtein@1.4.35
 - pkg:composer/php-extended/polyfill-str-levenshtein@1.4.36
 - pkg:composer/php-extended/polyfill-str-levenshtein@1.4.37
+- pkg:composer/php-extended/polyfill-str-levenshtein@1.4.38
 - pkg:composer/php-extended/polyfill-str-levenshtein@1.4.4
 - pkg:composer/php-extended/polyfill-str-levenshtein@1.4.5
 - pkg:composer/php-extended/polyfill-str-levenshtein@1.4.6
