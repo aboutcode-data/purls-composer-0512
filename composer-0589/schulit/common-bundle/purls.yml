@@ -65,3 +65,5 @@
 - pkg:composer/schulit/common-bundle@6.2.2
 - pkg:composer/schulit/common-bundle@6.2.3
 - pkg:composer/schulit/common-bundle@6.2.4
+- pkg:composer/schulit/common-bundle@6.2.5
+- pkg:composer/schulit/common-bundle@6.2.6
