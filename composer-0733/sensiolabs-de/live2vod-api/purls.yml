@@ -3,6 +3,13 @@
 - pkg:composer/sensiolabs-de/live2vod-api@1.100.0
 - pkg:composer/sensiolabs-de/live2vod-api@1.101.0
 - pkg:composer/sensiolabs-de/live2vod-api@1.102.0
+- pkg:composer/sensiolabs-de/live2vod-api@1.103.0
+- pkg:composer/sensiolabs-de/live2vod-api@1.104.0
+- pkg:composer/sensiolabs-de/live2vod-api@1.105.0
+- pkg:composer/sensiolabs-de/live2vod-api@1.106.0
+- pkg:composer/sensiolabs-de/live2vod-api@1.107.0
+- pkg:composer/sensiolabs-de/live2vod-api@1.108.0
+- pkg:composer/sensiolabs-de/live2vod-api@1.109.0
 - pkg:composer/sensiolabs-de/live2vod-api@1.11.0
 - pkg:composer/sensiolabs-de/live2vod-api@1.12.0
 - pkg:composer/sensiolabs-de/live2vod-api@1.13.0
