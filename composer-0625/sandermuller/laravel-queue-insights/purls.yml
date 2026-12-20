@@ -41,6 +41,7 @@
 - pkg:composer/sandermuller/laravel-queue-insights@0.38.4
 - pkg:composer/sandermuller/laravel-queue-insights@0.38.5
 - pkg:composer/sandermuller/laravel-queue-insights@0.39.0
+- pkg:composer/sandermuller/laravel-queue-insights@0.39.1
 - pkg:composer/sandermuller/laravel-queue-insights@0.4.0
 - pkg:composer/sandermuller/laravel-queue-insights@0.4.1
 - pkg:composer/sandermuller/laravel-queue-insights@0.5.0
