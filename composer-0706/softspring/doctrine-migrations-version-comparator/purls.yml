@@ -134,4 +134,5 @@
 - pkg:composer/softspring/doctrine-migrations-version-comparator@v6.0.3
 - pkg:composer/softspring/doctrine-migrations-version-comparator@v6.0.4
 - pkg:composer/softspring/doctrine-migrations-version-comparator@v6.0.5
+- pkg:composer/softspring/doctrine-migrations-version-comparator@v6.0.6
 - pkg:composer/softspring/doctrine-migrations-version-comparator@v6.1.0-alpha1
