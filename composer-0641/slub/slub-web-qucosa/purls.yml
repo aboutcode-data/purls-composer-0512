@@ -26,3 +26,8 @@
 - pkg:composer/slub/slub-web-qucosa@v1.2.7
 - pkg:composer/slub/slub-web-qucosa@v1.2.8
 - pkg:composer/slub/slub-web-qucosa@v1.2.9
+- pkg:composer/slub/slub-web-qucosa@v2.0.0
+- pkg:composer/slub/slub-web-qucosa@v2.0.1
+- pkg:composer/slub/slub-web-qucosa@v2.0.2
+- pkg:composer/slub/slub-web-qucosa@v2.0.3
+- pkg:composer/slub/slub-web-qucosa@v2.0.5
