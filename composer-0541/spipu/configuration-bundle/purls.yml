@@ -47,3 +47,4 @@
 - pkg:composer/spipu/configuration-bundle@v5.1.2
 - pkg:composer/spipu/configuration-bundle@v5.2.0
 - pkg:composer/spipu/configuration-bundle@v5.2.1
+- pkg:composer/spipu/configuration-bundle@v5.3.0
