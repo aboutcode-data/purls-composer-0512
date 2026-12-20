@@ -5,6 +5,7 @@
 - pkg:composer/simmcomm/content-api-client@0.12.0
 - pkg:composer/simmcomm/content-api-client@0.13.0
 - pkg:composer/simmcomm/content-api-client@0.13.1
+- pkg:composer/simmcomm/content-api-client@0.13.2
 - pkg:composer/simmcomm/content-api-client@0.2.0
 - pkg:composer/simmcomm/content-api-client@0.2.1
 - pkg:composer/simmcomm/content-api-client@0.2.2
@@ -26,3 +27,4 @@
 - pkg:composer/simmcomm/content-api-client@0.8.2
 - pkg:composer/simmcomm/content-api-client@0.9.0
 - pkg:composer/simmcomm/content-api-client@0.9.1
+- pkg:composer/simmcomm/content-api-client@1.0.0
