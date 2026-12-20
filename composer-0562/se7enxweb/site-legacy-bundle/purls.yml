@@ -10,6 +10,7 @@
 - pkg:composer/se7enxweb/site-legacy-bundle@1.4.1
 - pkg:composer/se7enxweb/site-legacy-bundle@1.4.2
 - pkg:composer/se7enxweb/site-legacy-bundle@1.4.3
+- pkg:composer/se7enxweb/site-legacy-bundle@v1.4.10
 - pkg:composer/se7enxweb/site-legacy-bundle@v1.4.4
 - pkg:composer/se7enxweb/site-legacy-bundle@v1.4.5
 - pkg:composer/se7enxweb/site-legacy-bundle@v1.4.6

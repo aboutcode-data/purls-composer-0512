@@ -93,6 +93,7 @@
 - pkg:composer/se7enxweb/site-bundle@v1.7.4
 - pkg:composer/se7enxweb/site-bundle@v1.7.5
 - pkg:composer/se7enxweb/site-bundle@v1.7.6
+- pkg:composer/se7enxweb/site-bundle@v1.7.7
 - pkg:composer/se7enxweb/site-bundle@v3.2.1.0
 - pkg:composer/se7enxweb/site-bundle@v3.2.1.1
 - pkg:composer/se7enxweb/site-bundle@v3.2.1.2
