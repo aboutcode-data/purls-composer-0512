@@ -1,5 +1,7 @@
 - pkg:composer/siberfx/rbac-permission@v1.0.0
 - pkg:composer/siberfx/rbac-permission@v1.1.0
+- pkg:composer/siberfx/rbac-permission@v1.10.0
+- pkg:composer/siberfx/rbac-permission@v1.11.0
 - pkg:composer/siberfx/rbac-permission@v1.2.0
 - pkg:composer/siberfx/rbac-permission@v1.3.0
 - pkg:composer/siberfx/rbac-permission@v1.4.0
