@@ -18,3 +18,5 @@
 - pkg:composer/semitexa/graphql@2026.10.08.0620
 - pkg:composer/semitexa/graphql@2026.11.19.1915
 - pkg:composer/semitexa/graphql@2026.11.23.0659
+- pkg:composer/semitexa/graphql@2026.12.08.0801
+- pkg:composer/semitexa/graphql@2026.12.13.1727
