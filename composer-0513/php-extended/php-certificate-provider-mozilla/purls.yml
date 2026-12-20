@@ -343,6 +343,8 @@
 - pkg:composer/php-extended/php-certificate-provider-mozilla@9.0.40
 - pkg:composer/php-extended/php-certificate-provider-mozilla@9.0.41
 - pkg:composer/php-extended/php-certificate-provider-mozilla@9.0.42
+- pkg:composer/php-extended/php-certificate-provider-mozilla@9.0.43
+- pkg:composer/php-extended/php-certificate-provider-mozilla@9.0.44
 - pkg:composer/php-extended/php-certificate-provider-mozilla@9.0.5
 - pkg:composer/php-extended/php-certificate-provider-mozilla@9.0.6
 - pkg:composer/php-extended/php-certificate-provider-mozilla@9.0.7
