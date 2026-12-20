@@ -26,3 +26,5 @@
 - pkg:composer/sirs/dataimporter@2.0.8
 - pkg:composer/sirs/dataimporter@2.0.9
 - pkg:composer/sirs/dataimporter@9.0
+- pkg:composer/sirs/dataimporter@v13.0.0
+- pkg:composer/sirs/dataimporter@v13.0.1
