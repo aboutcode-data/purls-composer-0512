@@ -12,3 +12,4 @@
 - pkg:composer/plumberphp/mcp@v0.8.2
 - pkg:composer/plumberphp/mcp@v1.0.0
 - pkg:composer/plumberphp/mcp@v1.0.0-RC1
+- pkg:composer/plumberphp/mcp@v1.0.1
