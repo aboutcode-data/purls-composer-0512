@@ -95,3 +95,5 @@
 - pkg:composer/teknoo/east-foundation-symfony@9.5.1
 - pkg:composer/teknoo/east-foundation-symfony@9.5.2
 - pkg:composer/teknoo/east-foundation-symfony@9.5.3
+- pkg:composer/teknoo/east-foundation-symfony@9.6.0
+- pkg:composer/teknoo/east-foundation-symfony@9.6.1
