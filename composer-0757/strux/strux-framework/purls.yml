@@ -24,3 +24,5 @@
 - pkg:composer/strux/strux-framework@v1.3.0
 - pkg:composer/strux/strux-framework@v1.4.0
 - pkg:composer/strux/strux-framework@v1.4.1
+- pkg:composer/strux/strux-framework@v1.4.2
+- pkg:composer/strux/strux-framework@v1.4.3
