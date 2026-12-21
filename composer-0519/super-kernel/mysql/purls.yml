@@ -1,0 +1,3 @@
+- pkg:composer/super-kernel/mysql@1.0.0-rc.11
+- pkg:composer/super-kernel/mysql@1.0.0-rc.12
+- pkg:composer/super-kernel/mysql@1.0.0-rc.13
