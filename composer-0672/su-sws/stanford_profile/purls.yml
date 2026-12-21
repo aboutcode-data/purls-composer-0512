@@ -74,6 +74,9 @@
 - pkg:composer/su-sws/stanford_profile@13.0.7
 - pkg:composer/su-sws/stanford_profile@13.0.8
 - pkg:composer/su-sws/stanford_profile@13.0.9
+- pkg:composer/su-sws/stanford_profile@13.1.0
+- pkg:composer/su-sws/stanford_profile@13.2.0
+- pkg:composer/su-sws/stanford_profile@13.2.1
 - pkg:composer/su-sws/stanford_profile@8.1.0
 - pkg:composer/su-sws/stanford_profile@8.1.0-alpha.1
 - pkg:composer/su-sws/stanford_profile@8.1.0-alpha.2
