@@ -152,3 +152,17 @@
 - pkg:composer/sunaoka/aws-sdk-php-structures@3.407.3
 - pkg:composer/sunaoka/aws-sdk-php-structures@3.408.0
 - pkg:composer/sunaoka/aws-sdk-php-structures@3.408.1
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.409.0
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.410.0
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.411.0
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.411.1
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.412.0
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.412.1
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.413.0
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.413.1
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.413.2
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.414.0
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.415.0
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.415.1
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.415.2
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.415.3
