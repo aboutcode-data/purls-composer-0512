@@ -31,3 +31,4 @@
 - pkg:composer/snowsoft/laravel-recaptcha@v6.0.0
 - pkg:composer/snowsoft/laravel-recaptcha@v7.0.0
 - pkg:composer/snowsoft/laravel-recaptcha@v8.00
+- pkg:composer/snowsoft/laravel-recaptcha@v8.1.0
