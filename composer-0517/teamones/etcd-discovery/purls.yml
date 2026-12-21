@@ -9,3 +9,4 @@
 - pkg:composer/teamones/etcd-discovery@3.0.1
 - pkg:composer/teamones/etcd-discovery@3.0.2
 - pkg:composer/teamones/etcd-discovery@3.0.3
+- pkg:composer/teamones/etcd-discovery@4.0.0
