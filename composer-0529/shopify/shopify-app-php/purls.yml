@@ -10,3 +10,4 @@
 - pkg:composer/shopify/shopify-app-php@v1.1.0
 - pkg:composer/shopify/shopify-app-php@v1.1.1
 - pkg:composer/shopify/shopify-app-php@v1.2.0
+- pkg:composer/shopify/shopify-app-php@v1.3.0
