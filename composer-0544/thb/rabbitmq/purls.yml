@@ -4,3 +4,6 @@
 - pkg:composer/thb/rabbitmq@v3.3
 - pkg:composer/thb/rabbitmq@v3.4
 - pkg:composer/thb/rabbitmq@v3.5
+- pkg:composer/thb/rabbitmq@v4.0
+- pkg:composer/thb/rabbitmq@v4.1
+- pkg:composer/thb/rabbitmq@v4.2
