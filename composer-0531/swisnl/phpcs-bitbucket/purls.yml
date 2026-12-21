@@ -1,1 +1,2 @@
 - pkg:composer/swisnl/phpcs-bitbucket@0.1.0
+- pkg:composer/swisnl/phpcs-bitbucket@1.0.0
