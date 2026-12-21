@@ -8,6 +8,7 @@
 - pkg:composer/sunnysideup/share_this_simple@1.4.2
 - pkg:composer/sunnysideup/share_this_simple@1.4.3
 - pkg:composer/sunnysideup/share_this_simple@1.5.0
+- pkg:composer/sunnysideup/share_this_simple@10.0.0
 - pkg:composer/sunnysideup/share_this_simple@2.0.0
 - pkg:composer/sunnysideup/share_this_simple@2.1.0
 - pkg:composer/sunnysideup/share_this_simple@2.1.1
@@ -39,3 +40,5 @@
 - pkg:composer/sunnysideup/share_this_simple@7.2.4
 - pkg:composer/sunnysideup/share_this_simple@8.0.0
 - pkg:composer/sunnysideup/share_this_simple@8.0.1
+- pkg:composer/sunnysideup/share_this_simple@9.0.0
+- pkg:composer/sunnysideup/share_this_simple@9.0.1
