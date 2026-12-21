@@ -1,0 +1,13 @@
+- pkg:composer/se7enxweb/oauth2-server-bundle@v0.1.0
+- pkg:composer/se7enxweb/oauth2-server-bundle@v0.1.1
+- pkg:composer/se7enxweb/oauth2-server-bundle@v0.1.2
+- pkg:composer/se7enxweb/oauth2-server-bundle@v0.2.0
+- pkg:composer/se7enxweb/oauth2-server-bundle@v0.3.0
+- pkg:composer/se7enxweb/oauth2-server-bundle@v0.4.0
+- pkg:composer/se7enxweb/oauth2-server-bundle@v0.4.1
+- pkg:composer/se7enxweb/oauth2-server-bundle@v0.5.0
+- pkg:composer/se7enxweb/oauth2-server-bundle@v0.6.0
+- pkg:composer/se7enxweb/oauth2-server-bundle@v4.6.0.1
+- pkg:composer/se7enxweb/oauth2-server-bundle@v4.6.0.2
+- pkg:composer/se7enxweb/oauth2-server-bundle@v5.0.0.1
+- pkg:composer/se7enxweb/oauth2-server-bundle@v6.0.0.1
