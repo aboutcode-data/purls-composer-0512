@@ -97,6 +97,8 @@
 - pkg:composer/se7enxweb/site-bundle@v3.2.1.0
 - pkg:composer/se7enxweb/site-bundle@v3.2.1.1
 - pkg:composer/se7enxweb/site-bundle@v3.2.1.2
+- pkg:composer/se7enxweb/site-bundle@v3.3.10
+- pkg:composer/se7enxweb/site-bundle@v3.3.11
 - pkg:composer/se7enxweb/site-bundle@v3.3.6
 - pkg:composer/se7enxweb/site-bundle@v3.3.7
 - pkg:composer/se7enxweb/site-bundle@v3.3.8
