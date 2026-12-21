@@ -205,3 +205,6 @@
 - pkg:composer/spryker/customer@7.90.0
 - pkg:composer/spryker/customer@7.91.0
 - pkg:composer/spryker/customer@7.91.1
+- pkg:composer/spryker/customer@7.92.0
+- pkg:composer/spryker/customer@7.93.0
+- pkg:composer/spryker/customer@7.93.1
