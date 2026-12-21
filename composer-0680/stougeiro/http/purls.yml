@@ -1,4 +1,1 @@
-- pkg:composer/stougeiro/http@v1.0.0
-- pkg:composer/stougeiro/http@v2.0.0
-- pkg:composer/stougeiro/http@v2.1.0
-- pkg:composer/stougeiro/http@v2.2.0
+- pkg:composer/stougeiro/http@v0.1.0
