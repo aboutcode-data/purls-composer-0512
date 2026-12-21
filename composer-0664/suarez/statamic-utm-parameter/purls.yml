@@ -5,4 +5,6 @@
 - pkg:composer/suarez/statamic-utm-parameter@5.0.4
 - pkg:composer/suarez/statamic-utm-parameter@5.0.5
 - pkg:composer/suarez/statamic-utm-parameter@5.0.6
+- pkg:composer/suarez/statamic-utm-parameter@5.1.0
 - pkg:composer/suarez/statamic-utm-parameter@6.0.0
+- pkg:composer/suarez/statamic-utm-parameter@6.1.0
