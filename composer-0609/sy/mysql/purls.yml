@@ -24,3 +24,5 @@
 - pkg:composer/sy/mysql@4.0.0
 - pkg:composer/sy/mysql@4.0.1
 - pkg:composer/sy/mysql@4.0.2
+- pkg:composer/sy/mysql@4.0.3
+- pkg:composer/sy/mysql@4.0.4
