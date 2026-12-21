@@ -19,3 +19,7 @@
 - pkg:composer/sunnysideup/basic-auth-better@6.0.0
 - pkg:composer/sunnysideup/basic-auth-better@6.0.1
 - pkg:composer/sunnysideup/basic-auth-better@6.0.2
+- pkg:composer/sunnysideup/basic-auth-better@7.0.0
+- pkg:composer/sunnysideup/basic-auth-better@7.0.1
+- pkg:composer/sunnysideup/basic-auth-better@7.0.2
+- pkg:composer/sunnysideup/basic-auth-better@7.1.0
