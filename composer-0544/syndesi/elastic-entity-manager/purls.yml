@@ -2,3 +2,5 @@
 - pkg:composer/syndesi/elastic-entity-manager@0.0.2
 - pkg:composer/syndesi/elastic-entity-manager@0.0.3
 - pkg:composer/syndesi/elastic-entity-manager@0.1.0
+- pkg:composer/syndesi/elastic-entity-manager@0.2.0
+- pkg:composer/syndesi/elastic-entity-manager@0.3.0
