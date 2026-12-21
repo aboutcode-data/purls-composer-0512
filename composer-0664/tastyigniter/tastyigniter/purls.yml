@@ -118,3 +118,6 @@
 - pkg:composer/tastyigniter/tastyigniter@v4.5.0
 - pkg:composer/tastyigniter/tastyigniter@v4.5.1
 - pkg:composer/tastyigniter/tastyigniter@v4.6.0
+- pkg:composer/tastyigniter/tastyigniter@v4.6.1
+- pkg:composer/tastyigniter/tastyigniter@v4.6.2
+- pkg:composer/tastyigniter/tastyigniter@v4.6.3
