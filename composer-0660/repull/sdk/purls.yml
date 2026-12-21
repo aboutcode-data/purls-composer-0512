@@ -11,6 +11,7 @@
 - pkg:composer/repull/sdk@v0.2.104
 - pkg:composer/repull/sdk@v0.2.105
 - pkg:composer/repull/sdk@v0.2.106
+- pkg:composer/repull/sdk@v0.2.107
 - pkg:composer/repull/sdk@v0.2.11
 - pkg:composer/repull/sdk@v0.2.15
 - pkg:composer/repull/sdk@v0.2.16
