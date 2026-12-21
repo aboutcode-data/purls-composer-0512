@@ -59,3 +59,4 @@
 - pkg:composer/shetabit/payment@v6.3.0
 - pkg:composer/shetabit/payment@v6.4.0
 - pkg:composer/shetabit/payment@v7.0.0
+- pkg:composer/shetabit/payment@v8.0.0
