@@ -27,5 +27,6 @@
 - pkg:composer/t3docs/typo3-version-handling@0.47.1
 - pkg:composer/t3docs/typo3-version-handling@0.47.2
 - pkg:composer/t3docs/typo3-version-handling@0.47.3
+- pkg:composer/t3docs/typo3-version-handling@0.47.6
 - pkg:composer/t3docs/typo3-version-handling@0.7.9
 - pkg:composer/t3docs/typo3-version-handling@0.8.15
