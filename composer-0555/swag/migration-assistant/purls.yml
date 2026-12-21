@@ -51,6 +51,7 @@
 - pkg:composer/swag/migration-assistant@2.2.0
 - pkg:composer/swag/migration-assistant@2.2.1
 - pkg:composer/swag/migration-assistant@2.2.2
+- pkg:composer/swag/migration-assistant@20.0.0
 - pkg:composer/swag/migration-assistant@3.0.0
 - pkg:composer/swag/migration-assistant@3.0.1
 - pkg:composer/swag/migration-assistant@3.0.2
