@@ -23,6 +23,7 @@
 - pkg:composer/socialiteproviders/apple@5.9.0
 - pkg:composer/socialiteproviders/apple@6.0.0
 - pkg:composer/socialiteproviders/apple@6.1.0
+- pkg:composer/socialiteproviders/apple@6.2.0
 - pkg:composer/socialiteproviders/apple@v3.0.0
 - pkg:composer/socialiteproviders/apple@v3.0.1
 - pkg:composer/socialiteproviders/apple@v3.0.2
