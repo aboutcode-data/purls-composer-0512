@@ -110,6 +110,8 @@
 - pkg:composer/totalcms/cms@3.6.10
 - pkg:composer/totalcms/cms@3.6.11
 - pkg:composer/totalcms/cms@3.6.12
+- pkg:composer/totalcms/cms@3.6.13
+- pkg:composer/totalcms/cms@3.6.14
 - pkg:composer/totalcms/cms@3.6.2
 - pkg:composer/totalcms/cms@3.6.3
 - pkg:composer/totalcms/cms@3.6.4
@@ -118,3 +120,4 @@
 - pkg:composer/totalcms/cms@3.6.7
 - pkg:composer/totalcms/cms@3.6.8
 - pkg:composer/totalcms/cms@3.6.9
+- pkg:composer/totalcms/cms@3.7.0-beta.2
