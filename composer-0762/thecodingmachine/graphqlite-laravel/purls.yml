@@ -13,3 +13,6 @@
 - pkg:composer/thecodingmachine/graphqlite-laravel@v6.2.2
 - pkg:composer/thecodingmachine/graphqlite-laravel@v6.3.0
 - pkg:composer/thecodingmachine/graphqlite-laravel@v6.3.1
+- pkg:composer/thecodingmachine/graphqlite-laravel@v7.0.0
+- pkg:composer/thecodingmachine/graphqlite-laravel@v8.0.0
+- pkg:composer/thecodingmachine/graphqlite-laravel@v8.0.1
