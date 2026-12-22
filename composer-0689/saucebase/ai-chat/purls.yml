@@ -4,3 +4,4 @@
 - pkg:composer/saucebase/ai-chat@v0.2.1
 - pkg:composer/saucebase/ai-chat@v1.0.0
 - pkg:composer/saucebase/ai-chat@v1.1.0
+- pkg:composer/saucebase/ai-chat@v1.1.1

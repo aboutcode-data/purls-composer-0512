@@ -56,3 +56,4 @@
 - pkg:composer/saucebase/core@v3.5.3
 - pkg:composer/saucebase/core@v3.6.0
 - pkg:composer/saucebase/core@v3.7.0
+- pkg:composer/saucebase/core@v3.7.1

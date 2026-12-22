@@ -50,3 +50,4 @@
 - pkg:composer/saucebase/billing@v3.7.1
 - pkg:composer/saucebase/billing@v3.7.2
 - pkg:composer/saucebase/billing@v3.8.0
+- pkg:composer/saucebase/billing@v3.8.1
