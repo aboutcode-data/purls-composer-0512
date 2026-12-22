@@ -21,3 +21,6 @@
 - pkg:composer/thelia/flexy@1.3.3
 - pkg:composer/thelia/flexy@1.4.0
 - pkg:composer/thelia/flexy@1.5.0
+- pkg:composer/thelia/flexy@1.6.0
+- pkg:composer/thelia/flexy@1.6.1
+- pkg:composer/thelia/flexy@1.6.2
