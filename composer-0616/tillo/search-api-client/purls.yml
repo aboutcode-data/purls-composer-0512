@@ -1,0 +1,4 @@
+- pkg:composer/tillo/search-api-client@2.1.2
+- pkg:composer/tillo/search-api-client@2.1.3
+- pkg:composer/tillo/search-api-client@99.0.0
+- pkg:composer/tillo/search-api-client@99.0.1
