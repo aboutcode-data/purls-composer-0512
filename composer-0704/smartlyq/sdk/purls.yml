@@ -24,6 +24,8 @@
 - pkg:composer/smartlyq/sdk@v0.1.119
 - pkg:composer/smartlyq/sdk@v0.1.12
 - pkg:composer/smartlyq/sdk@v0.1.120
+- pkg:composer/smartlyq/sdk@v0.1.121
+- pkg:composer/smartlyq/sdk@v0.1.122
 - pkg:composer/smartlyq/sdk@v0.1.13
 - pkg:composer/smartlyq/sdk@v0.1.14
 - pkg:composer/smartlyq/sdk@v0.1.15
