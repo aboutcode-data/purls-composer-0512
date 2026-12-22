@@ -8,3 +8,5 @@
 - pkg:composer/stepanenko3/laravel-log-viewer@v1.3.1
 - pkg:composer/stepanenko3/laravel-log-viewer@v1.3.2
 - pkg:composer/stepanenko3/laravel-log-viewer@v1.3.3
+- pkg:composer/stepanenko3/laravel-log-viewer@v2.0.0
+- pkg:composer/stepanenko3/laravel-log-viewer@v2.1.0
