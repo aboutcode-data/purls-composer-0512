@@ -8,3 +8,9 @@
 - pkg:composer/uams-web/patches-pest-plugin-mutate@v1.4.3
 - pkg:composer/uams-web/patches-pest-plugin-mutate@v1.5.0
 - pkg:composer/uams-web/patches-pest-plugin-mutate@v1.5.1
+- pkg:composer/uams-web/patches-pest-plugin-mutate@v1.6.0
+- pkg:composer/uams-web/patches-pest-plugin-mutate@v1.6.1
+- pkg:composer/uams-web/patches-pest-plugin-mutate@v1.6.2
+- pkg:composer/uams-web/patches-pest-plugin-mutate@v1.6.3
+- pkg:composer/uams-web/patches-pest-plugin-mutate@v1.6.4
+- pkg:composer/uams-web/patches-pest-plugin-mutate@v1.6.5
