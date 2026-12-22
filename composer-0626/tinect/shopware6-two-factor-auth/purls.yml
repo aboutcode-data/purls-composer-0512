@@ -3,3 +3,7 @@
 - pkg:composer/tinect/shopware6-two-factor-auth@8.1.0
 - pkg:composer/tinect/shopware6-two-factor-auth@8.2.0
 - pkg:composer/tinect/shopware6-two-factor-auth@8.2.1
+- pkg:composer/tinect/shopware6-two-factor-auth@8.3.0
+- pkg:composer/tinect/shopware6-two-factor-auth@8.4.0
+- pkg:composer/tinect/shopware6-two-factor-auth@8.4.1
+- pkg:composer/tinect/shopware6-two-factor-auth@9.0.0
