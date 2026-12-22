@@ -50,6 +50,7 @@
 - pkg:composer/twig/html-extra@v3.3.5
 - pkg:composer/twig/html-extra@v3.31.0
 - pkg:composer/twig/html-extra@v3.31.1
+- pkg:composer/twig/html-extra@v3.32.0
 - pkg:composer/twig/html-extra@v3.4.0
 - pkg:composer/twig/html-extra@v3.5.0
 - pkg:composer/twig/html-extra@v3.5.1
@@ -58,5 +59,7 @@
 - pkg:composer/twig/html-extra@v3.7.1
 - pkg:composer/twig/html-extra@v3.8.0
 - pkg:composer/twig/html-extra@v3.9.0
+- pkg:composer/twig/html-extra@v4.0.0-BETA2
+- pkg:composer/twig/html-extra@v4.0.0-BETA3
 - pkg:composer/twig/html-extra@v4.0.0-alpha1
 - pkg:composer/twig/html-extra@v4.0.0-beta1
