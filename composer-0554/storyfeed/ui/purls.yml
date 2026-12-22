@@ -38,6 +38,7 @@
 - pkg:composer/storyfeed/ui@v0.20.4
 - pkg:composer/storyfeed/ui@v0.21.0
 - pkg:composer/storyfeed/ui@v0.21.1
+- pkg:composer/storyfeed/ui@v0.22.0
 - pkg:composer/storyfeed/ui@v0.3.0
 - pkg:composer/storyfeed/ui@v0.4.0
 - pkg:composer/storyfeed/ui@v0.4.1
