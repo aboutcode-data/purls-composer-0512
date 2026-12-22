@@ -9,3 +9,5 @@
 - pkg:composer/tianyage/simple-cache@v1.2.3
 - pkg:composer/tianyage/simple-cache@v1.2.4
 - pkg:composer/tianyage/simple-cache@v1.2.5
+- pkg:composer/tianyage/simple-cache@v1.3.0
+- pkg:composer/tianyage/simple-cache@v1.3.1
