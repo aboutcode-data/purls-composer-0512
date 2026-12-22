@@ -1,2 +1,4 @@
+- pkg:composer/type-lang/mapper-laravel@2.0.0
+- pkg:composer/type-lang/mapper-laravel@2.0.0-beta10
 - pkg:composer/type-lang/mapper-laravel@2.0.0-beta8
 - pkg:composer/type-lang/mapper-laravel@2.0.0-beta9
