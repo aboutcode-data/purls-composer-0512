@@ -1,3 +1,4 @@
+- pkg:composer/swoole/phpx@2.10.0
 - pkg:composer/swoole/phpx@v2.0.0
 - pkg:composer/swoole/phpx@v2.0.1
 - pkg:composer/swoole/phpx@v2.0.2
