@@ -166,3 +166,4 @@
 - pkg:composer/sunaoka/aws-sdk-php-structures@3.415.1
 - pkg:composer/sunaoka/aws-sdk-php-structures@3.415.2
 - pkg:composer/sunaoka/aws-sdk-php-structures@3.415.3
+- pkg:composer/sunaoka/aws-sdk-php-structures@3.415.4
