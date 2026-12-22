@@ -46,6 +46,7 @@
 - pkg:composer/swoole-bundle/swoole-bundle@v0.36.3
 - pkg:composer/swoole-bundle/swoole-bundle@v0.37.0
 - pkg:composer/swoole-bundle/swoole-bundle@v0.37.1
+- pkg:composer/swoole-bundle/swoole-bundle@v0.38.0
 - pkg:composer/swoole-bundle/swoole-bundle@v0.4.0
 - pkg:composer/swoole-bundle/swoole-bundle@v0.4.1
 - pkg:composer/swoole-bundle/swoole-bundle@v0.4.2
