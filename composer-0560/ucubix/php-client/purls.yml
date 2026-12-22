@@ -1,3 +1,5 @@
 - pkg:composer/ucubix/php-client@v1.0.0
 - pkg:composer/ucubix/php-client@v1.0.1
 - pkg:composer/ucubix/php-client@v1.0.2
+- pkg:composer/ucubix/php-client@v1.1.0
+- pkg:composer/ucubix/php-client@v1.2.0
