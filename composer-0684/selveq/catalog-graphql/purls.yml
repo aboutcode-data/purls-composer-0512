@@ -137,3 +137,4 @@
 - pkg:composer/selveq/catalog-graphql@3.3.6
 - pkg:composer/selveq/catalog-graphql@3.4.0
 - pkg:composer/selveq/catalog-graphql@4.0.0
+- pkg:composer/selveq/catalog-graphql@4.0.1
