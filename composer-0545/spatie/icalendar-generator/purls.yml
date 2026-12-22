@@ -55,3 +55,4 @@
 - pkg:composer/spatie/icalendar-generator@3.3.7
 - pkg:composer/spatie/icalendar-generator@3.3.8
 - pkg:composer/spatie/icalendar-generator@3.3.9
+- pkg:composer/spatie/icalendar-generator@3.4.0
