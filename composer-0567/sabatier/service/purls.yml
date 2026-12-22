@@ -24,6 +24,9 @@
 - pkg:composer/sabatier/service@v1.14.2
 - pkg:composer/sabatier/service@v1.15.0
 - pkg:composer/sabatier/service@v1.15.1
+- pkg:composer/sabatier/service@v1.16.0
+- pkg:composer/sabatier/service@v1.16.1
+- pkg:composer/sabatier/service@v1.17.0
 - pkg:composer/sabatier/service@v1.2.0
 - pkg:composer/sabatier/service@v1.3.0
 - pkg:composer/sabatier/service@v1.3.1
