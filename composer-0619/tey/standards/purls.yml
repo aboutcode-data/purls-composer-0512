@@ -208,6 +208,15 @@
 - pkg:composer/tey/standards@v0.35.2
 - pkg:composer/tey/standards@v0.36.0
 - pkg:composer/tey/standards@v0.36.1
+- pkg:composer/tey/standards@v0.36.2
+- pkg:composer/tey/standards@v0.36.3
+- pkg:composer/tey/standards@v0.36.4
+- pkg:composer/tey/standards@v0.37.0
+- pkg:composer/tey/standards@v0.37.1
+- pkg:composer/tey/standards@v0.37.2
+- pkg:composer/tey/standards@v0.37.3
+- pkg:composer/tey/standards@v0.37.4
+- pkg:composer/tey/standards@v0.37.5
 - pkg:composer/tey/standards@v0.4.0
 - pkg:composer/tey/standards@v0.4.1
 - pkg:composer/tey/standards@v0.5.0
