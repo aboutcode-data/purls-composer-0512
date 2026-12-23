@@ -74,6 +74,7 @@
 - pkg:composer/sumocoders/framework-core-bundle@v20.0.1
 - pkg:composer/sumocoders/framework-core-bundle@v20.0.2
 - pkg:composer/sumocoders/framework-core-bundle@v20.1.0
+- pkg:composer/sumocoders/framework-core-bundle@v20.2.0
 - pkg:composer/sumocoders/framework-core-bundle@v3.0.0
 - pkg:composer/sumocoders/framework-core-bundle@v3.0.1
 - pkg:composer/sumocoders/framework-core-bundle@v3.0.2
