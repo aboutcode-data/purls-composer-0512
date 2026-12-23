@@ -36,6 +36,12 @@
 - pkg:composer/voku/simple-mysqli@8.2.9
 - pkg:composer/voku/simple-mysqli@8.3.0
 - pkg:composer/voku/simple-mysqli@8.3.1
+- pkg:composer/voku/simple-mysqli@8.4.0
+- pkg:composer/voku/simple-mysqli@8.4.1
+- pkg:composer/voku/simple-mysqli@8.4.2
+- pkg:composer/voku/simple-mysqli@8.4.3
+- pkg:composer/voku/simple-mysqli@8.4.4
+- pkg:composer/voku/simple-mysqli@8.5.0
 - pkg:composer/voku/simple-mysqli@v1.1
 - pkg:composer/voku/simple-mysqli@v1.2
 - pkg:composer/voku/simple-mysqli@v1.3

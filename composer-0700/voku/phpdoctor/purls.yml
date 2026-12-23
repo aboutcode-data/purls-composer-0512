@@ -15,3 +15,5 @@
 - pkg:composer/voku/phpdoctor@0.6.6
 - pkg:composer/voku/phpdoctor@0.7.0
 - pkg:composer/voku/phpdoctor@0.8.0
+- pkg:composer/voku/phpdoctor@0.8.1
+- pkg:composer/voku/phpdoctor@0.8.2

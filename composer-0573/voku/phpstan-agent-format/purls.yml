@@ -6,3 +6,7 @@
 - pkg:composer/voku/phpstan-agent-format@0.3.1
 - pkg:composer/voku/phpstan-agent-format@0.3.2
 - pkg:composer/voku/phpstan-agent-format@0.4.0
+- pkg:composer/voku/phpstan-agent-format@0.4.1
+- pkg:composer/voku/phpstan-agent-format@0.5.0
+- pkg:composer/voku/phpstan-agent-format@0.5.1
+- pkg:composer/voku/phpstan-agent-format@0.6.0

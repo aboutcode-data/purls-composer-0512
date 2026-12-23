@@ -39,6 +39,10 @@
 - pkg:composer/voku/simple-php-code-parser@0.22.13
 - pkg:composer/voku/simple-php-code-parser@0.22.14
 - pkg:composer/voku/simple-php-code-parser@0.22.15
+- pkg:composer/voku/simple-php-code-parser@0.22.16
+- pkg:composer/voku/simple-php-code-parser@0.22.17
+- pkg:composer/voku/simple-php-code-parser@0.22.18
+- pkg:composer/voku/simple-php-code-parser@0.22.19
 - pkg:composer/voku/simple-php-code-parser@0.22.2
 - pkg:composer/voku/simple-php-code-parser@0.22.3
 - pkg:composer/voku/simple-php-code-parser@0.22.4
