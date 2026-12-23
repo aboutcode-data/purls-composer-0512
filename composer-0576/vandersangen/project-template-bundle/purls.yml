@@ -24,3 +24,5 @@
 - pkg:composer/vandersangen/project-template-bundle@0.8.9
 - pkg:composer/vandersangen/project-template-bundle@0.9.0
 - pkg:composer/vandersangen/project-template-bundle@0.9.1
+- pkg:composer/vandersangen/project-template-bundle@1.0.0
+- pkg:composer/vandersangen/project-template-bundle@1.0.1
