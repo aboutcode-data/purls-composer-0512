@@ -8,3 +8,4 @@
 - pkg:composer/vitorccs/braspag-pagador-php-sdk@v1.7.0
 - pkg:composer/vitorccs/braspag-pagador-php-sdk@v1.8.0
 - pkg:composer/vitorccs/braspag-pagador-php-sdk@v1.8.1
+- pkg:composer/vitorccs/braspag-pagador-php-sdk@v1.8.2
