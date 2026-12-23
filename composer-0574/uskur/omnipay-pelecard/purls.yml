@@ -1,2 +1,5 @@
 - pkg:composer/uskur/omnipay-pelecard@v1.0.0
 - pkg:composer/uskur/omnipay-pelecard@v2.0.0
+- pkg:composer/uskur/omnipay-pelecard@v2.0.1
+- pkg:composer/uskur/omnipay-pelecard@v2.0.2
+- pkg:composer/uskur/omnipay-pelecard@v2.0.3
