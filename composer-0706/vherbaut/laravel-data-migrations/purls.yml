@@ -6,3 +6,4 @@
 - pkg:composer/vherbaut/laravel-data-migrations@1.1.1
 - pkg:composer/vherbaut/laravel-data-migrations@1.1.2
 - pkg:composer/vherbaut/laravel-data-migrations@1.2.0
+- pkg:composer/vherbaut/laravel-data-migrations@1.3.0
