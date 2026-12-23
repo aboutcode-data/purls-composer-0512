@@ -52,3 +52,6 @@
 - pkg:composer/undkonsorten/taskqueue@9.6.0
 - pkg:composer/undkonsorten/taskqueue@9.6.1
 - pkg:composer/undkonsorten/taskqueue@9.6.2
+- pkg:composer/undkonsorten/taskqueue@9.6.3
+- pkg:composer/undkonsorten/taskqueue@9.7.0
+- pkg:composer/undkonsorten/taskqueue@9.7.1
