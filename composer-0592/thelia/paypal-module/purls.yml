@@ -43,3 +43,4 @@
 - pkg:composer/thelia/paypal-module@6.2.4
 - pkg:composer/thelia/paypal-module@6.2.5
 - pkg:composer/thelia/paypal-module@6.2.6
+- pkg:composer/thelia/paypal-module@6.2.7
