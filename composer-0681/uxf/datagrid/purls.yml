@@ -297,6 +297,8 @@
 - pkg:composer/uxf/datagrid@3.90.0
 - pkg:composer/uxf/datagrid@3.91.0
 - pkg:composer/uxf/datagrid@3.91.1
+- pkg:composer/uxf/datagrid@3.93.0
+- pkg:composer/uxf/datagrid@3.94.2
 - pkg:composer/uxf/datagrid@v0.1
 - pkg:composer/uxf/datagrid@v0.2
 - pkg:composer/uxf/datagrid@v0.2.1
