@@ -12,3 +12,5 @@
 - pkg:composer/wexample/symfony-security@4.0.5
 - pkg:composer/wexample/symfony-security@5.0.0
 - pkg:composer/wexample/symfony-security@6.0.0
+- pkg:composer/wexample/symfony-security@6.0.1
+- pkg:composer/wexample/symfony-security@7.0.0

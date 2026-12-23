@@ -139,6 +139,17 @@
 - pkg:composer/wexample/symfony-forms@2.0.1
 - pkg:composer/wexample/symfony-forms@2.0.2
 - pkg:composer/wexample/symfony-forms@2.0.3
+- pkg:composer/wexample/symfony-forms@20.0.0
+- pkg:composer/wexample/symfony-forms@20.0.1
+- pkg:composer/wexample/symfony-forms@20.0.2
+- pkg:composer/wexample/symfony-forms@21.0.0
+- pkg:composer/wexample/symfony-forms@21.0.1
+- pkg:composer/wexample/symfony-forms@22.0.0
+- pkg:composer/wexample/symfony-forms@22.0.1
+- pkg:composer/wexample/symfony-forms@23.0.0
+- pkg:composer/wexample/symfony-forms@24.0.0
+- pkg:composer/wexample/symfony-forms@24.0.1
+- pkg:composer/wexample/symfony-forms@24.0.2
 - pkg:composer/wexample/symfony-forms@3.0.0
 - pkg:composer/wexample/symfony-forms@4.0.0
 - pkg:composer/wexample/symfony-forms@5.0.0
