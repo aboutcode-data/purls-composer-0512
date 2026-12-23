@@ -31,6 +31,8 @@
 - pkg:composer/sunnysideup/assets_overview@6.0.1
 - pkg:composer/sunnysideup/assets_overview@7.0.0
 - pkg:composer/sunnysideup/assets_overview@7.1.0
+- pkg:composer/sunnysideup/assets_overview@7.10.0
+- pkg:composer/sunnysideup/assets_overview@7.11.0
 - pkg:composer/sunnysideup/assets_overview@7.2.0
 - pkg:composer/sunnysideup/assets_overview@7.3.0
 - pkg:composer/sunnysideup/assets_overview@7.4.0
