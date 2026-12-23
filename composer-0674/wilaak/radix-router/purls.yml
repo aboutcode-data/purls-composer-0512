@@ -27,3 +27,5 @@
 - pkg:composer/wilaak/radix-router@v3.7.0
 - pkg:composer/wilaak/radix-router@v3.7.1
 - pkg:composer/wilaak/radix-router@v3.7.2
+- pkg:composer/wilaak/radix-router@v3.7.3
+- pkg:composer/wilaak/radix-router@v3.8.0-beta.1
