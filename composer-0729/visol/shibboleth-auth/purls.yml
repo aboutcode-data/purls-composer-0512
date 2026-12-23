@@ -16,3 +16,4 @@
 - pkg:composer/visol/shibboleth-auth@7.0.0
 - pkg:composer/visol/shibboleth-auth@7.0.1
 - pkg:composer/visol/shibboleth-auth@7.0.2
+- pkg:composer/visol/shibboleth-auth@7.0.3
