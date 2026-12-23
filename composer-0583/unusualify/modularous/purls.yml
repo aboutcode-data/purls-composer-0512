@@ -168,6 +168,9 @@
 - pkg:composer/unusualify/modularous@v12.10.2
 - pkg:composer/unusualify/modularous@v12.11.0
 - pkg:composer/unusualify/modularous@v12.11.1
+- pkg:composer/unusualify/modularous@v12.12.0
+- pkg:composer/unusualify/modularous@v12.12.1
+- pkg:composer/unusualify/modularous@v12.12.2
 - pkg:composer/unusualify/modularous@v12.2.0
 - pkg:composer/unusualify/modularous@v12.3.0
 - pkg:composer/unusualify/modularous@v12.4.0
