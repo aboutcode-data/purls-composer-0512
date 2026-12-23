@@ -45,3 +45,5 @@
 - pkg:composer/websk/php-auth@3.0.0
 - pkg:composer/websk/php-auth@4.0.0
 - pkg:composer/websk/php-auth@4.0.1
+- pkg:composer/websk/php-auth@4.0.2
+- pkg:composer/websk/php-auth@4.0.3
