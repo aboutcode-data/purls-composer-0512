@@ -51,3 +51,4 @@
 - pkg:composer/thelia/thelia-library-module@2.7.2
 - pkg:composer/thelia/thelia-library-module@2.7.3
 - pkg:composer/thelia/thelia-library-module@2.8.0
+- pkg:composer/thelia/thelia-library-module@2.8.1
