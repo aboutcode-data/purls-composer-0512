@@ -236,6 +236,7 @@
 - pkg:composer/truecastdesign/true@v4.10
 - pkg:composer/truecastdesign/true@v4.11
 - pkg:composer/truecastdesign/true@v4.13
+- pkg:composer/truecastdesign/true@v4.15
 - pkg:composer/truecastdesign/true@v4.2
 - pkg:composer/truecastdesign/true@v4.3
 - pkg:composer/truecastdesign/true@v4.4.1
