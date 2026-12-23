@@ -67,6 +67,8 @@
 - pkg:composer/web-auth/webauthn-stimulus@5.3.15
 - pkg:composer/web-auth/webauthn-stimulus@5.3.16
 - pkg:composer/web-auth/webauthn-stimulus@5.3.17
+- pkg:composer/web-auth/webauthn-stimulus@5.3.18
+- pkg:composer/web-auth/webauthn-stimulus@5.3.19
 - pkg:composer/web-auth/webauthn-stimulus@5.3.2
 - pkg:composer/web-auth/webauthn-stimulus@5.3.3
 - pkg:composer/web-auth/webauthn-stimulus@5.3.4
