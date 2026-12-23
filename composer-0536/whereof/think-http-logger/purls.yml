@@ -1,2 +1,4 @@
 - pkg:composer/whereof/think-http-logger@1.0.0
-- pkg:composer/whereof/think-http-logger@2.0.0
+- pkg:composer/whereof/think-http-logger@1.1.0
+- pkg:composer/whereof/think-http-logger@1.1.1
+- pkg:composer/whereof/think-http-logger@1.1.2
