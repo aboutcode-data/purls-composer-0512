@@ -141,9 +141,13 @@
 - pkg:composer/verbb/feed-me@6.16.1
 - pkg:composer/verbb/feed-me@6.16.2
 - pkg:composer/verbb/feed-me@6.17.0
+- pkg:composer/verbb/feed-me@6.18.0
+- pkg:composer/verbb/feed-me@6.19.0
 - pkg:composer/verbb/feed-me@6.2.0
 - pkg:composer/verbb/feed-me@6.2.1
 - pkg:composer/verbb/feed-me@6.2.2
+- pkg:composer/verbb/feed-me@6.20.0
+- pkg:composer/verbb/feed-me@6.21.0
 - pkg:composer/verbb/feed-me@6.3.0
 - pkg:composer/verbb/feed-me@6.4.0
 - pkg:composer/verbb/feed-me@6.4.1

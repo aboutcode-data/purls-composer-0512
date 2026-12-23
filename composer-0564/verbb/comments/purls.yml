@@ -88,6 +88,7 @@
 - pkg:composer/verbb/comments@1.9.6
 - pkg:composer/verbb/comments@1.9.7
 - pkg:composer/verbb/comments@1.9.8
+- pkg:composer/verbb/comments@1.9.9
 - pkg:composer/verbb/comments@2.0.0
 - pkg:composer/verbb/comments@2.0.0-beta.1
 - pkg:composer/verbb/comments@2.0.0-beta.2
@@ -113,6 +114,7 @@
 - pkg:composer/verbb/comments@2.0.26
 - pkg:composer/verbb/comments@2.0.27
 - pkg:composer/verbb/comments@2.0.28
+- pkg:composer/verbb/comments@2.0.29
 - pkg:composer/verbb/comments@2.0.3
 - pkg:composer/verbb/comments@2.0.4
 - pkg:composer/verbb/comments@2.0.5
@@ -147,6 +149,7 @@
 - pkg:composer/verbb/comments@3.0.28
 - pkg:composer/verbb/comments@3.0.29
 - pkg:composer/verbb/comments@3.0.3
+- pkg:composer/verbb/comments@3.0.30
 - pkg:composer/verbb/comments@3.0.4
 - pkg:composer/verbb/comments@3.0.5
 - pkg:composer/verbb/comments@3.0.6
@@ -155,3 +158,8 @@
 - pkg:composer/verbb/comments@3.0.9
 - pkg:composer/verbb/comments@4.0.0
 - pkg:composer/verbb/comments@4.0.1
+- pkg:composer/verbb/comments@4.1.0
+- pkg:composer/verbb/comments@4.2.0
+- pkg:composer/verbb/comments@4.2.1
+- pkg:composer/verbb/comments@4.3.0
+- pkg:composer/verbb/comments@4.4.0

@@ -9,6 +9,7 @@
 - pkg:composer/verbb/cloner@1.2.0
 - pkg:composer/verbb/cloner@1.2.1
 - pkg:composer/verbb/cloner@1.2.2
+- pkg:composer/verbb/cloner@1.2.3
 - pkg:composer/verbb/cloner@2.0.0
 - pkg:composer/verbb/cloner@2.0.0-beta.1
 - pkg:composer/verbb/cloner@2.0.1
@@ -16,6 +17,7 @@
 - pkg:composer/verbb/cloner@2.0.3
 - pkg:composer/verbb/cloner@2.0.4
 - pkg:composer/verbb/cloner@2.0.5
+- pkg:composer/verbb/cloner@2.0.6
 - pkg:composer/verbb/cloner@3.0.0
 - pkg:composer/verbb/cloner@3.0.0-beta.1
 - pkg:composer/verbb/cloner@3.0.1

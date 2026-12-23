@@ -60,6 +60,7 @@
 - pkg:composer/verbb/workflow@1.7.4
 - pkg:composer/verbb/workflow@1.7.5
 - pkg:composer/verbb/workflow@1.7.6
+- pkg:composer/verbb/workflow@1.7.7
 - pkg:composer/verbb/workflow@2.0.0
 - pkg:composer/verbb/workflow@2.0.0-beta.1
 - pkg:composer/verbb/workflow@2.0.0-beta.2
@@ -81,6 +82,7 @@
 - pkg:composer/verbb/workflow@2.0.18
 - pkg:composer/verbb/workflow@2.0.19
 - pkg:composer/verbb/workflow@2.0.2
+- pkg:composer/verbb/workflow@2.0.20
 - pkg:composer/verbb/workflow@2.0.3
 - pkg:composer/verbb/workflow@2.0.4
 - pkg:composer/verbb/workflow@2.0.5
@@ -119,3 +121,5 @@
 - pkg:composer/verbb/workflow@3.0.8
 - pkg:composer/verbb/workflow@3.0.9
 - pkg:composer/verbb/workflow@3.1.0
+- pkg:composer/verbb/workflow@3.2.0
+- pkg:composer/verbb/workflow@3.2.1

@@ -43,6 +43,7 @@
 - pkg:composer/verbb/base@3.0.22
 - pkg:composer/verbb/base@3.0.23
 - pkg:composer/verbb/base@3.0.24
+- pkg:composer/verbb/base@3.0.25
 - pkg:composer/verbb/base@3.0.3
 - pkg:composer/verbb/base@3.0.4
 - pkg:composer/verbb/base@3.0.5
@@ -50,3 +51,5 @@
 - pkg:composer/verbb/base@3.0.7
 - pkg:composer/verbb/base@3.0.8
 - pkg:composer/verbb/base@3.0.9
+- pkg:composer/verbb/base@3.1.0
+- pkg:composer/verbb/base@3.2.0

@@ -41,6 +41,7 @@
 - pkg:composer/verbb/abandoned-cart@3.0.1
 - pkg:composer/verbb/abandoned-cart@3.0.10
 - pkg:composer/verbb/abandoned-cart@3.0.11
+- pkg:composer/verbb/abandoned-cart@3.0.12
 - pkg:composer/verbb/abandoned-cart@3.0.2
 - pkg:composer/verbb/abandoned-cart@3.0.3
 - pkg:composer/verbb/abandoned-cart@3.0.4
@@ -73,3 +74,5 @@
 - pkg:composer/verbb/abandoned-cart@5.0.0
 - pkg:composer/verbb/abandoned-cart@5.0.1
 - pkg:composer/verbb/abandoned-cart@5.0.2
+- pkg:composer/verbb/abandoned-cart@5.1.0
+- pkg:composer/verbb/abandoned-cart@5.2.0
