@@ -66,3 +66,5 @@
 - pkg:composer/vrana/adminer@v6.2.0
 - pkg:composer/vrana/adminer@v6.3.0
 - pkg:composer/vrana/adminer@v6.3.1
+- pkg:composer/vrana/adminer@v6.3.2
+- pkg:composer/vrana/adminer@v6.3.3
