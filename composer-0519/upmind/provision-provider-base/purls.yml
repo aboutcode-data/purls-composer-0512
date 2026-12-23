@@ -29,6 +29,7 @@
 - pkg:composer/upmind/provision-provider-base@v3.7.6
 - pkg:composer/upmind/provision-provider-base@v3.7.7
 - pkg:composer/upmind/provision-provider-base@v3.7.8
+- pkg:composer/upmind/provision-provider-base@v3.7.9
 - pkg:composer/upmind/provision-provider-base@v4.0
 - pkg:composer/upmind/provision-provider-base@v4.0.1
 - pkg:composer/upmind/provision-provider-base@v4.1
