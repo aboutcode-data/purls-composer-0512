@@ -6,6 +6,8 @@
 - pkg:composer/webflo/drush-shim@0.0.6
 - pkg:composer/webflo/drush-shim@0.1.0
 - pkg:composer/webflo/drush-shim@0.10.0
+- pkg:composer/webflo/drush-shim@0.10.1
+- pkg:composer/webflo/drush-shim@0.10.2
 - pkg:composer/webflo/drush-shim@0.2.0
 - pkg:composer/webflo/drush-shim@0.2.1
 - pkg:composer/webflo/drush-shim@0.2.2
