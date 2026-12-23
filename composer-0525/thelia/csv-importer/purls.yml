@@ -12,3 +12,6 @@
 - pkg:composer/thelia/csv-importer@1.0.8
 - pkg:composer/thelia/csv-importer@1.0.9
 - pkg:composer/thelia/csv-importer@2.0.0
+- pkg:composer/thelia/csv-importer@2.1.0
+- pkg:composer/thelia/csv-importer@2.1.1
+- pkg:composer/thelia/csv-importer@2.1.2
