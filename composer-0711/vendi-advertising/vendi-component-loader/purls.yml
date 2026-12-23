@@ -16,6 +16,8 @@
 - pkg:composer/vendi-advertising/vendi-component-loader@v1.6.0
 - pkg:composer/vendi-advertising/vendi-component-loader@v1.6.1
 - pkg:composer/vendi-advertising/vendi-component-loader@v1.6.2
+- pkg:composer/vendi-advertising/vendi-component-loader@v1.6.3
+- pkg:composer/vendi-advertising/vendi-component-loader@v1.6.4
 - pkg:composer/vendi-advertising/vendi-component-loader@v2.0.0
 - pkg:composer/vendi-advertising/vendi-component-loader@v2.1.0
 - pkg:composer/vendi-advertising/vendi-component-loader@v2.1.1
@@ -26,6 +28,8 @@
 - pkg:composer/vendi-advertising/vendi-component-loader@v2.2.4
 - pkg:composer/vendi-advertising/vendi-component-loader@v2.2.5
 - pkg:composer/vendi-advertising/vendi-component-loader@v2.2.6
+- pkg:composer/vendi-advertising/vendi-component-loader@v2.2.7
+- pkg:composer/vendi-advertising/vendi-component-loader@v2.2.8
 - pkg:composer/vendi-advertising/vendi-component-loader@v3.0.0
 - pkg:composer/vendi-advertising/vendi-component-loader@v3.0.1
 - pkg:composer/vendi-advertising/vendi-component-loader@v3.0.2
