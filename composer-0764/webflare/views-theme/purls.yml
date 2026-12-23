@@ -12,3 +12,11 @@
 - pkg:composer/webflare/views-theme@2.1.0
 - pkg:composer/webflare/views-theme@2.2.0
 - pkg:composer/webflare/views-theme@2.2.1
+- pkg:composer/webflare/views-theme@2.2.2
+- pkg:composer/webflare/views-theme@3.0.0
+- pkg:composer/webflare/views-theme@3.0.0-rc1
+- pkg:composer/webflare/views-theme@3.0.0-rc2
+- pkg:composer/webflare/views-theme@3.0.0-rc3
+- pkg:composer/webflare/views-theme@3.0.0-rc4
+- pkg:composer/webflare/views-theme@3.0.0-rc5
+- pkg:composer/webflare/views-theme@3.0.0-rc6
