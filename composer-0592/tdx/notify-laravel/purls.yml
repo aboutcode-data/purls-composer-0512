@@ -21,3 +21,4 @@
 - pkg:composer/tdx/notify-laravel@v1.5.9
 - pkg:composer/tdx/notify-laravel@v2.0.1
 - pkg:composer/tdx/notify-laravel@v2.0.2
+- pkg:composer/tdx/notify-laravel@v3.0.0
