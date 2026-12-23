@@ -464,6 +464,7 @@
 - pkg:composer/team-reflex/discord-php@v10.78.0
 - pkg:composer/team-reflex/discord-php@v10.78.1
 - pkg:composer/team-reflex/discord-php@v10.79.0
+- pkg:composer/team-reflex/discord-php@v10.79.1
 - pkg:composer/team-reflex/discord-php@v10.8.0
 - pkg:composer/team-reflex/discord-php@v10.8.1
 - pkg:composer/team-reflex/discord-php@v10.8.2
