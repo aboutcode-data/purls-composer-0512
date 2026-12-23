@@ -26,6 +26,8 @@
 - pkg:composer/webhubworks/craft-ohdear@4.7.3
 - pkg:composer/webhubworks/craft-ohdear@4.7.4
 - pkg:composer/webhubworks/craft-ohdear@4.8.0
+- pkg:composer/webhubworks/craft-ohdear@4.8.1
+- pkg:composer/webhubworks/craft-ohdear@4.8.2
 - pkg:composer/webhubworks/craft-ohdear@5.0.0
 - pkg:composer/webhubworks/craft-ohdear@5.1.0
 - pkg:composer/webhubworks/craft-ohdear@5.2.0
@@ -47,6 +49,7 @@
 - pkg:composer/webhubworks/craft-ohdear@5.7.4
 - pkg:composer/webhubworks/craft-ohdear@5.7.5
 - pkg:composer/webhubworks/craft-ohdear@5.8.0
+- pkg:composer/webhubworks/craft-ohdear@5.8.1
 - pkg:composer/webhubworks/craft-ohdear@v1.0.0
 - pkg:composer/webhubworks/craft-ohdear@v1.0.0-rc.3
 - pkg:composer/webhubworks/craft-ohdear@v1.0.0-rc.4
