@@ -8,3 +8,4 @@
 - pkg:composer/whatwedo/monitor-bundle@v2.1.4
 - pkg:composer/whatwedo/monitor-bundle@v3.0.0
 - pkg:composer/whatwedo/monitor-bundle@v4.0.0
+- pkg:composer/whatwedo/monitor-bundle@v5.0.0
