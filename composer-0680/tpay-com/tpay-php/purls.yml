@@ -32,3 +32,4 @@
 - pkg:composer/tpay-com/tpay-php@2.4.7
 - pkg:composer/tpay-com/tpay-php@2.4.8
 - pkg:composer/tpay-com/tpay-php@2.4.9
+- pkg:composer/tpay-com/tpay-php@3.0.0
