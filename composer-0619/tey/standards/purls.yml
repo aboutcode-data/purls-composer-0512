@@ -227,6 +227,8 @@
 - pkg:composer/tey/standards@v0.38.5
 - pkg:composer/tey/standards@v0.38.6
 - pkg:composer/tey/standards@v0.38.7
+- pkg:composer/tey/standards@v0.39.0
+- pkg:composer/tey/standards@v0.39.1
 - pkg:composer/tey/standards@v0.4.0
 - pkg:composer/tey/standards@v0.4.1
 - pkg:composer/tey/standards@v0.5.0
