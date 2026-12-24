@@ -26,3 +26,8 @@
 - pkg:composer/zuqongtech/laravel-anvil@v1.1.7
 - pkg:composer/zuqongtech/laravel-anvil@v1.1.8
 - pkg:composer/zuqongtech/laravel-anvil@v1.1.9
+- pkg:composer/zuqongtech/laravel-anvil@v1.2.0
+- pkg:composer/zuqongtech/laravel-anvil@v2.0.0
+- pkg:composer/zuqongtech/laravel-anvil@v2.0.1
+- pkg:composer/zuqongtech/laravel-anvil@v2.0.2
+- pkg:composer/zuqongtech/laravel-anvil@v2.0.3
