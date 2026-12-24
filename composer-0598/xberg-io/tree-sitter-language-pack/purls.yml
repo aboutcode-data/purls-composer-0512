@@ -148,3 +148,7 @@
 - pkg:composer/xberg-io/tree-sitter-language-pack@v1.9.0-rc.8
 - pkg:composer/xberg-io/tree-sitter-language-pack@v1.9.0-rc.9
 - pkg:composer/xberg-io/tree-sitter-language-pack@v1.9.1
+- pkg:composer/xberg-io/tree-sitter-language-pack@v2.0.0
+- pkg:composer/xberg-io/tree-sitter-language-pack@v2.1.0
+- pkg:composer/xberg-io/tree-sitter-language-pack@v2.1.1
+- pkg:composer/xberg-io/tree-sitter-language-pack@v2.2.0
