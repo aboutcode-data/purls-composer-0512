@@ -9,5 +9,8 @@
 - pkg:composer/afsakar/filament-otp-login@v1.3.5
 - pkg:composer/afsakar/filament-otp-login@v1.3.6
 - pkg:composer/afsakar/filament-otp-login@v1.4.0
+- pkg:composer/afsakar/filament-otp-login@v1.4.1
 - pkg:composer/afsakar/filament-otp-login@v2.0.0
 - pkg:composer/afsakar/filament-otp-login@v2.0.1
+- pkg:composer/afsakar/filament-otp-login@v2.0.2
+- pkg:composer/afsakar/filament-otp-login@v2.0.3
