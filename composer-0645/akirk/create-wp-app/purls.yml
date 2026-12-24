@@ -14,3 +14,4 @@
 - pkg:composer/akirk/create-wp-app@v1.7.0
 - pkg:composer/akirk/create-wp-app@v1.8.0
 - pkg:composer/akirk/create-wp-app@v1.8.0-alpha.1
+- pkg:composer/akirk/create-wp-app@v1.8.1
