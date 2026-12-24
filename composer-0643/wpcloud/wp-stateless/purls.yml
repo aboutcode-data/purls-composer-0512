@@ -110,6 +110,9 @@
 - pkg:composer/wpcloud/wp-stateless@4.5.1-rc8
 - pkg:composer/wpcloud/wp-stateless@4.5.1-rc9
 - pkg:composer/wpcloud/wp-stateless@4.5.2
+- pkg:composer/wpcloud/wp-stateless@4.5.3
+- pkg:composer/wpcloud/wp-stateless@4.5.3-rc1
+- pkg:composer/wpcloud/wp-stateless@4.5.3-rc2
 - pkg:composer/wpcloud/wp-stateless@4.6.0-rc1
 - pkg:composer/wpcloud/wp-stateless@4.6.0-rc2
 - pkg:composer/wpcloud/wp-stateless@4.6.0-rc3
