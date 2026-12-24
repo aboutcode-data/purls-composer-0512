@@ -202,3 +202,5 @@
 - pkg:composer/woocommerce/php-stubs@v2026.12.22.1
 - pkg:composer/woocommerce/php-stubs@v2026.12.22.2
 - pkg:composer/woocommerce/php-stubs@v2026.12.22.3
+- pkg:composer/woocommerce/php-stubs@v2026.12.24
+- pkg:composer/woocommerce/php-stubs@v2026.12.24.1
