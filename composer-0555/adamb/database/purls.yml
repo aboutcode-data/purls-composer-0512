@@ -1,3 +1,4 @@
 - pkg:composer/adamb/database@1.6.4
 - pkg:composer/adamb/database@1.7.0
 - pkg:composer/adamb/database@1.7.1
+- pkg:composer/adamb/database@1.7.2
