@@ -1,1 +1,11 @@
+- pkg:composer/aldinokemal/gowa-sdk-php@v10.0.0
+- pkg:composer/aldinokemal/gowa-sdk-php@v10.1.0
+- pkg:composer/aldinokemal/gowa-sdk-php@v10.2.0
+- pkg:composer/aldinokemal/gowa-sdk-php@v10.3.0
+- pkg:composer/aldinokemal/gowa-sdk-php@v10.4.0
+- pkg:composer/aldinokemal/gowa-sdk-php@v10.5.0
+- pkg:composer/aldinokemal/gowa-sdk-php@v10.6.0
+- pkg:composer/aldinokemal/gowa-sdk-php@v10.7.0
+- pkg:composer/aldinokemal/gowa-sdk-php@v10.8.0
+- pkg:composer/aldinokemal/gowa-sdk-php@v10.9.0
 - pkg:composer/aldinokemal/gowa-sdk-php@v9.11.0
