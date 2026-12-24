@@ -44,6 +44,18 @@
 - pkg:composer/actra/yuf@v1.5.1
 - pkg:composer/actra/yuf@v1.6.0
 - pkg:composer/actra/yuf@v1.7.0
+- pkg:composer/actra/yuf@v10.0.0
+- pkg:composer/actra/yuf@v11.0.0
+- pkg:composer/actra/yuf@v12.0.0
+- pkg:composer/actra/yuf@v12.0.1
+- pkg:composer/actra/yuf@v12.1.0
+- pkg:composer/actra/yuf@v12.1.1
+- pkg:composer/actra/yuf@v12.2.0
+- pkg:composer/actra/yuf@v12.3.0
+- pkg:composer/actra/yuf@v12.4.0
+- pkg:composer/actra/yuf@v12.5.0
+- pkg:composer/actra/yuf@v12.6.0
+- pkg:composer/actra/yuf@v13.0.0
 - pkg:composer/actra/yuf@v2.0.0
 - pkg:composer/actra/yuf@v2.1.0
 - pkg:composer/actra/yuf@v2.1.1
@@ -192,3 +204,7 @@
 - pkg:composer/actra/yuf@v9.0.0
 - pkg:composer/actra/yuf@v9.1.0
 - pkg:composer/actra/yuf@v9.1.1
+- pkg:composer/actra/yuf@v9.2.0
+- pkg:composer/actra/yuf@v9.3.0
+- pkg:composer/actra/yuf@v9.4.0
+- pkg:composer/actra/yuf@v9.5.0
