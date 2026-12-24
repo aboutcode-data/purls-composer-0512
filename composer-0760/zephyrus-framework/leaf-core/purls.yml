@@ -3,3 +3,6 @@
 - pkg:composer/zephyrus-framework/leaf-core@v0.1.12
 - pkg:composer/zephyrus-framework/leaf-core@v0.1.9
 - pkg:composer/zephyrus-framework/leaf-core@v1.0.0
+- pkg:composer/zephyrus-framework/leaf-core@v1.0.1
+- pkg:composer/zephyrus-framework/leaf-core@v1.1.0
+- pkg:composer/zephyrus-framework/leaf-core@v1.1.1
