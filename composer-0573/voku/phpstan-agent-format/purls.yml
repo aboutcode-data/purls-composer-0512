@@ -11,3 +11,4 @@
 - pkg:composer/voku/phpstan-agent-format@0.5.1
 - pkg:composer/voku/phpstan-agent-format@0.6.0
 - pkg:composer/voku/phpstan-agent-format@0.7.0
+- pkg:composer/voku/phpstan-agent-format@0.8.0
