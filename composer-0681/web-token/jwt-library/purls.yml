@@ -45,6 +45,7 @@
 - pkg:composer/web-token/jwt-library@4.2.0
 - pkg:composer/web-token/jwt-library@4.2.1
 - pkg:composer/web-token/jwt-library@4.2.10
+- pkg:composer/web-token/jwt-library@4.2.11
 - pkg:composer/web-token/jwt-library@4.2.2
 - pkg:composer/web-token/jwt-library@4.2.3
 - pkg:composer/web-token/jwt-library@4.2.4
@@ -55,3 +56,5 @@
 - pkg:composer/web-token/jwt-library@4.2.9
 - pkg:composer/web-token/jwt-library@4.3.0
 - pkg:composer/web-token/jwt-library@4.3.1
+- pkg:composer/web-token/jwt-library@4.3.2
+- pkg:composer/web-token/jwt-library@4.4.0
