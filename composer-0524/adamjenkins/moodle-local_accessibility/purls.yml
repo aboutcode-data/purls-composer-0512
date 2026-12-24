@@ -1,4 +1,6 @@
 - pkg:composer/adamjenkins/moodle-local_accessibility@v3.0.1
+- pkg:composer/adamjenkins/moodle-local_accessibility@v3.0.10
+- pkg:composer/adamjenkins/moodle-local_accessibility@v3.0.11
 - pkg:composer/adamjenkins/moodle-local_accessibility@v3.0.2
 - pkg:composer/adamjenkins/moodle-local_accessibility@v3.0.3
 - pkg:composer/adamjenkins/moodle-local_accessibility@v3.0.4
