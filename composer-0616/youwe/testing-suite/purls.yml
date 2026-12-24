@@ -123,3 +123,4 @@
 - pkg:composer/youwe/testing-suite@3.4.4
 - pkg:composer/youwe/testing-suite@3.4.5
 - pkg:composer/youwe/testing-suite@3.4.6
+- pkg:composer/youwe/testing-suite@4.0.0-RC1
