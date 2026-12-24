@@ -38,3 +38,5 @@
 - pkg:composer/yireo/magento2-linkpreload@1.4.9
 - pkg:composer/yireo/magento2-linkpreload@1.5.0
 - pkg:composer/yireo/magento2-linkpreload@1.5.1
+- pkg:composer/yireo/magento2-linkpreload@1.6.0
+- pkg:composer/yireo/magento2-linkpreload@1.6.1
