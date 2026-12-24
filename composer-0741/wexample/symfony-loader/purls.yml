@@ -121,6 +121,7 @@
 - pkg:composer/wexample/symfony-loader@38.0.0
 - pkg:composer/wexample/symfony-loader@39.0.0
 - pkg:composer/wexample/symfony-loader@39.0.1
+- pkg:composer/wexample/symfony-loader@39.0.2
 - pkg:composer/wexample/symfony-loader@4.0.0
 - pkg:composer/wexample/symfony-loader@4.0.1
 - pkg:composer/wexample/symfony-loader@4.0.2

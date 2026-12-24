@@ -150,6 +150,7 @@
 - pkg:composer/wexample/symfony-forms@24.0.0
 - pkg:composer/wexample/symfony-forms@24.0.1
 - pkg:composer/wexample/symfony-forms@24.0.2
+- pkg:composer/wexample/symfony-forms@25.0.0
 - pkg:composer/wexample/symfony-forms@3.0.0
 - pkg:composer/wexample/symfony-forms@4.0.0
 - pkg:composer/wexample/symfony-forms@5.0.0
