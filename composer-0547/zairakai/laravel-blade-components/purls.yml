@@ -10,6 +10,9 @@
 - pkg:composer/zairakai/laravel-blade-components@3.2.7
 - pkg:composer/zairakai/laravel-blade-components@3.3.0
 - pkg:composer/zairakai/laravel-blade-components@3.3.1
+- pkg:composer/zairakai/laravel-blade-components@3.3.2
+- pkg:composer/zairakai/laravel-blade-components@3.3.3
+- pkg:composer/zairakai/laravel-blade-components@3.3.4
 - pkg:composer/zairakai/laravel-blade-components@v1.0.0
 - pkg:composer/zairakai/laravel-blade-components@v1.0.1
 - pkg:composer/zairakai/laravel-blade-components@v2.0.0
