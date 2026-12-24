@@ -1,1 +1,3 @@
 - pkg:composer/akawaka/sylius-cms-plugin@v1.0.0
+- pkg:composer/akawaka/sylius-cms-plugin@v1.1.0
+- pkg:composer/akawaka/sylius-cms-plugin@v1.1.1
