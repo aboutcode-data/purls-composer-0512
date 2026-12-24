@@ -28,6 +28,7 @@
 - pkg:composer/valkyrja/psalm@v26.3.113
 - pkg:composer/valkyrja/psalm@v26.3.114
 - pkg:composer/valkyrja/psalm@v26.3.115
+- pkg:composer/valkyrja/psalm@v26.3.116
 - pkg:composer/valkyrja/psalm@v26.3.12
 - pkg:composer/valkyrja/psalm@v26.3.13
 - pkg:composer/valkyrja/psalm@v26.3.14
