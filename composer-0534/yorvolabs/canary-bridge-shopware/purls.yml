@@ -10,3 +10,6 @@
 - pkg:composer/yorvolabs/canary-bridge-shopware@1.5.2
 - pkg:composer/yorvolabs/canary-bridge-shopware@1.5.3
 - pkg:composer/yorvolabs/canary-bridge-shopware@1.5.4
+- pkg:composer/yorvolabs/canary-bridge-shopware@1.6.0
+- pkg:composer/yorvolabs/canary-bridge-shopware@1.7.0
+- pkg:composer/yorvolabs/canary-bridge-shopware@1.8.0
