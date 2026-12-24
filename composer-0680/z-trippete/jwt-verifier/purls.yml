@@ -10,3 +10,4 @@
 - pkg:composer/z-trippete/jwt-verifier@2.3.0
 - pkg:composer/z-trippete/jwt-verifier@2.4.0
 - pkg:composer/z-trippete/jwt-verifier@2.5.0
+- pkg:composer/z-trippete/jwt-verifier@2.5.1
