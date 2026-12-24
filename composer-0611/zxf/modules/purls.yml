@@ -18,6 +18,9 @@
 - pkg:composer/zxf/modules@v1.13.1
 - pkg:composer/zxf/modules@v1.13.13
 - pkg:composer/zxf/modules@v1.13.14
+- pkg:composer/zxf/modules@v1.13.15
+- pkg:composer/zxf/modules@v1.13.16
+- pkg:composer/zxf/modules@v1.13.17
 - pkg:composer/zxf/modules@v1.13.2
 - pkg:composer/zxf/modules@v1.13.3
 - pkg:composer/zxf/modules@v1.13.4
