@@ -236,6 +236,10 @@
 - pkg:composer/zircote/swagger-php@7.11.0
 - pkg:composer/zircote/swagger-php@7.12.0
 - pkg:composer/zircote/swagger-php@7.13.0
+- pkg:composer/zircote/swagger-php@7.14.0
+- pkg:composer/zircote/swagger-php@7.14.1
+- pkg:composer/zircote/swagger-php@7.15.0
+- pkg:composer/zircote/swagger-php@7.16.0
 - pkg:composer/zircote/swagger-php@7.2.0
 - pkg:composer/zircote/swagger-php@7.3.0
 - pkg:composer/zircote/swagger-php@7.4.0
