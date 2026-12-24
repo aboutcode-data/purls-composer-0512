@@ -52,3 +52,4 @@
 - pkg:composer/alibabacloud/elasticsearch-20170613@4.4.0
 - pkg:composer/alibabacloud/elasticsearch-20170613@4.4.1
 - pkg:composer/alibabacloud/elasticsearch-20170613@4.4.2
+- pkg:composer/alibabacloud/elasticsearch-20170613@4.4.3
