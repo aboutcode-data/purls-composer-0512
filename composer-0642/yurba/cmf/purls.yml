@@ -1,1 +1,4 @@
-- pkg:composer/yurba/cmf@v1.0.10
+- pkg:composer/yurba/cmf@1.1.2
+- pkg:composer/yurba/cmf@1.1.3
+- pkg:composer/yurba/cmf@1.1.4
+- pkg:composer/yurba/cmf@1.1.5
