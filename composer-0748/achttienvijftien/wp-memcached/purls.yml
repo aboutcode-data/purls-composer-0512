@@ -1,3 +1,5 @@
 - pkg:composer/achttienvijftien/wp-memcached@1.0.0
 - pkg:composer/achttienvijftien/wp-memcached@1.1.0
+- pkg:composer/achttienvijftien/wp-memcached@1.1.1
 - pkg:composer/achttienvijftien/wp-memcached@1.2.0-RC1
+- pkg:composer/achttienvijftien/wp-memcached@1.2.1
