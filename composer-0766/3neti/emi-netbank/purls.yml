@@ -5,6 +5,11 @@
 - pkg:composer/3neti/emi-netbank@v2.0.3
 - pkg:composer/3neti/emi-netbank@v2.1.0
 - pkg:composer/3neti/emi-netbank@v2.1.1
+- pkg:composer/3neti/emi-netbank@v2.10.0
+- pkg:composer/3neti/emi-netbank@v2.11.0
+- pkg:composer/3neti/emi-netbank@v2.11.1
+- pkg:composer/3neti/emi-netbank@v2.11.2
+- pkg:composer/3neti/emi-netbank@v2.11.3
 - pkg:composer/3neti/emi-netbank@v2.2.0
 - pkg:composer/3neti/emi-netbank@v2.3.0
 - pkg:composer/3neti/emi-netbank@v2.3.1
@@ -31,3 +36,5 @@
 - pkg:composer/3neti/emi-netbank@v2.8.1
 - pkg:composer/3neti/emi-netbank@v2.8.2
 - pkg:composer/3neti/emi-netbank@v2.8.3
+- pkg:composer/3neti/emi-netbank@v2.8.4
+- pkg:composer/3neti/emi-netbank@v2.9.0
