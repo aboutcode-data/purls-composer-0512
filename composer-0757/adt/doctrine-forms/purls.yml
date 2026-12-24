@@ -61,3 +61,5 @@
 - pkg:composer/adt/doctrine-forms@v2.6
 - pkg:composer/adt/doctrine-forms@v2.6.1
 - pkg:composer/adt/doctrine-forms@v2.6.2
+- pkg:composer/adt/doctrine-forms@v2.6.3
+- pkg:composer/adt/doctrine-forms@v2.7.0

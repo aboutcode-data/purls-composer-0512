@@ -18,3 +18,5 @@
 - pkg:composer/adt/doctrine-session-handler@v2.7
 - pkg:composer/adt/doctrine-session-handler@v2.8
 - pkg:composer/adt/doctrine-session-handler@v2.8.1
+- pkg:composer/adt/doctrine-session-handler@v2.8.2
+- pkg:composer/adt/doctrine-session-handler@v2.8.3
