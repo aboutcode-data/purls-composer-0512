@@ -34,6 +34,9 @@
 - pkg:composer/alibabacloud/rdsai-20250507@3.12.1
 - pkg:composer/alibabacloud/rdsai-20250507@3.12.2
 - pkg:composer/alibabacloud/rdsai-20250507@3.13.0
+- pkg:composer/alibabacloud/rdsai-20250507@3.13.1
+- pkg:composer/alibabacloud/rdsai-20250507@3.13.2
+- pkg:composer/alibabacloud/rdsai-20250507@3.13.3
 - pkg:composer/alibabacloud/rdsai-20250507@3.2.0
 - pkg:composer/alibabacloud/rdsai-20250507@3.3.0
 - pkg:composer/alibabacloud/rdsai-20250507@3.4.0
