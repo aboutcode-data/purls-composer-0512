@@ -46,6 +46,8 @@
 - pkg:composer/workos/workos-php@v1.7.0
 - pkg:composer/workos/workos-php@v1.8.0
 - pkg:composer/workos/workos-php@v1.9.0
+- pkg:composer/workos/workos-php@v10.0.0
+- pkg:composer/workos/workos-php@v10.1.0
 - pkg:composer/workos/workos-php@v2.0.0
 - pkg:composer/workos/workos-php@v2.1.0
 - pkg:composer/workos/workos-php@v3.0.0
