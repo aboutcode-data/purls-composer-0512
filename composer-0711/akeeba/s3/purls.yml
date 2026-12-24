@@ -13,3 +13,4 @@
 - pkg:composer/akeeba/s3@2.5.0
 - pkg:composer/akeeba/s3@2.5.1
 - pkg:composer/akeeba/s3@2.6.0
+- pkg:composer/akeeba/s3@2.6.1
