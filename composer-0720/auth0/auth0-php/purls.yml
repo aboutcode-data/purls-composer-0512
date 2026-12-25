@@ -147,3 +147,4 @@
 - pkg:composer/auth0/auth0-php@9.6.0
 - pkg:composer/auth0/auth0-php@9.7.0
 - pkg:composer/auth0/auth0-php@9.8.0
+- pkg:composer/auth0/auth0-php@9.9.0
