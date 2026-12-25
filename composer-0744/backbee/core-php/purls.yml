@@ -180,6 +180,7 @@
 - pkg:composer/backbee/core-php@v4.2.11
 - pkg:composer/backbee/core-php@v4.2.12
 - pkg:composer/backbee/core-php@v4.2.13
+- pkg:composer/backbee/core-php@v4.2.14
 - pkg:composer/backbee/core-php@v4.2.2
 - pkg:composer/backbee/core-php@v4.2.2.1
 - pkg:composer/backbee/core-php@v4.2.2.2
