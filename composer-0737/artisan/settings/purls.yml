@@ -9,3 +9,14 @@
 - pkg:composer/artisan/settings@0.4.0
 - pkg:composer/artisan/settings@0.4.1
 - pkg:composer/artisan/settings@1.0.0
+- pkg:composer/artisan/settings@2.0.0
+- pkg:composer/artisan/settings@2.0.1
+- pkg:composer/artisan/settings@2.0.2
+- pkg:composer/artisan/settings@2.1.0
+- pkg:composer/artisan/settings@2.1.1
+- pkg:composer/artisan/settings@2.1.2
+- pkg:composer/artisan/settings@2.2.0
+- pkg:composer/artisan/settings@2.2.1
+- pkg:composer/artisan/settings@3.0.0
+- pkg:composer/artisan/settings@3.1.0
+- pkg:composer/artisan/settings@3.1.1
