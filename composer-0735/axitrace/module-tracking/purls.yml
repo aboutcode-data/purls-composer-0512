@@ -10,3 +10,5 @@
 - pkg:composer/axitrace/module-tracking@v0.4.2
 - pkg:composer/axitrace/module-tracking@v0.5.0
 - pkg:composer/axitrace/module-tracking@v0.5.1
+- pkg:composer/axitrace/module-tracking@v0.6.0
+- pkg:composer/axitrace/module-tracking@v0.6.1
