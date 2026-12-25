@@ -32,3 +32,7 @@
 - pkg:composer/andreaselia/analytics@v2.3.0
 - pkg:composer/andreaselia/analytics@v2.4.0
 - pkg:composer/andreaselia/analytics@v2.5.0
+- pkg:composer/andreaselia/analytics@v3.0.0
+- pkg:composer/andreaselia/analytics@v4.0.0
+- pkg:composer/andreaselia/analytics@v5.0.0
+- pkg:composer/andreaselia/analytics@v5.0.1
