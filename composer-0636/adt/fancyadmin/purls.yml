@@ -334,6 +334,7 @@
 - pkg:composer/adt/fancyadmin@v2.19.0
 - pkg:composer/adt/fancyadmin@v2.19.1
 - pkg:composer/adt/fancyadmin@v2.19.2
+- pkg:composer/adt/fancyadmin@v2.19.3
 - pkg:composer/adt/fancyadmin@v2.2.0
 - pkg:composer/adt/fancyadmin@v2.2.1
 - pkg:composer/adt/fancyadmin@v2.2.2
