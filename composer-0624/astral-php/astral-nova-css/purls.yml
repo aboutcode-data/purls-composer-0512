@@ -3,3 +3,7 @@
 - pkg:composer/astral-php/astral-nova-css@1.2.0
 - pkg:composer/astral-php/astral-nova-css@1.5.0
 - pkg:composer/astral-php/astral-nova-css@1.6.0
+- pkg:composer/astral-php/astral-nova-css@1.6.1
+- pkg:composer/astral-php/astral-nova-css@1.6.2
+- pkg:composer/astral-php/astral-nova-css@1.7.0
+- pkg:composer/astral-php/astral-nova-css@1.8.0
