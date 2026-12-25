@@ -4,6 +4,7 @@
 - pkg:composer/atoms/phpstan-rules@0.11.0
 - pkg:composer/atoms/phpstan-rules@0.12.0
 - pkg:composer/atoms/phpstan-rules@0.12.1
+- pkg:composer/atoms/phpstan-rules@0.13.0
 - pkg:composer/atoms/phpstan-rules@0.2.0
 - pkg:composer/atoms/phpstan-rules@0.3.0
 - pkg:composer/atoms/phpstan-rules@0.3.1
