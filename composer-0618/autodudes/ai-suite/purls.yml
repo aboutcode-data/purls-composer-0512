@@ -44,6 +44,7 @@
 - pkg:composer/autodudes/ai-suite@12.25.0
 - pkg:composer/autodudes/ai-suite@12.26.0
 - pkg:composer/autodudes/ai-suite@12.27.0
+- pkg:composer/autodudes/ai-suite@12.28.0
 - pkg:composer/autodudes/ai-suite@12.3.0
 - pkg:composer/autodudes/ai-suite@12.3.1
 - pkg:composer/autodudes/ai-suite@12.4.0
@@ -84,6 +85,7 @@
 - pkg:composer/autodudes/ai-suite@13.2.0
 - pkg:composer/autodudes/ai-suite@13.20.0
 - pkg:composer/autodudes/ai-suite@13.21.0
+- pkg:composer/autodudes/ai-suite@13.22.0
 - pkg:composer/autodudes/ai-suite@13.3.0
 - pkg:composer/autodudes/ai-suite@13.3.1
 - pkg:composer/autodudes/ai-suite@13.4.0
@@ -102,6 +104,7 @@
 - pkg:composer/autodudes/ai-suite@14.1.0
 - pkg:composer/autodudes/ai-suite@14.1.1
 - pkg:composer/autodudes/ai-suite@14.1.2
+- pkg:composer/autodudes/ai-suite@14.10.0
 - pkg:composer/autodudes/ai-suite@14.2.0
 - pkg:composer/autodudes/ai-suite@14.3.0
 - pkg:composer/autodudes/ai-suite@14.4.0
