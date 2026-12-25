@@ -19,6 +19,11 @@
 - pkg:composer/armdevstack/sharp-php@v0.22.0
 - pkg:composer/armdevstack/sharp-php@v0.23.0
 - pkg:composer/armdevstack/sharp-php@v0.24.0
+- pkg:composer/armdevstack/sharp-php@v0.25.0
+- pkg:composer/armdevstack/sharp-php@v0.26.0
+- pkg:composer/armdevstack/sharp-php@v0.26.1
+- pkg:composer/armdevstack/sharp-php@v0.26.2
+- pkg:composer/armdevstack/sharp-php@v0.27.0
 - pkg:composer/armdevstack/sharp-php@v0.7.0
 - pkg:composer/armdevstack/sharp-php@v0.7.1
 - pkg:composer/armdevstack/sharp-php@v0.8.0
