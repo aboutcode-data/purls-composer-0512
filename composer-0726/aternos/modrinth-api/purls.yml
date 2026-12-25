@@ -19,3 +19,4 @@
 - pkg:composer/aternos/modrinth-api@v4.1.0
 - pkg:composer/aternos/modrinth-api@v5.0.0
 - pkg:composer/aternos/modrinth-api@v5.0.1
+- pkg:composer/aternos/modrinth-api@v5.0.2
