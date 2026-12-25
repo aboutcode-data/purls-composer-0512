@@ -111,6 +111,11 @@
 - pkg:composer/automattic/jetpack-waf@v0.31.0
 - pkg:composer/automattic/jetpack-waf@v0.32.0
 - pkg:composer/automattic/jetpack-waf@v0.32.1
+- pkg:composer/automattic/jetpack-waf@v0.32.2
+- pkg:composer/automattic/jetpack-waf@v0.33.0
+- pkg:composer/automattic/jetpack-waf@v0.33.1
+- pkg:composer/automattic/jetpack-waf@v0.33.2
+- pkg:composer/automattic/jetpack-waf@v0.33.3
 - pkg:composer/automattic/jetpack-waf@v0.4.0
 - pkg:composer/automattic/jetpack-waf@v0.5.0
 - pkg:composer/automattic/jetpack-waf@v0.5.1
