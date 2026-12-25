@@ -351,6 +351,8 @@
 - pkg:composer/altis/cloud@26.0.14
 - pkg:composer/altis/cloud@26.0.15
 - pkg:composer/altis/cloud@26.0.16
+- pkg:composer/altis/cloud@26.0.17
+- pkg:composer/altis/cloud@26.0.18
 - pkg:composer/altis/cloud@26.0.2
 - pkg:composer/altis/cloud@26.0.3
 - pkg:composer/altis/cloud@26.0.4
@@ -366,6 +368,8 @@
 - pkg:composer/altis/cloud@27.0.11
 - pkg:composer/altis/cloud@27.0.12
 - pkg:composer/altis/cloud@27.0.13
+- pkg:composer/altis/cloud@27.0.14
+- pkg:composer/altis/cloud@27.0.15
 - pkg:composer/altis/cloud@27.0.2
 - pkg:composer/altis/cloud@27.0.3
 - pkg:composer/altis/cloud@27.0.4
@@ -381,8 +385,12 @@
 - pkg:composer/altis/cloud@28.0.3
 - pkg:composer/altis/cloud@28.0.4
 - pkg:composer/altis/cloud@28.0.5
+- pkg:composer/altis/cloud@28.0.6
+- pkg:composer/altis/cloud@28.0.7
 - pkg:composer/altis/cloud@29.0.0
 - pkg:composer/altis/cloud@29.0.0-beta.1
+- pkg:composer/altis/cloud@29.0.1
+- pkg:composer/altis/cloud@29.0.2
 - pkg:composer/altis/cloud@3.0.0
 - pkg:composer/altis/cloud@3.0.0-beta1
 - pkg:composer/altis/cloud@3.0.0-beta2
