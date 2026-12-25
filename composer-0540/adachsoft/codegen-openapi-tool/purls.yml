@@ -6,3 +6,4 @@
 - pkg:composer/adachsoft/codegen-openapi-tool@v0.2.4
 - pkg:composer/adachsoft/codegen-openapi-tool@v0.2.5
 - pkg:composer/adachsoft/codegen-openapi-tool@v0.3.0
+- pkg:composer/adachsoft/codegen-openapi-tool@v0.4.0
