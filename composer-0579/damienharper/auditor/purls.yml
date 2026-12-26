@@ -45,3 +45,7 @@
 - pkg:composer/damienharper/auditor@4.3.1
 - pkg:composer/damienharper/auditor@4.4.0
 - pkg:composer/damienharper/auditor@5.0.0
+- pkg:composer/damienharper/auditor@5.1.0
+- pkg:composer/damienharper/auditor@5.1.1
+- pkg:composer/damienharper/auditor@5.2.0
+- pkg:composer/damienharper/auditor@5.3.0
