@@ -9,3 +9,4 @@
 - pkg:composer/bayfrontmedia/php-http-response@v2.0.1
 - pkg:composer/bayfrontmedia/php-http-response@v2.0.2
 - pkg:composer/bayfrontmedia/php-http-response@v2.0.3
+- pkg:composer/bayfrontmedia/php-http-response@v2.1.0
