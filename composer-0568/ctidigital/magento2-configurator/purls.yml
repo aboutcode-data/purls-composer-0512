@@ -59,3 +59,4 @@
 - pkg:composer/ctidigital/magento2-configurator@3.2.1
 - pkg:composer/ctidigital/magento2-configurator@4.0.0
 - pkg:composer/ctidigital/magento2-configurator@4.0.1
+- pkg:composer/ctidigital/magento2-configurator@4.0.2
