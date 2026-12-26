@@ -9,3 +9,4 @@
 - pkg:composer/codenteq/halkode-payment-gateway@v1.3.4
 - pkg:composer/codenteq/halkode-payment-gateway@v1.3.5
 - pkg:composer/codenteq/halkode-payment-gateway@v1.3.6
+- pkg:composer/codenteq/halkode-payment-gateway@v1.4.0
