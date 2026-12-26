@@ -5,6 +5,9 @@
 - pkg:composer/deburca/beeswax@1.0.4
 - pkg:composer/deburca/beeswax@1.1.0
 - pkg:composer/deburca/beeswax@1.1.1
+- pkg:composer/deburca/beeswax@1.10.0
+- pkg:composer/deburca/beeswax@1.10.1
+- pkg:composer/deburca/beeswax@1.10.2
 - pkg:composer/deburca/beeswax@1.2.0
 - pkg:composer/deburca/beeswax@1.2.1
 - pkg:composer/deburca/beeswax@1.2.2
