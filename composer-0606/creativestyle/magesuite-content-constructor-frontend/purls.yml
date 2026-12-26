@@ -337,6 +337,9 @@
 - pkg:composer/creativestyle/magesuite-content-constructor-frontend@v5.21.5
 - pkg:composer/creativestyle/magesuite-content-constructor-frontend@v5.22.0
 - pkg:composer/creativestyle/magesuite-content-constructor-frontend@v5.22.1
+- pkg:composer/creativestyle/magesuite-content-constructor-frontend@v5.22.2
+- pkg:composer/creativestyle/magesuite-content-constructor-frontend@v5.22.3
+- pkg:composer/creativestyle/magesuite-content-constructor-frontend@v5.22.4
 - pkg:composer/creativestyle/magesuite-content-constructor-frontend@v5.3.0
 - pkg:composer/creativestyle/magesuite-content-constructor-frontend@v5.3.1
 - pkg:composer/creativestyle/magesuite-content-constructor-frontend@v5.3.2
@@ -427,3 +430,6 @@
 - pkg:composer/creativestyle/magesuite-content-constructor-frontend@v6.4.0
 - pkg:composer/creativestyle/magesuite-content-constructor-frontend@v6.4.1
 - pkg:composer/creativestyle/magesuite-content-constructor-frontend@v6.4.2
+- pkg:composer/creativestyle/magesuite-content-constructor-frontend@v6.4.3
+- pkg:composer/creativestyle/magesuite-content-constructor-frontend@v6.4.5
+- pkg:composer/creativestyle/magesuite-content-constructor-frontend@v6.4.6
