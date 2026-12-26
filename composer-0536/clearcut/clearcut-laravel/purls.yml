@@ -15,3 +15,7 @@
 - pkg:composer/clearcut/clearcut-laravel@v1.1.7
 - pkg:composer/clearcut/clearcut-laravel@v1.1.8
 - pkg:composer/clearcut/clearcut-laravel@v1.1.9
+- pkg:composer/clearcut/clearcut-laravel@v1.2.0
+- pkg:composer/clearcut/clearcut-laravel@v1.2.1
+- pkg:composer/clearcut/clearcut-laravel@v1.3.0
+- pkg:composer/clearcut/clearcut-laravel@v1.4.0
