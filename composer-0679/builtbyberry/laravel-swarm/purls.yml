@@ -47,12 +47,14 @@
 - pkg:composer/builtbyberry/laravel-swarm@v0.28.0
 - pkg:composer/builtbyberry/laravel-swarm@v0.28.0-rc1
 - pkg:composer/builtbyberry/laravel-swarm@v0.28.1
+- pkg:composer/builtbyberry/laravel-swarm@v0.29.0
 - pkg:composer/builtbyberry/laravel-swarm@v0.3.0
 - pkg:composer/builtbyberry/laravel-swarm@v0.3.1
 - pkg:composer/builtbyberry/laravel-swarm@v0.3.2
 - pkg:composer/builtbyberry/laravel-swarm@v0.3.3
 - pkg:composer/builtbyberry/laravel-swarm@v0.3.4
 - pkg:composer/builtbyberry/laravel-swarm@v0.3.5
+- pkg:composer/builtbyberry/laravel-swarm@v0.30.0
 - pkg:composer/builtbyberry/laravel-swarm@v0.4.0
 - pkg:composer/builtbyberry/laravel-swarm@v0.4.1
 - pkg:composer/builtbyberry/laravel-swarm@v0.4.2

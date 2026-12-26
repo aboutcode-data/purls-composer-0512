@@ -5,3 +5,6 @@
 - pkg:composer/builtbyberry/laravel-swarm-filament@v0.2.3
 - pkg:composer/builtbyberry/laravel-swarm-filament@v0.3.0
 - pkg:composer/builtbyberry/laravel-swarm-filament@v0.4.0
+- pkg:composer/builtbyberry/laravel-swarm-filament@v0.5.0
+- pkg:composer/builtbyberry/laravel-swarm-filament@v0.6.0
+- pkg:composer/builtbyberry/laravel-swarm-filament@v0.7.0
