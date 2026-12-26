@@ -7,3 +7,4 @@
 - pkg:composer/beebmx/kirby-scheduler@1.0.6
 - pkg:composer/beebmx/kirby-scheduler@1.0.7
 - pkg:composer/beebmx/kirby-scheduler@2.0.0
+- pkg:composer/beebmx/kirby-scheduler@2.1.0
