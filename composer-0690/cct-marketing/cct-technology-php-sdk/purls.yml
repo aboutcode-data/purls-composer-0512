@@ -1,3 +1,5 @@
+- pkg:composer/cct-marketing/cct-technology-php-sdk@0.2.18
+- pkg:composer/cct-marketing/cct-technology-php-sdk@0.2.19
 - pkg:composer/cct-marketing/cct-technology-php-sdk@v0.1.0
 - pkg:composer/cct-marketing/cct-technology-php-sdk@v0.1.1
 - pkg:composer/cct-marketing/cct-technology-php-sdk@v0.2.0
@@ -9,6 +11,7 @@
 - pkg:composer/cct-marketing/cct-technology-php-sdk@v0.2.14
 - pkg:composer/cct-marketing/cct-technology-php-sdk@v0.2.15
 - pkg:composer/cct-marketing/cct-technology-php-sdk@v0.2.16
+- pkg:composer/cct-marketing/cct-technology-php-sdk@v0.2.17
 - pkg:composer/cct-marketing/cct-technology-php-sdk@v0.2.2
 - pkg:composer/cct-marketing/cct-technology-php-sdk@v0.2.3
 - pkg:composer/cct-marketing/cct-technology-php-sdk@v0.2.4
