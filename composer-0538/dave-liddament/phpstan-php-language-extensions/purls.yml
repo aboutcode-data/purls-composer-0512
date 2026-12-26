@@ -4,6 +4,7 @@
 - pkg:composer/dave-liddament/phpstan-php-language-extensions@0.1.3
 - pkg:composer/dave-liddament/phpstan-php-language-extensions@0.1.4
 - pkg:composer/dave-liddament/phpstan-php-language-extensions@0.10.0
+- pkg:composer/dave-liddament/phpstan-php-language-extensions@0.11.0
 - pkg:composer/dave-liddament/phpstan-php-language-extensions@0.2.0
 - pkg:composer/dave-liddament/phpstan-php-language-extensions@0.3.0
 - pkg:composer/dave-liddament/phpstan-php-language-extensions@0.4.0
