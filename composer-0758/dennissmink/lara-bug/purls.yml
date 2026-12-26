@@ -50,6 +50,8 @@
 - pkg:composer/dennissmink/lara-bug@3.8.2
 - pkg:composer/dennissmink/lara-bug@3.8.3
 - pkg:composer/dennissmink/lara-bug@3.8.4
+- pkg:composer/dennissmink/lara-bug@3.9.0
+- pkg:composer/dennissmink/lara-bug@3.9.1
 - pkg:composer/dennissmink/lara-bug@4.0.0
 - pkg:composer/dennissmink/lara-bug@4.0.0-beta.1
 - pkg:composer/dennissmink/lara-bug@4.0.0-beta.10
@@ -81,3 +83,7 @@
 - pkg:composer/dennissmink/lara-bug@4.0.5
 - pkg:composer/dennissmink/lara-bug@4.1.0
 - pkg:composer/dennissmink/lara-bug@4.2.0
+- pkg:composer/dennissmink/lara-bug@4.2.1
+- pkg:composer/dennissmink/lara-bug@4.3.0
+- pkg:composer/dennissmink/lara-bug@4.4.0
+- pkg:composer/dennissmink/lara-bug@4.4.1
