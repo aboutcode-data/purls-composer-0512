@@ -7,3 +7,5 @@
 - pkg:composer/cornell-custom-dev/laravel-cu-auth@v1.4.0
 - pkg:composer/cornell-custom-dev/laravel-cu-auth@v2.0.0
 - pkg:composer/cornell-custom-dev/laravel-cu-auth@v2.0.1
+- pkg:composer/cornell-custom-dev/laravel-cu-auth@v2.1.0
+- pkg:composer/cornell-custom-dev/laravel-cu-auth@v2.1.1
