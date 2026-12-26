@@ -21,6 +21,11 @@
 - pkg:composer/caprel/laravel-billing@v0.4.18
 - pkg:composer/caprel/laravel-billing@v0.4.19
 - pkg:composer/caprel/laravel-billing@v0.4.2
+- pkg:composer/caprel/laravel-billing@v0.4.20
+- pkg:composer/caprel/laravel-billing@v0.4.21
+- pkg:composer/caprel/laravel-billing@v0.4.22
+- pkg:composer/caprel/laravel-billing@v0.4.23
+- pkg:composer/caprel/laravel-billing@v0.4.24
 - pkg:composer/caprel/laravel-billing@v0.4.3
 - pkg:composer/caprel/laravel-billing@v0.4.4
 - pkg:composer/caprel/laravel-billing@v0.4.5
