@@ -106,3 +106,4 @@
 - pkg:composer/cwp/cwp-core@3.0.0-rc1
 - pkg:composer/cwp/cwp-core@3.0.1
 - pkg:composer/cwp/cwp-core@3.0.2
+- pkg:composer/cwp/cwp-core@4.0.0
