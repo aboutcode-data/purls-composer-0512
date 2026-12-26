@@ -107,3 +107,4 @@
 - pkg:composer/clerk/magento2@4.9.0
 - pkg:composer/clerk/magento2@4.9.1
 - pkg:composer/clerk/magento2@4.9.2
+- pkg:composer/clerk/magento2@4.9.3
