@@ -45,6 +45,9 @@
 - pkg:composer/bytic/notifier-builder@2.0.24
 - pkg:composer/bytic/notifier-builder@2.0.25
 - pkg:composer/bytic/notifier-builder@2.0.26
+- pkg:composer/bytic/notifier-builder@2.0.27
+- pkg:composer/bytic/notifier-builder@2.0.28
+- pkg:composer/bytic/notifier-builder@2.0.29
 - pkg:composer/bytic/notifier-builder@2.0.3
 - pkg:composer/bytic/notifier-builder@2.0.4
 - pkg:composer/bytic/notifier-builder@2.0.5
