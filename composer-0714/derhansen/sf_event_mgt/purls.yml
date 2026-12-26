@@ -115,8 +115,10 @@
 - pkg:composer/derhansen/sf_event_mgt@8.6.1
 - pkg:composer/derhansen/sf_event_mgt@8.6.2
 - pkg:composer/derhansen/sf_event_mgt@8.6.3
+- pkg:composer/derhansen/sf_event_mgt@8.6.4
 - pkg:composer/derhansen/sf_event_mgt@9.0.0
 - pkg:composer/derhansen/sf_event_mgt@9.0.1
 - pkg:composer/derhansen/sf_event_mgt@9.0.3
 - pkg:composer/derhansen/sf_event_mgt@9.0.5
 - pkg:composer/derhansen/sf_event_mgt@9.0.6
+- pkg:composer/derhansen/sf_event_mgt@9.0.7
