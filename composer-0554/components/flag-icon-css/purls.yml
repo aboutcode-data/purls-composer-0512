@@ -73,3 +73,6 @@
 - pkg:composer/components/flag-icon-css@v7.4.0
 - pkg:composer/components/flag-icon-css@v7.5.0
 - pkg:composer/components/flag-icon-css@v7.6.0
+- pkg:composer/components/flag-icon-css@v7.7.0
+- pkg:composer/components/flag-icon-css@v7.7.1
+- pkg:composer/components/flag-icon-css@v7.8.0
