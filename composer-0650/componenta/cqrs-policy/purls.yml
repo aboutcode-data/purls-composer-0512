@@ -6,3 +6,4 @@
 - pkg:composer/componenta/cqrs-policy@v3.0.0
 - pkg:composer/componenta/cqrs-policy@v4.0.0
 - pkg:composer/componenta/cqrs-policy@v4.1.0
+- pkg:composer/componenta/cqrs-policy@v5.0.0

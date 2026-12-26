@@ -8,3 +8,6 @@
 - pkg:composer/componenta/cqrs@v3.0.3
 - pkg:composer/componenta/cqrs@v4.0.0
 - pkg:composer/componenta/cqrs@v5.0.0
+- pkg:composer/componenta/cqrs@v5.0.1
+- pkg:composer/componenta/cqrs@v5.0.2
+- pkg:composer/componenta/cqrs@v5.0.3

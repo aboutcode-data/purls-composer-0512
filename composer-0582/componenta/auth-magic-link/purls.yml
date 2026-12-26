@@ -1,3 +1,4 @@
 - pkg:composer/componenta/auth-magic-link@v1.0.0
 - pkg:composer/componenta/auth-magic-link@v2.0.0
 - pkg:composer/componenta/auth-magic-link@v3.0.0
+- pkg:composer/componenta/auth-magic-link@v4.0.1

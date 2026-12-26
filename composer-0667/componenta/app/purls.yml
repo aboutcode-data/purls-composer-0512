@@ -9,3 +9,5 @@
 - pkg:composer/componenta/app@v4.0.0
 - pkg:composer/componenta/app@v5.0.0
 - pkg:composer/componenta/app@v6.0.0
+- pkg:composer/componenta/app@v6.0.1
+- pkg:composer/componenta/app@v6.0.2
