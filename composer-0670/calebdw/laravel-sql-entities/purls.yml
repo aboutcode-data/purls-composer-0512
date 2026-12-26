@@ -12,3 +12,4 @@
 - pkg:composer/calebdw/laravel-sql-entities@v1.0.2
 - pkg:composer/calebdw/laravel-sql-entities@v1.1.0
 - pkg:composer/calebdw/laravel-sql-entities@v1.1.1
+- pkg:composer/calebdw/laravel-sql-entities@v2.0.0
