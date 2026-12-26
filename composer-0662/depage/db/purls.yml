@@ -1,1 +1,2 @@
 - pkg:composer/depage/db@1.4.0
+- pkg:composer/depage/db@v2.0.0

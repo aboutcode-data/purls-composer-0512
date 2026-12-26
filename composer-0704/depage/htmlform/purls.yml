@@ -1,2 +1,4 @@
 - pkg:composer/depage/htmlform@1.4.0
 - pkg:composer/depage/htmlform@1.4.1
+- pkg:composer/depage/htmlform@v2.0.0
+- pkg:composer/depage/htmlform@v2.0.1
