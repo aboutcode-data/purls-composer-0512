@@ -10,3 +10,4 @@
 - pkg:composer/bytestream/horde-socket-client@2.1.4
 - pkg:composer/bytestream/horde-socket-client@v2.2.0
 - pkg:composer/bytestream/horde-socket-client@v2.2.1
+- pkg:composer/bytestream/horde-socket-client@v2.2.2
