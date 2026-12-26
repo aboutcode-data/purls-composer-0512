@@ -16,3 +16,4 @@
 - pkg:composer/dealnews/inngest-php-sdk@0.1.9
 - pkg:composer/dealnews/inngest-php-sdk@0.2.0
 - pkg:composer/dealnews/inngest-php-sdk@0.2.1
+- pkg:composer/dealnews/inngest-php-sdk@0.2.2
