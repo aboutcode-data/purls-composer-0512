@@ -304,3 +304,4 @@
 - pkg:composer/bref/bref@3.0.9
 - pkg:composer/bref/bref@4.0.0-alpha1
 - pkg:composer/bref/bref@4.0.0-beta1
+- pkg:composer/bref/bref@4.0.0-beta2
