@@ -1,2 +1,8 @@
-- pkg:composer/bdunogier/ezplatform-query-fieldtype@v0.1
-- pkg:composer/bdunogier/ezplatform-query-fieldtype@v0.2
+- pkg:composer/bdunogier/ezplatform-query-fieldtype@v1.0.0-beta1
+- pkg:composer/bdunogier/ezplatform-query-fieldtype@v1.0.0-beta2
+- pkg:composer/bdunogier/ezplatform-query-fieldtype@v2.0.0
+- pkg:composer/bdunogier/ezplatform-query-fieldtype@v2.0.0-beta1
+- pkg:composer/bdunogier/ezplatform-query-fieldtype@v2.0.0-beta2
+- pkg:composer/bdunogier/ezplatform-query-fieldtype@v2.0.0-beta3
+- pkg:composer/bdunogier/ezplatform-query-fieldtype@v2.0.0-rc1
+- pkg:composer/bdunogier/ezplatform-query-fieldtype@v2.0.1
