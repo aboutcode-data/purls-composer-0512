@@ -25,3 +25,4 @@
 - pkg:composer/berlioz/queue-manager@v3.3.2
 - pkg:composer/berlioz/queue-manager@v3.4.0
 - pkg:composer/berlioz/queue-manager@v3.5.0
+- pkg:composer/berlioz/queue-manager@v3.5.1
