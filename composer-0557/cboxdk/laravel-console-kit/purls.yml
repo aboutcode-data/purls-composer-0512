@@ -6,3 +6,4 @@
 - pkg:composer/cboxdk/laravel-console-kit@v0.2.4
 - pkg:composer/cboxdk/laravel-console-kit@v0.2.5
 - pkg:composer/cboxdk/laravel-console-kit@v0.2.6
+- pkg:composer/cboxdk/laravel-console-kit@v0.2.7

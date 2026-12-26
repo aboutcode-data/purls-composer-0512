@@ -10,3 +10,4 @@
 - pkg:composer/cboxdk/laravel-billing-stripe@v0.5.2
 - pkg:composer/cboxdk/laravel-billing-stripe@v0.6.0
 - pkg:composer/cboxdk/laravel-billing-stripe@v0.6.1
+- pkg:composer/cboxdk/laravel-billing-stripe@v0.6.2
