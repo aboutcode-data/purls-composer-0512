@@ -12,3 +12,4 @@
 - pkg:composer/codeception/module-laravel@3.2.0
 - pkg:composer/codeception/module-laravel@3.2.1
 - pkg:composer/codeception/module-laravel@3.2.2
+- pkg:composer/codeception/module-laravel@3.3.0
