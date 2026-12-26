@@ -18,6 +18,10 @@
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary-nova@v13.0.0
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary-nova@v13.1.0
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary-nova@v13.2.0
+- pkg:composer/codebar-ag/laravel-flysystem-cloudinary-nova@v13.3.0
+- pkg:composer/codebar-ag/laravel-flysystem-cloudinary-nova@v14.0.0
+- pkg:composer/codebar-ag/laravel-flysystem-cloudinary-nova@v14.1.0
+- pkg:composer/codebar-ag/laravel-flysystem-cloudinary-nova@v14.2.0
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary-nova@v2.0
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary-nova@v2.1
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary-nova@v2.2

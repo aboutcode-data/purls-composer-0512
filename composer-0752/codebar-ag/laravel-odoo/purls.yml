@@ -5,6 +5,7 @@
 - pkg:composer/codebar-ag/laravel-odoo@v1.11.0
 - pkg:composer/codebar-ag/laravel-odoo@v1.12
 - pkg:composer/codebar-ag/laravel-odoo@v1.12.1
+- pkg:composer/codebar-ag/laravel-odoo@v1.13.0
 - pkg:composer/codebar-ag/laravel-odoo@v1.2.0
 - pkg:composer/codebar-ag/laravel-odoo@v1.3.0
 - pkg:composer/codebar-ag/laravel-odoo@v1.4.0
@@ -13,3 +14,6 @@
 - pkg:composer/codebar-ag/laravel-odoo@v1.7.0
 - pkg:composer/codebar-ag/laravel-odoo@v1.8.0
 - pkg:composer/codebar-ag/laravel-odoo@v1.9.0
+- pkg:composer/codebar-ag/laravel-odoo@v14.0.0
+- pkg:composer/codebar-ag/laravel-odoo@v14.1.0
+- pkg:composer/codebar-ag/laravel-odoo@v14.2.0
