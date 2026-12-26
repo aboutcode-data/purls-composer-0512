@@ -1,4 +1,5 @@
 - pkg:composer/defstudio/telegraph@1.70.5
+- pkg:composer/defstudio/telegraph@1.74.0
 - pkg:composer/defstudio/telegraph@v0.0.1
 - pkg:composer/defstudio/telegraph@v0.0.10
 - pkg:composer/defstudio/telegraph@v0.0.11
@@ -179,5 +180,6 @@
 - pkg:composer/defstudio/telegraph@v1.72.0
 - pkg:composer/defstudio/telegraph@v1.72.1
 - pkg:composer/defstudio/telegraph@v1.73.0
+- pkg:composer/defstudio/telegraph@v1.73.1
 - pkg:composer/defstudio/telegraph@v1.8.0
 - pkg:composer/defstudio/telegraph@v1.9.0
