@@ -11,3 +11,5 @@
 - pkg:composer/blundergoat/gruff-php@v0.5.1
 - pkg:composer/blundergoat/gruff-php@v0.5.2
 - pkg:composer/blundergoat/gruff-php@v0.6.0
+- pkg:composer/blundergoat/gruff-php@v0.7.0
+- pkg:composer/blundergoat/gruff-php@v0.8.0
