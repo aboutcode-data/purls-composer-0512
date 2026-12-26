@@ -3,3 +3,4 @@
 - pkg:composer/bhamner/laravel-redis-streams@v0.3.0
 - pkg:composer/bhamner/laravel-redis-streams@v1.0.0
 - pkg:composer/bhamner/laravel-redis-streams@v1.1.0
+- pkg:composer/bhamner/laravel-redis-streams@v2.0.0

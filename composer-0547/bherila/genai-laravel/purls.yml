@@ -12,3 +12,6 @@
 - pkg:composer/bherila/genai-laravel@v0.3.2
 - pkg:composer/bherila/genai-laravel@v0.3.3
 - pkg:composer/bherila/genai-laravel@v0.4.0
+- pkg:composer/bherila/genai-laravel@v0.4.1
+- pkg:composer/bherila/genai-laravel@v0.4.2
+- pkg:composer/bherila/genai-laravel@v0.4.3
