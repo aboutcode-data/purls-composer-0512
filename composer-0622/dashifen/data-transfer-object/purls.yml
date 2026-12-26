@@ -3,3 +3,6 @@
 - pkg:composer/dashifen/data-transfer-object@1.2.0
 - pkg:composer/dashifen/data-transfer-object@1.2.1
 - pkg:composer/dashifen/data-transfer-object@2.0.0
+- pkg:composer/dashifen/data-transfer-object@2.0.1
+- pkg:composer/dashifen/data-transfer-object@3.0.0
+- pkg:composer/dashifen/data-transfer-object@3.0.1
