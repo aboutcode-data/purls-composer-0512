@@ -271,6 +271,7 @@
 - pkg:composer/bref/bref@2.4.21
 - pkg:composer/bref/bref@2.4.22
 - pkg:composer/bref/bref@2.4.23
+- pkg:composer/bref/bref@2.4.24
 - pkg:composer/bref/bref@2.4.3
 - pkg:composer/bref/bref@2.4.4
 - pkg:composer/bref/bref@2.4.5
@@ -292,6 +293,7 @@
 - pkg:composer/bref/bref@3.0.15
 - pkg:composer/bref/bref@3.0.16
 - pkg:composer/bref/bref@3.0.17
+- pkg:composer/bref/bref@3.0.18
 - pkg:composer/bref/bref@3.0.2
 - pkg:composer/bref/bref@3.0.3
 - pkg:composer/bref/bref@3.0.4
