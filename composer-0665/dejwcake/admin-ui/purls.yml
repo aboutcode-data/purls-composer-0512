@@ -19,3 +19,6 @@
 - pkg:composer/dejwcake/admin-ui@2.6.0
 - pkg:composer/dejwcake/admin-ui@2.7.0
 - pkg:composer/dejwcake/admin-ui@2.7.1
+- pkg:composer/dejwcake/admin-ui@2.7.2
+- pkg:composer/dejwcake/admin-ui@2.7.3
+- pkg:composer/dejwcake/admin-ui@2.8.0
