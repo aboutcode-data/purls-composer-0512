@@ -16,3 +16,4 @@
 - pkg:composer/dhl/module-shipping-core@2.6.0
 - pkg:composer/dhl/module-shipping-core@2.7.0
 - pkg:composer/dhl/module-shipping-core@2.7.1
+- pkg:composer/dhl/module-shipping-core@2.7.2

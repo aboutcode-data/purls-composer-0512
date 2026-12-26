@@ -5,3 +5,4 @@
 - pkg:composer/dhl/sdk-api-unified-tracking@2.2.1
 - pkg:composer/dhl/sdk-api-unified-tracking@2.3.0
 - pkg:composer/dhl/sdk-api-unified-tracking@2.4.0
+- pkg:composer/dhl/sdk-api-unified-tracking@2.5.0
