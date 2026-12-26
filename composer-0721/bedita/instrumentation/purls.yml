@@ -3,3 +3,4 @@
 - pkg:composer/bedita/instrumentation@v1.2.0
 - pkg:composer/bedita/instrumentation@v2.0.0
 - pkg:composer/bedita/instrumentation@v3.0.0
+- pkg:composer/bedita/instrumentation@v3.0.1
