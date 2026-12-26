@@ -28,6 +28,9 @@
 - pkg:composer/delboy1978uk/bone-console@v1.7.6
 - pkg:composer/delboy1978uk/bone-console@v1.8.0
 - pkg:composer/delboy1978uk/bone-console@v1.8.1
+- pkg:composer/delboy1978uk/bone-console@v1.8.10
+- pkg:composer/delboy1978uk/bone-console@v1.8.11
+- pkg:composer/delboy1978uk/bone-console@v1.8.12
 - pkg:composer/delboy1978uk/bone-console@v1.8.2
 - pkg:composer/delboy1978uk/bone-console@v1.8.3
 - pkg:composer/delboy1978uk/bone-console@v1.8.4
@@ -35,3 +38,4 @@
 - pkg:composer/delboy1978uk/bone-console@v1.8.6
 - pkg:composer/delboy1978uk/bone-console@v1.8.7
 - pkg:composer/delboy1978uk/bone-console@v1.8.8
+- pkg:composer/delboy1978uk/bone-console@v1.8.9
