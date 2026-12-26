@@ -33,8 +33,16 @@
 - pkg:composer/baukasten/framework@0.0.39
 - pkg:composer/baukasten/framework@0.0.4
 - pkg:composer/baukasten/framework@0.0.40
+- pkg:composer/baukasten/framework@0.0.41
+- pkg:composer/baukasten/framework@0.0.42
+- pkg:composer/baukasten/framework@0.0.43
+- pkg:composer/baukasten/framework@0.0.44
+- pkg:composer/baukasten/framework@0.0.45
+- pkg:composer/baukasten/framework@0.0.46
+- pkg:composer/baukasten/framework@0.0.47
 - pkg:composer/baukasten/framework@0.0.5
 - pkg:composer/baukasten/framework@0.0.6
 - pkg:composer/baukasten/framework@0.0.7
 - pkg:composer/baukasten/framework@0.0.8
 - pkg:composer/baukasten/framework@0.0.9
+- pkg:composer/baukasten/framework@0.1.0
