@@ -1,4 +1,9 @@
 - pkg:composer/frontend/jquery-framework@0.02
 - pkg:composer/frontend/jquery-framework@0.03
 - pkg:composer/frontend/jquery-framework@0.04
+- pkg:composer/frontend/jquery-framework@0.05
+- pkg:composer/frontend/jquery-framework@0.06
+- pkg:composer/frontend/jquery-framework@0.07
+- pkg:composer/frontend/jquery-framework@0.08
+- pkg:composer/frontend/jquery-framework@0.09
 - pkg:composer/frontend/jquery-framework@v0.01
