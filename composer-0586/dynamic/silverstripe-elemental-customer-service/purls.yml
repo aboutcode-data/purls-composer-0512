@@ -13,3 +13,4 @@
 - pkg:composer/dynamic/silverstripe-elemental-customer-service@2.2.1
 - pkg:composer/dynamic/silverstripe-elemental-customer-service@3.0.0
 - pkg:composer/dynamic/silverstripe-elemental-customer-service@4.0.0
+- pkg:composer/dynamic/silverstripe-elemental-customer-service@4.0.1
