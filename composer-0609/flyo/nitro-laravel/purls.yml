@@ -35,3 +35,4 @@
 - pkg:composer/flyo/nitro-laravel@3.6
 - pkg:composer/flyo/nitro-laravel@3.6.1
 - pkg:composer/flyo/nitro-laravel@4.0
+- pkg:composer/flyo/nitro-laravel@4.1
