@@ -48,6 +48,8 @@
 - pkg:composer/ergebnis/phpstan-rules@2.18.0
 - pkg:composer/ergebnis/phpstan-rules@2.19.0
 - pkg:composer/ergebnis/phpstan-rules@2.2.0
+- pkg:composer/ergebnis/phpstan-rules@2.20.0
+- pkg:composer/ergebnis/phpstan-rules@2.21.0
 - pkg:composer/ergebnis/phpstan-rules@2.3.0
 - pkg:composer/ergebnis/phpstan-rules@2.4.0
 - pkg:composer/ergebnis/phpstan-rules@2.5.0
