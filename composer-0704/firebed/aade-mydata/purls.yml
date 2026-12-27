@@ -41,6 +41,7 @@
 - pkg:composer/firebed/aade-mydata@v5.14.0
 - pkg:composer/firebed/aade-mydata@v5.14.1
 - pkg:composer/firebed/aade-mydata@v5.14.2
+- pkg:composer/firebed/aade-mydata@v5.14.3
 - pkg:composer/firebed/aade-mydata@v5.2.0
 - pkg:composer/firebed/aade-mydata@v5.2.1
 - pkg:composer/firebed/aade-mydata@v5.2.2
@@ -67,3 +68,6 @@
 - pkg:composer/firebed/aade-mydata@v5.8.1
 - pkg:composer/firebed/aade-mydata@v5.9.0
 - pkg:composer/firebed/aade-mydata@v5.9.1
+- pkg:composer/firebed/aade-mydata@v6.0.0
+- pkg:composer/firebed/aade-mydata@v6.0.0-rc.1
+- pkg:composer/firebed/aade-mydata@v6.0.1
