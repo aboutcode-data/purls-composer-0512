@@ -63,4 +63,15 @@
 - pkg:composer/flute-cms/cms@v2.0.1-beta.8
 - pkg:composer/flute-cms/cms@v2.0.1-beta.9
 - pkg:composer/flute-cms/cms@v2.0.2-beta.1
+- pkg:composer/flute-cms/cms@v2.1.0
 - pkg:composer/flute-cms/cms@v2.1.0-beta.1
+- pkg:composer/flute-cms/cms@v2.1.0-beta.2
+- pkg:composer/flute-cms/cms@v2.1.0-beta.3
+- pkg:composer/flute-cms/cms@v2.1.0-beta.4
+- pkg:composer/flute-cms/cms@v2.1.0-beta.5
+- pkg:composer/flute-cms/cms@v2.1.0-beta.6
+- pkg:composer/flute-cms/cms@v2.1.1
+- pkg:composer/flute-cms/cms@v2.1.1-beta.1
+- pkg:composer/flute-cms/cms@v2.1.1-beta.2
+- pkg:composer/flute-cms/cms@v2.1.2-beta.1
+- pkg:composer/flute-cms/cms@v2.1.2-beta.2
