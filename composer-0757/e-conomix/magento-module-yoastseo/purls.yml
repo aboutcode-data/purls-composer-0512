@@ -18,6 +18,8 @@
 - pkg:composer/e-conomix/magento-module-yoastseo@2.0.0-rc.1
 - pkg:composer/e-conomix/magento-module-yoastseo@2.0.0-rc.2
 - pkg:composer/e-conomix/magento-module-yoastseo@2.0.1
+- pkg:composer/e-conomix/magento-module-yoastseo@2.0.10
+- pkg:composer/e-conomix/magento-module-yoastseo@2.0.11
 - pkg:composer/e-conomix/magento-module-yoastseo@2.0.2
 - pkg:composer/e-conomix/magento-module-yoastseo@2.0.3
 - pkg:composer/e-conomix/magento-module-yoastseo@2.0.4
@@ -25,6 +27,7 @@
 - pkg:composer/e-conomix/magento-module-yoastseo@2.0.6
 - pkg:composer/e-conomix/magento-module-yoastseo@2.0.7
 - pkg:composer/e-conomix/magento-module-yoastseo@2.0.8
+- pkg:composer/e-conomix/magento-module-yoastseo@2.0.9
 - pkg:composer/e-conomix/magento-module-yoastseo@v1.0
 - pkg:composer/e-conomix/magento-module-yoastseo@v1.0-rc2
 - pkg:composer/e-conomix/magento-module-yoastseo@v1.0-rc3
