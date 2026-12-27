@@ -1,5 +1,14 @@
+- pkg:composer/doska/kirby@0.3.10
+- pkg:composer/doska/kirby@0.3.12
+- pkg:composer/doska/kirby@0.3.13
+- pkg:composer/doska/kirby@0.3.14
+- pkg:composer/doska/kirby@0.3.15
 - pkg:composer/doska/kirby@0.3.2
 - pkg:composer/doska/kirby@0.3.3
 - pkg:composer/doska/kirby@0.3.4
 - pkg:composer/doska/kirby@0.3.5
 - pkg:composer/doska/kirby@0.3.6
+- pkg:composer/doska/kirby@0.3.7
+- pkg:composer/doska/kirby@0.3.8
+- pkg:composer/doska/kirby@0.3.9
+- pkg:composer/doska/kirby@0.4.0
