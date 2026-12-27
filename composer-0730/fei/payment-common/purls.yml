@@ -22,3 +22,4 @@
 - pkg:composer/fei/payment-common@v2.5.1
 - pkg:composer/fei/payment-common@v2.5.2
 - pkg:composer/fei/payment-common@v2.6.0
+- pkg:composer/fei/payment-common@v3.0.0

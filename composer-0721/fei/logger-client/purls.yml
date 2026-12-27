@@ -39,3 +39,4 @@
 - pkg:composer/fei/logger-client@v1.4.0
 - pkg:composer/fei/logger-client@v1.4.1
 - pkg:composer/fei/logger-client@v1.4.2
+- pkg:composer/fei/logger-client@v2.0.0

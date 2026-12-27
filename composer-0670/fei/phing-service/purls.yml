@@ -36,3 +36,4 @@
 - pkg:composer/fei/phing-service@v4.3.2
 - pkg:composer/fei/phing-service@v4.4.0
 - pkg:composer/fei/phing-service@v4.4.1
+- pkg:composer/fei/phing-service@v5.0.0
