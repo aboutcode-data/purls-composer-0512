@@ -15,3 +15,6 @@
 - pkg:composer/geggleto/slim-renderer@2.2.1
 - pkg:composer/geggleto/slim-renderer@3.0.0
 - pkg:composer/geggleto/slim-renderer@3.1.0
+- pkg:composer/geggleto/slim-renderer@3.2.0
+- pkg:composer/geggleto/slim-renderer@3.3.0
+- pkg:composer/geggleto/slim-renderer@3.4.0
