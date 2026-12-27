@@ -8,3 +8,5 @@
 - pkg:composer/foodineers/laravel-devtools@v1.3.0
 - pkg:composer/foodineers/laravel-devtools@v1.5.0
 - pkg:composer/foodineers/laravel-devtools@v1.6.0
+- pkg:composer/foodineers/laravel-devtools@v1.7.0
+- pkg:composer/foodineers/laravel-devtools@v1.7.1
