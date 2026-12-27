@@ -5,3 +5,4 @@
 - pkg:composer/fidelo-software/laravel-spamshield@v2.1.2
 - pkg:composer/fidelo-software/laravel-spamshield@v2.2.0
 - pkg:composer/fidelo-software/laravel-spamshield@v2.2.1
+- pkg:composer/fidelo-software/laravel-spamshield@v3.0.0
