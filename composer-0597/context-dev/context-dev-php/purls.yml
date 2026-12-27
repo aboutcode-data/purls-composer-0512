@@ -89,5 +89,6 @@
 - pkg:composer/context-dev/context-dev-php@v2.68.1
 - pkg:composer/context-dev/context-dev-php@v2.69.0
 - pkg:composer/context-dev/context-dev-php@v2.7.0
+- pkg:composer/context-dev/context-dev-php@v2.70.0
 - pkg:composer/context-dev/context-dev-php@v2.8.0
 - pkg:composer/context-dev/context-dev-php@v2.9.0
