@@ -20,5 +20,6 @@
 - pkg:composer/dotkernel/dot-session@5.7.0
 - pkg:composer/dotkernel/dot-session@5.8.0
 - pkg:composer/dotkernel/dot-session@5.9.0
+- pkg:composer/dotkernel/dot-session@6.0.0
 - pkg:composer/dotkernel/dot-session@v3.0.0
 - pkg:composer/dotkernel/dot-session@v4.0.0
