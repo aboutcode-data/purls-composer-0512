@@ -1,3 +1,7 @@
+- pkg:composer/flagrow/flarum-ext-analytics@0.10.0
+- pkg:composer/flagrow/flarum-ext-analytics@0.10.1
+- pkg:composer/flagrow/flarum-ext-analytics@0.11.0
+- pkg:composer/flagrow/flarum-ext-analytics@0.12.0
 - pkg:composer/flagrow/flarum-ext-analytics@0.2.0
 - pkg:composer/flagrow/flarum-ext-analytics@0.2.1
 - pkg:composer/flagrow/flarum-ext-analytics@0.3.0
@@ -9,3 +13,11 @@
 - pkg:composer/flagrow/flarum-ext-analytics@0.6.0
 - pkg:composer/flagrow/flarum-ext-analytics@0.7.0
 - pkg:composer/flagrow/flarum-ext-analytics@0.8.0
+- pkg:composer/flagrow/flarum-ext-analytics@0.9.0
+- pkg:composer/flagrow/flarum-ext-analytics@0.9.1
+- pkg:composer/flagrow/flarum-ext-analytics@1.0.0
+- pkg:composer/flagrow/flarum-ext-analytics@1.1.0
+- pkg:composer/flagrow/flarum-ext-analytics@2.0.0
+- pkg:composer/flagrow/flarum-ext-analytics@2.0.0-beta.1
+- pkg:composer/flagrow/flarum-ext-analytics@2.0.0-beta.2
+- pkg:composer/flagrow/flarum-ext-analytics@2.0.1
