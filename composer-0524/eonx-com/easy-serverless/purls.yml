@@ -73,8 +73,10 @@
 - pkg:composer/eonx-com/easy-serverless@6.28.1
 - pkg:composer/eonx-com/easy-serverless@6.29.0
 - pkg:composer/eonx-com/easy-serverless@6.30.0
+- pkg:composer/eonx-com/easy-serverless@6.30.1
 - pkg:composer/eonx-com/easy-serverless@6.9.0
 - pkg:composer/eonx-com/easy-serverless@7.0.0
 - pkg:composer/eonx-com/easy-serverless@7.0.0-alpha.1
 - pkg:composer/eonx-com/easy-serverless@7.0.0-alpha.2
 - pkg:composer/eonx-com/easy-serverless@7.1.0
+- pkg:composer/eonx-com/easy-serverless@7.1.1
