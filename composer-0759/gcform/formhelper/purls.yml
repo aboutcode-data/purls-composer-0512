@@ -1,3 +1,5 @@
 - pkg:composer/gcform/formhelper@1.2
 - pkg:composer/gcform/formhelper@1.3
 - pkg:composer/gcform/formhelper@1.4
+- pkg:composer/gcform/formhelper@2.0
+- pkg:composer/gcform/formhelper@3.0
