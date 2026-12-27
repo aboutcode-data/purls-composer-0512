@@ -26,3 +26,4 @@
 - pkg:composer/coisa/error-handler@v2.5.5
 - pkg:composer/coisa/error-handler@v3.0.0
 - pkg:composer/coisa/error-handler@v3.0.1
+- pkg:composer/coisa/error-handler@v3.0.2
