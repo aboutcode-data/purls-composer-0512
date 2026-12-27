@@ -16,3 +16,7 @@
 - pkg:composer/emag/cache-bundle@4.0.1
 - pkg:composer/emag/cache-bundle@4.1.0
 - pkg:composer/emag/cache-bundle@4.2.0
+- pkg:composer/emag/cache-bundle@5.0.0
+- pkg:composer/emag/cache-bundle@6.0.0
+- pkg:composer/emag/cache-bundle@6.0.1
+- pkg:composer/emag/cache-bundle@6.0.2
