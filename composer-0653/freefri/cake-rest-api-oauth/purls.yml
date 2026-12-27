@@ -15,3 +15,5 @@
 - pkg:composer/freefri/cake-rest-api-oauth@0.2.2
 - pkg:composer/freefri/cake-rest-api-oauth@0.2.3
 - pkg:composer/freefri/cake-rest-api-oauth@0.2.4
+- pkg:composer/freefri/cake-rest-api-oauth@0.2.5
+- pkg:composer/freefri/cake-rest-api-oauth@0.3.1
