@@ -1,1 +1,3 @@
 - pkg:composer/depage/auth@v1.0.0
+- pkg:composer/depage/auth@v1.0.1
+- pkg:composer/depage/auth@v1.0.2
