@@ -29,3 +29,4 @@
 - pkg:composer/easyswoole/pool@3.0.5
 - pkg:composer/easyswoole/pool@3.0.6
 - pkg:composer/easyswoole/pool@3.0.7
+- pkg:composer/easyswoole/pool@3.0.8
