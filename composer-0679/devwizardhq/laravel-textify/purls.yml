@@ -19,3 +19,4 @@
 - pkg:composer/devwizardhq/laravel-textify@v1.7.0
 - pkg:composer/devwizardhq/laravel-textify@v1.8.0
 - pkg:composer/devwizardhq/laravel-textify@v1.9.0
+- pkg:composer/devwizardhq/laravel-textify@v2.0.0
