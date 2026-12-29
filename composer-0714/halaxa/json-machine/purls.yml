@@ -28,6 +28,8 @@
 - pkg:composer/halaxa/json-machine@1.2.5
 - pkg:composer/halaxa/json-machine@1.2.6
 - pkg:composer/halaxa/json-machine@1.2.7
+- pkg:composer/halaxa/json-machine@1.2.8
+- pkg:composer/halaxa/json-machine@1.2.9
 - pkg:composer/halaxa/json-machine@v0.1.0
 - pkg:composer/halaxa/json-machine@v0.2.0
 - pkg:composer/halaxa/json-machine@v0.2.1
