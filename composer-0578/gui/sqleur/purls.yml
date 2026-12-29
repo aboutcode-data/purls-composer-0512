@@ -39,6 +39,9 @@
 - pkg:composer/gui/sqleur@1.13.241111
 - pkg:composer/gui/sqleur@1.13.241113
 - pkg:composer/gui/sqleur@1.13.250324
+- pkg:composer/gui/sqleur@1.13.261217
+- pkg:composer/gui/sqleur@1.13.261217.1
+- pkg:composer/gui/sqleur@1.13.261217.2
 - pkg:composer/gui/sqleur@1.2.200211
 - pkg:composer/gui/sqleur@1.3.200718
 - pkg:composer/gui/sqleur@1.3.200721
