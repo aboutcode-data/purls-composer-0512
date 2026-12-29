@@ -3,6 +3,12 @@
 - pkg:composer/giveitsmaller/contracts@0.101.1
 - pkg:composer/giveitsmaller/contracts@0.102.0
 - pkg:composer/giveitsmaller/contracts@0.102.1
+- pkg:composer/giveitsmaller/contracts@0.103.0
+- pkg:composer/giveitsmaller/contracts@0.105.0
+- pkg:composer/giveitsmaller/contracts@0.106.0
+- pkg:composer/giveitsmaller/contracts@0.107.0
+- pkg:composer/giveitsmaller/contracts@0.108.0
+- pkg:composer/giveitsmaller/contracts@0.109.0
 - pkg:composer/giveitsmaller/contracts@0.55.0
 - pkg:composer/giveitsmaller/contracts@0.57.0
 - pkg:composer/giveitsmaller/contracts@0.58.0
