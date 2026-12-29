@@ -143,6 +143,7 @@
 - pkg:composer/getpop/modulerouting@20.0.2
 - pkg:composer/getpop/modulerouting@21.0.0
 - pkg:composer/getpop/modulerouting@21.1.0
+- pkg:composer/getpop/modulerouting@22.0.0
 - pkg:composer/getpop/modulerouting@3.0.0
 - pkg:composer/getpop/modulerouting@4.0.0
 - pkg:composer/getpop/modulerouting@4.0.1
