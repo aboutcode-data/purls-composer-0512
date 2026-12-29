@@ -37,3 +37,4 @@
 - pkg:composer/gollumsf/rest-bundle@v4.1.1
 - pkg:composer/gollumsf/rest-bundle@v4.2.0
 - pkg:composer/gollumsf/rest-bundle@v4.2.1
+- pkg:composer/gollumsf/rest-bundle@v4.3.0
