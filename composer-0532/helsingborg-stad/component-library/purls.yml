@@ -635,6 +635,10 @@
 - pkg:composer/helsingborg-stad/component-library@5.9.0
 - pkg:composer/helsingborg-stad/component-library@6.0.0
 - pkg:composer/helsingborg-stad/component-library@6.1.0
+- pkg:composer/helsingborg-stad/component-library@6.10.0
+- pkg:composer/helsingborg-stad/component-library@6.10.1
+- pkg:composer/helsingborg-stad/component-library@6.11.0
+- pkg:composer/helsingborg-stad/component-library@6.12.0
 - pkg:composer/helsingborg-stad/component-library@6.2.0
 - pkg:composer/helsingborg-stad/component-library@6.3.0
 - pkg:composer/helsingborg-stad/component-library@6.3.1
@@ -647,3 +651,4 @@
 - pkg:composer/helsingborg-stad/component-library@6.9.2
 - pkg:composer/helsingborg-stad/component-library@6.9.4
 - pkg:composer/helsingborg-stad/component-library@6.9.5
+- pkg:composer/helsingborg-stad/component-library@6.9.6
