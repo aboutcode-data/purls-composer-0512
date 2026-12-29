@@ -144,6 +144,7 @@
 - pkg:composer/getpop/api-graphql@20.0.2
 - pkg:composer/getpop/api-graphql@21.0.0
 - pkg:composer/getpop/api-graphql@21.1.0
+- pkg:composer/getpop/api-graphql@22.0.0
 - pkg:composer/getpop/api-graphql@3.0.0
 - pkg:composer/getpop/api-graphql@4.0.0
 - pkg:composer/getpop/api-graphql@4.0.1
