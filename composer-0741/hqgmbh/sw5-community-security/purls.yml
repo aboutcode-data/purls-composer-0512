@@ -23,6 +23,14 @@
 - pkg:composer/hqgmbh/sw5-community-security@v0.4.0
 - pkg:composer/hqgmbh/sw5-community-security@v0.4.1
 - pkg:composer/hqgmbh/sw5-community-security@v0.4.10
+- pkg:composer/hqgmbh/sw5-community-security@v0.4.11
+- pkg:composer/hqgmbh/sw5-community-security@v0.4.12
+- pkg:composer/hqgmbh/sw5-community-security@v0.4.13
+- pkg:composer/hqgmbh/sw5-community-security@v0.4.14
+- pkg:composer/hqgmbh/sw5-community-security@v0.4.15
+- pkg:composer/hqgmbh/sw5-community-security@v0.4.16
+- pkg:composer/hqgmbh/sw5-community-security@v0.4.17
+- pkg:composer/hqgmbh/sw5-community-security@v0.4.18
 - pkg:composer/hqgmbh/sw5-community-security@v0.4.2
 - pkg:composer/hqgmbh/sw5-community-security@v0.4.3
 - pkg:composer/hqgmbh/sw5-community-security@v0.4.4
