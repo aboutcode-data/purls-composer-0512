@@ -221,6 +221,7 @@
 - pkg:composer/heroku/heroku-buildpack-php@v301
 - pkg:composer/heroku/heroku-buildpack-php@v302
 - pkg:composer/heroku/heroku-buildpack-php@v303
+- pkg:composer/heroku/heroku-buildpack-php@v304
 - pkg:composer/heroku/heroku-buildpack-php@v31
 - pkg:composer/heroku/heroku-buildpack-php@v32
 - pkg:composer/heroku/heroku-buildpack-php@v33
