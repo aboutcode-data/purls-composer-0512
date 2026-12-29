@@ -5,3 +5,4 @@
 - pkg:composer/havn/laravel-executable@v1.2.1
 - pkg:composer/havn/laravel-executable@v1.3.0
 - pkg:composer/havn/laravel-executable@v1.3.1
+- pkg:composer/havn/laravel-executable@v1.3.2
