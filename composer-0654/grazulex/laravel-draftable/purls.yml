@@ -12,3 +12,5 @@
 - pkg:composer/grazulex/laravel-draftable@v1.4.2
 - pkg:composer/grazulex/laravel-draftable@v1.5.0
 - pkg:composer/grazulex/laravel-draftable@v1.5.1
+- pkg:composer/grazulex/laravel-draftable@v1.5.2
+- pkg:composer/grazulex/laravel-draftable@v1.5.3

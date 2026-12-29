@@ -36,3 +36,4 @@
 - pkg:composer/graystackit/laravel-mollie-billing@v1.1.2
 - pkg:composer/graystackit/laravel-mollie-billing@v1.1.3
 - pkg:composer/graystackit/laravel-mollie-billing@v1.2.0
+- pkg:composer/graystackit/laravel-mollie-billing@v1.3.0
