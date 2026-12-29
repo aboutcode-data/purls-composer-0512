@@ -16,3 +16,7 @@
 - pkg:composer/headio/phalcon-bootstrap@v3.0.1
 - pkg:composer/headio/phalcon-bootstrap@v3.0.2
 - pkg:composer/headio/phalcon-bootstrap@v3.1.0
+- pkg:composer/headio/phalcon-bootstrap@v5.0.0
+- pkg:composer/headio/phalcon-bootstrap@v5.0.1
+- pkg:composer/headio/phalcon-bootstrap@v5.1.0
+- pkg:composer/headio/phalcon-bootstrap@v5.2.0
