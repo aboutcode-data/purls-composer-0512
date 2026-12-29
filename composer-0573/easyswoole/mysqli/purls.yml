@@ -87,4 +87,5 @@
 - pkg:composer/easyswoole/mysqli@5.1.7
 - pkg:composer/easyswoole/mysqli@5.1.8
 - pkg:composer/easyswoole/mysqli@5.1.9
+- pkg:composer/easyswoole/mysqli@5.2.1
 - pkg:composer/easyswoole/mysqli@v1.0.0
