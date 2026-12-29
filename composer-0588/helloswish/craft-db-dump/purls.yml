@@ -1,0 +1,15 @@
+- pkg:composer/helloswish/craft-db-dump@3.0.0
+- pkg:composer/helloswish/craft-db-dump@3.0.1
+- pkg:composer/helloswish/craft-db-dump@3.0.2
+- pkg:composer/helloswish/craft-db-dump@3.0.3
+- pkg:composer/helloswish/craft-db-dump@4.0.0
+- pkg:composer/helloswish/craft-db-dump@4.0.0-alpha
+- pkg:composer/helloswish/craft-db-dump@4.0.1
+- pkg:composer/helloswish/craft-db-dump@4.0.2
+- pkg:composer/helloswish/craft-db-dump@4.0.3
+- pkg:composer/helloswish/craft-db-dump@4.1.0
+- pkg:composer/helloswish/craft-db-dump@4.1.1
+- pkg:composer/helloswish/craft-db-dump@5.0.0
+- pkg:composer/helloswish/craft-db-dump@6.0.0
+- pkg:composer/helloswish/craft-db-dump@6.0.1
+- pkg:composer/helloswish/craft-db-dump@6.0.2
