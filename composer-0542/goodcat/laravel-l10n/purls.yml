@@ -16,3 +16,5 @@
 - pkg:composer/goodcat/laravel-l10n@v0.5.2
 - pkg:composer/goodcat/laravel-l10n@v0.5.3
 - pkg:composer/goodcat/laravel-l10n@v0.5.4
+- pkg:composer/goodcat/laravel-l10n@v0.5.5
+- pkg:composer/goodcat/laravel-l10n@v0.5.6
