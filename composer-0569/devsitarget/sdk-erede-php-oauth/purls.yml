@@ -7,5 +7,7 @@
 - pkg:composer/devsitarget/sdk-erede-php-oauth@3.4.0
 - pkg:composer/devsitarget/sdk-erede-php-oauth@3.5.0
 - pkg:composer/devsitarget/sdk-erede-php-oauth@3.6.0
+- pkg:composer/devsitarget/sdk-erede-php-oauth@3.7.0-beta1
+- pkg:composer/devsitarget/sdk-erede-php-oauth@3.7.0-beta2
 - pkg:composer/devsitarget/sdk-erede-php-oauth@v1.0.0
 - pkg:composer/devsitarget/sdk-erede-php-oauth@v2.0.0
