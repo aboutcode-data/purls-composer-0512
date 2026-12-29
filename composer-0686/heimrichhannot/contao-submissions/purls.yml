@@ -128,6 +128,8 @@
 - pkg:composer/heimrichhannot/contao-submissions@2.1.0
 - pkg:composer/heimrichhannot/contao-submissions@2.2.0
 - pkg:composer/heimrichhannot/contao-submissions@2.3.0
+- pkg:composer/heimrichhannot/contao-submissions@2.4.0
+- pkg:composer/heimrichhannot/contao-submissions@2.4.1
 - pkg:composer/heimrichhannot/contao-submissions@v2.0.0-beta.1
 - pkg:composer/heimrichhannot/contao-submissions@v2.0.0-beta.2
 - pkg:composer/heimrichhannot/contao-submissions@v2.0.0-beta.3
