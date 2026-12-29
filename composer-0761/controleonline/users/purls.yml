@@ -16,6 +16,8 @@
 - pkg:composer/controleonline/users@v1.0.22-rc.1
 - pkg:composer/controleonline/users@v1.0.23
 - pkg:composer/controleonline/users@v1.0.23-rc.1
+- pkg:composer/controleonline/users@v1.0.24
+- pkg:composer/controleonline/users@v1.0.24-rc.1
 - pkg:composer/controleonline/users@v1.0.3
 - pkg:composer/controleonline/users@v1.0.4
 - pkg:composer/controleonline/users@v1.0.5
