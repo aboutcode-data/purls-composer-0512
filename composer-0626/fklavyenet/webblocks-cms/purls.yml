@@ -372,6 +372,9 @@
 - pkg:composer/fklavyenet/webblocks-cms@v1.17.1
 - pkg:composer/fklavyenet/webblocks-cms@v1.170.0
 - pkg:composer/fklavyenet/webblocks-cms@v1.170.1
+- pkg:composer/fklavyenet/webblocks-cms@v1.171.0
+- pkg:composer/fklavyenet/webblocks-cms@v1.171.1
+- pkg:composer/fklavyenet/webblocks-cms@v1.172.0
 - pkg:composer/fklavyenet/webblocks-cms@v1.18.0
 - pkg:composer/fklavyenet/webblocks-cms@v1.19.0
 - pkg:composer/fklavyenet/webblocks-cms@v1.2.0
