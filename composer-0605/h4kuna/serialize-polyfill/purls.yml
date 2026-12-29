@@ -8,3 +8,4 @@
 - pkg:composer/h4kuna/serialize-polyfill@v0.2.3
 - pkg:composer/h4kuna/serialize-polyfill@v0.2.4
 - pkg:composer/h4kuna/serialize-polyfill@v0.2.5
+- pkg:composer/h4kuna/serialize-polyfill@v0.3.0
