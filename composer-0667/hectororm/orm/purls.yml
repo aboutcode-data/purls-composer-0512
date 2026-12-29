@@ -10,3 +10,5 @@
 - pkg:composer/hectororm/orm@v1.5.1
 - pkg:composer/hectororm/orm@v1.6.0
 - pkg:composer/hectororm/orm@v1.7.0
+- pkg:composer/hectororm/orm@v1.7.1
+- pkg:composer/hectororm/orm@v1.7.2
