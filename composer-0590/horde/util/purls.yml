@@ -31,3 +31,4 @@
 - pkg:composer/horde/util@v3.0.0beta6
 - pkg:composer/horde/util@v3.0.1
 - pkg:composer/horde/util@v3.0.2
+- pkg:composer/horde/util@v3.0.3
