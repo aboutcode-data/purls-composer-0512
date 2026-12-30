@@ -1,3 +1,6 @@
 - pkg:composer/insol-dev/central-authentication-server@v1.0.1
 - pkg:composer/insol-dev/central-authentication-server@v1.0.2
 - pkg:composer/insol-dev/central-authentication-server@v1.0.3
+- pkg:composer/insol-dev/central-authentication-server@v1.0.4
+- pkg:composer/insol-dev/central-authentication-server@v1.0.5
+- pkg:composer/insol-dev/central-authentication-server@v2.0.0
