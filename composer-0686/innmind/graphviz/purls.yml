@@ -16,3 +16,4 @@
 - pkg:composer/innmind/graphviz@4.0.0
 - pkg:composer/innmind/graphviz@5.0.0
 - pkg:composer/innmind/graphviz@5.1.0
+- pkg:composer/innmind/graphviz@5.2.0
