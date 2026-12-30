@@ -18,3 +18,4 @@
 - pkg:composer/innmind/server-status@5.0.0
 - pkg:composer/innmind/server-status@6.0.0
 - pkg:composer/innmind/server-status@6.1.0
+- pkg:composer/innmind/server-status@6.2.0
