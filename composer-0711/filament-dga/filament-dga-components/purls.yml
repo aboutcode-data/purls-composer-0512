@@ -1,5 +1,11 @@
 - pkg:composer/filament-dga/filament-dga-components@v0.1.0
 - pkg:composer/filament-dga/filament-dga-components@v0.1.1
+- pkg:composer/filament-dga/filament-dga-components@v0.1.10
+- pkg:composer/filament-dga/filament-dga-components@v0.1.11
+- pkg:composer/filament-dga/filament-dga-components@v0.1.12
+- pkg:composer/filament-dga/filament-dga-components@v0.1.13
+- pkg:composer/filament-dga/filament-dga-components@v0.1.14
+- pkg:composer/filament-dga/filament-dga-components@v0.1.15
 - pkg:composer/filament-dga/filament-dga-components@v0.1.2
 - pkg:composer/filament-dga/filament-dga-components@v0.1.3
 - pkg:composer/filament-dga/filament-dga-components@v0.1.4
