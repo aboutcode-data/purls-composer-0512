@@ -188,6 +188,7 @@
 - pkg:composer/huaweicloud/huaweicloud-sdk-php@3.1.212
 - pkg:composer/huaweicloud/huaweicloud-sdk-php@3.1.213
 - pkg:composer/huaweicloud/huaweicloud-sdk-php@3.1.214
+- pkg:composer/huaweicloud/huaweicloud-sdk-php@3.1.215
 - pkg:composer/huaweicloud/huaweicloud-sdk-php@3.1.22
 - pkg:composer/huaweicloud/huaweicloud-sdk-php@3.1.23
 - pkg:composer/huaweicloud/huaweicloud-sdk-php@3.1.24
