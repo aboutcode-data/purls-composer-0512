@@ -11,3 +11,4 @@
 - pkg:composer/hboie/jasper-report-bundle@v1.4
 - pkg:composer/hboie/jasper-report-bundle@v1.5
 - pkg:composer/hboie/jasper-report-bundle@v1.6
+- pkg:composer/hboie/jasper-report-bundle@v2.0.0
