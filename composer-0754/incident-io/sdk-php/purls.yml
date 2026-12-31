@@ -96,6 +96,7 @@
 - pkg:composer/incident-io/sdk-php@v5.15.0
 - pkg:composer/incident-io/sdk-php@v5.16.0
 - pkg:composer/incident-io/sdk-php@v5.17.0
+- pkg:composer/incident-io/sdk-php@v5.18.0
 - pkg:composer/incident-io/sdk-php@v5.2.0
 - pkg:composer/incident-io/sdk-php@v5.3.0
 - pkg:composer/incident-io/sdk-php@v5.4.0
