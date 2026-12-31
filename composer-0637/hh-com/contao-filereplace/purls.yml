@@ -2,5 +2,8 @@
 - pkg:composer/hh-com/contao-filereplace@1.0
 - pkg:composer/hh-com/contao-filereplace@1.1
 - pkg:composer/hh-com/contao-filereplace@1.2
+- pkg:composer/hh-com/contao-filereplace@5.7
+- pkg:composer/hh-com/contao-filereplace@5.7.1
+- pkg:composer/hh-com/contao-filereplace@6.0
 - pkg:composer/hh-com/contao-filereplace@v5.3
 - pkg:composer/hh-com/contao-filereplace@v5.3.1
