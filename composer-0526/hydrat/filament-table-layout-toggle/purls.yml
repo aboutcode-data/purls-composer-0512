@@ -11,3 +11,5 @@
 - pkg:composer/hydrat/filament-table-layout-toggle@v4.0.0
 - pkg:composer/hydrat/filament-table-layout-toggle@v4.1.0
 - pkg:composer/hydrat/filament-table-layout-toggle@v4.1.1
+- pkg:composer/hydrat/filament-table-layout-toggle@v4.1.2
+- pkg:composer/hydrat/filament-table-layout-toggle@v4.1.3
