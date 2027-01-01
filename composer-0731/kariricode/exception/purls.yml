@@ -28,3 +28,7 @@
 - pkg:composer/kariricode/exception@v2.1.9
 - pkg:composer/kariricode/exception@v2.2.0
 - pkg:composer/kariricode/exception@v2.2.1
+- pkg:composer/kariricode/exception@v2.2.2
+- pkg:composer/kariricode/exception@v3.0.0
+- pkg:composer/kariricode/exception@v3.0.1
+- pkg:composer/kariricode/exception@v3.1.0

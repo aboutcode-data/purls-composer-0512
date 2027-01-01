@@ -1,3 +1,7 @@
 - pkg:composer/kariricode/async@v4.2.0
 - pkg:composer/kariricode/async@v4.3.0
 - pkg:composer/kariricode/async@v5.0.0
+- pkg:composer/kariricode/async@v6.0.0
+- pkg:composer/kariricode/async@v6.1.0
+- pkg:composer/kariricode/async@v6.1.1
+- pkg:composer/kariricode/async@v6.2.0

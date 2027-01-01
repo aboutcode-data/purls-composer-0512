@@ -8,8 +8,12 @@
 - pkg:composer/kargnas/laravel-ai-translator@1.7.21
 - pkg:composer/kargnas/laravel-ai-translator@1.7.22
 - pkg:composer/kargnas/laravel-ai-translator@1.7.23
+- pkg:composer/kargnas/laravel-ai-translator@1.7.24
+- pkg:composer/kargnas/laravel-ai-translator@1.7.25
+- pkg:composer/kargnas/laravel-ai-translator@1.7.26
 - pkg:composer/kargnas/laravel-ai-translator@1.7.6
 - pkg:composer/kargnas/laravel-ai-translator@1.7.7
+- pkg:composer/kargnas/laravel-ai-translator@1.8.0
 - pkg:composer/kargnas/laravel-ai-translator@v0.1.0
 - pkg:composer/kargnas/laravel-ai-translator@v0.1.1
 - pkg:composer/kargnas/laravel-ai-translator@v0.1.2

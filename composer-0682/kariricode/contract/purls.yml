@@ -17,6 +17,10 @@
 - pkg:composer/kariricode/contract@v2.16.1
 - pkg:composer/kariricode/contract@v2.17.0
 - pkg:composer/kariricode/contract@v2.17.1
+- pkg:composer/kariricode/contract@v2.17.2
+- pkg:composer/kariricode/contract@v2.17.3
+- pkg:composer/kariricode/contract@v2.17.4
+- pkg:composer/kariricode/contract@v2.18.0
 - pkg:composer/kariricode/contract@v2.2.0
 - pkg:composer/kariricode/contract@v2.2.1
 - pkg:composer/kariricode/contract@v2.3.0
@@ -45,3 +49,4 @@
 - pkg:composer/kariricode/contract@v2.8.4
 - pkg:composer/kariricode/contract@v2.8.5
 - pkg:composer/kariricode/contract@v2.8.6
+- pkg:composer/kariricode/contract@v3.0.0
