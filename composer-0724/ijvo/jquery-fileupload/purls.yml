@@ -27,3 +27,4 @@
 - pkg:composer/ijvo/jquery-fileupload@3.0.3
 - pkg:composer/ijvo/jquery-fileupload@3.1.1
 - pkg:composer/ijvo/jquery-fileupload@v3.1.2
+- pkg:composer/ijvo/jquery-fileupload@v3.2.0
