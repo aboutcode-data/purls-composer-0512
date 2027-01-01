@@ -39,3 +39,11 @@
 - pkg:composer/koh/typo3-async@v1.6.7
 - pkg:composer/koh/typo3-async@v1.6.8
 - pkg:composer/koh/typo3-async@v1.6.9
+- pkg:composer/koh/typo3-async@v1.7.0
+- pkg:composer/koh/typo3-async@v1.7.1
+- pkg:composer/koh/typo3-async@v1.8.0
+- pkg:composer/koh/typo3-async@v1.9.0
+- pkg:composer/koh/typo3-async@v1.9.1
+- pkg:composer/koh/typo3-async@v1.9.2
+- pkg:composer/koh/typo3-async@v1.9.3
+- pkg:composer/koh/typo3-async@v1.9.4

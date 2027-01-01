@@ -53,3 +53,6 @@
 - pkg:composer/koh/sylius-agent-contracts@v1.5.5
 - pkg:composer/koh/sylius-agent-contracts@v1.5.6
 - pkg:composer/koh/sylius-agent-contracts@v1.5.7
+- pkg:composer/koh/sylius-agent-contracts@v1.6.0
+- pkg:composer/koh/sylius-agent-contracts@v1.7.0
+- pkg:composer/koh/sylius-agent-contracts@v1.7.1
