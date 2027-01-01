@@ -154,6 +154,16 @@
 - pkg:composer/jonytonet/ptah@v1.70.0
 - pkg:composer/jonytonet/ptah@v1.70.1
 - pkg:composer/jonytonet/ptah@v1.71.0
+- pkg:composer/jonytonet/ptah@v1.71.1
+- pkg:composer/jonytonet/ptah@v1.71.2
+- pkg:composer/jonytonet/ptah@v1.71.3
+- pkg:composer/jonytonet/ptah@v1.74.0
+- pkg:composer/jonytonet/ptah@v1.74.1
+- pkg:composer/jonytonet/ptah@v1.74.2
+- pkg:composer/jonytonet/ptah@v1.74.3
+- pkg:composer/jonytonet/ptah@v1.74.4
+- pkg:composer/jonytonet/ptah@v1.75.0
+- pkg:composer/jonytonet/ptah@v1.75.1
 - pkg:composer/jonytonet/ptah@v1.8.0
 - pkg:composer/jonytonet/ptah@v1.9.0
 - pkg:composer/jonytonet/ptah@v1.9.1
