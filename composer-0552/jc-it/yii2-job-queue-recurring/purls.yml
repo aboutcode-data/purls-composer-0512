@@ -3,3 +3,5 @@
 - pkg:composer/jc-it/yii2-job-queue-recurring@v3.0.0
 - pkg:composer/jc-it/yii2-job-queue-recurring@v4.0.0
 - pkg:composer/jc-it/yii2-job-queue-recurring@v4.1.0
+- pkg:composer/jc-it/yii2-job-queue-recurring@v4.2.0
+- pkg:composer/jc-it/yii2-job-queue-recurring@v4.2.1
