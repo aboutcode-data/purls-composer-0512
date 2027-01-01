@@ -62,6 +62,8 @@
 - pkg:composer/johannschopplich/kirby-copilot@3.15.2
 - pkg:composer/johannschopplich/kirby-copilot@3.15.3
 - pkg:composer/johannschopplich/kirby-copilot@3.15.4
+- pkg:composer/johannschopplich/kirby-copilot@3.16.0
+- pkg:composer/johannschopplich/kirby-copilot@3.16.1
 - pkg:composer/johannschopplich/kirby-copilot@3.2.0
 - pkg:composer/johannschopplich/kirby-copilot@3.3.0
 - pkg:composer/johannschopplich/kirby-copilot@3.3.1
@@ -91,3 +93,8 @@
 - pkg:composer/johannschopplich/kirby-copilot@4.2.1
 - pkg:composer/johannschopplich/kirby-copilot@4.3.0
 - pkg:composer/johannschopplich/kirby-copilot@4.3.1
+- pkg:composer/johannschopplich/kirby-copilot@4.4.0
+- pkg:composer/johannschopplich/kirby-copilot@4.5.0
+- pkg:composer/johannschopplich/kirby-copilot@4.6.0
+- pkg:composer/johannschopplich/kirby-copilot@4.7.0
+- pkg:composer/johannschopplich/kirby-copilot@4.8.0

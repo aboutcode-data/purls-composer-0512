@@ -46,3 +46,5 @@
 - pkg:composer/johnbillion/wp-crontrol@1.9.1
 - pkg:composer/johnbillion/wp-crontrol@2.0.0
 - pkg:composer/johnbillion/wp-crontrol@2.0.1
+- pkg:composer/johnbillion/wp-crontrol@2.0.2
+- pkg:composer/johnbillion/wp-crontrol@2.1.0
