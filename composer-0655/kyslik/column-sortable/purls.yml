@@ -106,3 +106,5 @@
 - pkg:composer/kyslik/column-sortable@8.1.0
 - pkg:composer/kyslik/column-sortable@8.1.1
 - pkg:composer/kyslik/column-sortable@8.2.0
+- pkg:composer/kyslik/column-sortable@8.3.0
+- pkg:composer/kyslik/column-sortable@8.3.1
