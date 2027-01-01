@@ -1,1 +1,7 @@
 - pkg:composer/kariricode/rest-api@v1.0.0
+- pkg:composer/kariricode/rest-api@v2.0.0
+- pkg:composer/kariricode/rest-api@v2.1.0
+- pkg:composer/kariricode/rest-api@v2.2.0
+- pkg:composer/kariricode/rest-api@v2.3.0
+- pkg:composer/kariricode/rest-api@v2.3.1
+- pkg:composer/kariricode/rest-api@v2.4.0
