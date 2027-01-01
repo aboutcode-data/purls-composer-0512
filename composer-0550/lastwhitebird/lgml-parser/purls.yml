@@ -11,6 +11,8 @@
 - pkg:composer/lastwhitebird/lgml-parser@0.0.6alpha1
 - pkg:composer/lastwhitebird/lgml-parser@0.0.6beta1
 - pkg:composer/lastwhitebird/lgml-parser@0.0.6beta2
+- pkg:composer/lastwhitebird/lgml-parser@0.1.0
+- pkg:composer/lastwhitebird/lgml-parser@0.1.1
 - pkg:composer/lastwhitebird/lgml-parser@v0.0.1-alpha1
 - pkg:composer/lastwhitebird/lgml-parser@v0.0.1-alpha2
 - pkg:composer/lastwhitebird/lgml-parser@v0.0.1-beta1
