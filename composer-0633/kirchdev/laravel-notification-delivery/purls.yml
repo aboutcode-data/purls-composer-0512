@@ -3,3 +3,6 @@
 - pkg:composer/kirchdev/laravel-notification-delivery@v0.2.0
 - pkg:composer/kirchdev/laravel-notification-delivery@v0.3.0
 - pkg:composer/kirchdev/laravel-notification-delivery@v0.3.1
+- pkg:composer/kirchdev/laravel-notification-delivery@v0.4.0
+- pkg:composer/kirchdev/laravel-notification-delivery@v0.4.1
+- pkg:composer/kirchdev/laravel-notification-delivery@v0.4.2
