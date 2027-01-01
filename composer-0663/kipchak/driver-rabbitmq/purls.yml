@@ -48,6 +48,8 @@
 - pkg:composer/kipchak/driver-rabbitmq@1.51
 - pkg:composer/kipchak/driver-rabbitmq@1.52
 - pkg:composer/kipchak/driver-rabbitmq@1.53
+- pkg:composer/kipchak/driver-rabbitmq@1.54
+- pkg:composer/kipchak/driver-rabbitmq@1.55
 - pkg:composer/kipchak/driver-rabbitmq@1.6
 - pkg:composer/kipchak/driver-rabbitmq@1.7
 - pkg:composer/kipchak/driver-rabbitmq@1.8

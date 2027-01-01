@@ -45,6 +45,8 @@
 - pkg:composer/kipchak/driver-couchdb@1.49
 - pkg:composer/kipchak/driver-couchdb@1.5
 - pkg:composer/kipchak/driver-couchdb@1.50
+- pkg:composer/kipchak/driver-couchdb@1.51
+- pkg:composer/kipchak/driver-couchdb@1.52
 - pkg:composer/kipchak/driver-couchdb@1.6
 - pkg:composer/kipchak/driver-couchdb@1.7
 - pkg:composer/kipchak/driver-couchdb@1.8
