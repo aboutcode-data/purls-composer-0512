@@ -12,3 +12,4 @@
 - pkg:composer/heroyt/tournament-generator@v0.5.6
 - pkg:composer/heroyt/tournament-generator@v0.6.0-alpha
 - pkg:composer/heroyt/tournament-generator@v0.6.1
+- pkg:composer/heroyt/tournament-generator@v1.0.0-alpha.1
