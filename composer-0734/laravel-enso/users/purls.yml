@@ -50,3 +50,5 @@
 - pkg:composer/laravel-enso/users@2.8.7
 - pkg:composer/laravel-enso/users@2.8.8
 - pkg:composer/laravel-enso/users@2.8.9
+- pkg:composer/laravel-enso/users@2.9.0
+- pkg:composer/laravel-enso/users@2.9.1
