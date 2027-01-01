@@ -20,3 +20,6 @@
 - pkg:composer/jodeveloper/laravel-bloodpdf@v2.3.0
 - pkg:composer/jodeveloper/laravel-bloodpdf@v2.4.0
 - pkg:composer/jodeveloper/laravel-bloodpdf@v2.5.0
+- pkg:composer/jodeveloper/laravel-bloodpdf@v2.5.1
+- pkg:composer/jodeveloper/laravel-bloodpdf@v2.6.0
+- pkg:composer/jodeveloper/laravel-bloodpdf@v2.6.1
