@@ -3,3 +3,6 @@
 - pkg:composer/jayanta/laravel-ai-guard@v3.0.0
 - pkg:composer/jayanta/laravel-ai-guard@v3.0.1
 - pkg:composer/jayanta/laravel-ai-guard@v3.1.0
+- pkg:composer/jayanta/laravel-ai-guard@v4.0.0
+- pkg:composer/jayanta/laravel-ai-guard@v4.1.0
+- pkg:composer/jayanta/laravel-ai-guard@v4.2.0
