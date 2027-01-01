@@ -1,1 +1,4 @@
 - pkg:composer/kadvora/module-locksonar@v1.0.1
+- pkg:composer/kadvora/module-locksonar@v2.0.0
+- pkg:composer/kadvora/module-locksonar@v2.0.0-beta.1
+- pkg:composer/kadvora/module-locksonar@v2.0.0-beta.2
