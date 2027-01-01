@@ -2,6 +2,10 @@
 - pkg:composer/iquesters/payment@v1.1.0
 - pkg:composer/iquesters/payment@v1.1.1
 - pkg:composer/iquesters/payment@v1.1.2
+- pkg:composer/iquesters/payment@v1.10.0
+- pkg:composer/iquesters/payment@v1.11.0
+- pkg:composer/iquesters/payment@v1.12.0
+- pkg:composer/iquesters/payment@v1.13.0
 - pkg:composer/iquesters/payment@v1.2.0
 - pkg:composer/iquesters/payment@v1.3.0
 - pkg:composer/iquesters/payment@v1.4.0
@@ -9,3 +13,7 @@
 - pkg:composer/iquesters/payment@v1.5.1
 - pkg:composer/iquesters/payment@v1.5.2
 - pkg:composer/iquesters/payment@v1.5.3
+- pkg:composer/iquesters/payment@v1.6.0
+- pkg:composer/iquesters/payment@v1.7.0
+- pkg:composer/iquesters/payment@v1.8.0
+- pkg:composer/iquesters/payment@v1.9.0
