@@ -37,3 +37,5 @@
 - pkg:composer/kinetis/telemetry@v1.8.4
 - pkg:composer/kinetis/telemetry@v1.8.5
 - pkg:composer/kinetis/telemetry@v1.8.6
+- pkg:composer/kinetis/telemetry@v1.8.7
+- pkg:composer/kinetis/telemetry@v1.8.8
