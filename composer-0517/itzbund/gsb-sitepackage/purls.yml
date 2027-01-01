@@ -1331,6 +1331,11 @@
 - pkg:composer/itzbund/gsb-sitepackage@v9.18.0-rc.9
 - pkg:composer/itzbund/gsb-sitepackage@v9.18.1
 - pkg:composer/itzbund/gsb-sitepackage@v9.18.2
+- pkg:composer/itzbund/gsb-sitepackage@v9.18.3-rc.1
+- pkg:composer/itzbund/gsb-sitepackage@v9.18.3-rc.2
+- pkg:composer/itzbund/gsb-sitepackage@v9.18.3-rc.3
+- pkg:composer/itzbund/gsb-sitepackage@v9.18.3-rc.4
+- pkg:composer/itzbund/gsb-sitepackage@v9.18.3-rc.5
 - pkg:composer/itzbund/gsb-sitepackage@v9.2.0
 - pkg:composer/itzbund/gsb-sitepackage@v9.2.0-rc.1
 - pkg:composer/itzbund/gsb-sitepackage@v9.2.0-rc.2
