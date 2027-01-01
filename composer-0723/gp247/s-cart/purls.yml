@@ -22,6 +22,8 @@
 - pkg:composer/gp247/s-cart@3.17.0
 - pkg:composer/gp247/s-cart@3.18.0
 - pkg:composer/gp247/s-cart@3.19.0
+- pkg:composer/gp247/s-cart@3.19.1
+- pkg:composer/gp247/s-cart@3.19.2
 - pkg:composer/gp247/s-cart@3.2
 - pkg:composer/gp247/s-cart@3.3.0
 - pkg:composer/gp247/s-cart@3.3.1
