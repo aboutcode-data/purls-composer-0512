@@ -11,3 +11,5 @@
 - pkg:composer/laravelsmartocr/laravel-smart-ocr@v4.0.0
 - pkg:composer/laravelsmartocr/laravel-smart-ocr@v4.1.0
 - pkg:composer/laravelsmartocr/laravel-smart-ocr@v4.2.0
+- pkg:composer/laravelsmartocr/laravel-smart-ocr@v4.2.2
+- pkg:composer/laravelsmartocr/laravel-smart-ocr@v4.2.3
