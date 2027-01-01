@@ -1,3 +1,5 @@
+- pkg:composer/liberusoftware/payment-contracts@1.1.4
+- pkg:composer/liberusoftware/payment-contracts@1.2.0
 - pkg:composer/liberusoftware/payment-contracts@v1.0.0
 - pkg:composer/liberusoftware/payment-contracts@v1.1.0
 - pkg:composer/liberusoftware/payment-contracts@v1.1.1
