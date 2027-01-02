@@ -39,3 +39,4 @@
 - pkg:composer/hershel-theodore-layton/portable-hack-ast-linters-server@v0.6.1
 - pkg:composer/hershel-theodore-layton/portable-hack-ast-linters-server@v0.6.2
 - pkg:composer/hershel-theodore-layton/portable-hack-ast-linters-server@v0.6.3
+- pkg:composer/hershel-theodore-layton/portable-hack-ast-linters-server@v0.7.0
