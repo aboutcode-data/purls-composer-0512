@@ -14,3 +14,5 @@
 - pkg:composer/loantap/aws@1.8.5
 - pkg:composer/loantap/aws@1.8.6
 - pkg:composer/loantap/aws@1.9
+- pkg:composer/loantap/aws@2.0
+- pkg:composer/loantap/aws@2.0.1
