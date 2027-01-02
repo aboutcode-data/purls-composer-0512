@@ -54,3 +54,4 @@
 - pkg:composer/league/html-to-markdown@5.2.9
 - pkg:composer/league/html-to-markdown@5.3.0
 - pkg:composer/league/html-to-markdown@5.3.1
+- pkg:composer/league/html-to-markdown@5.4.0
