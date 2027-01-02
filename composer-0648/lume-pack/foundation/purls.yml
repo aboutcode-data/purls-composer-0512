@@ -72,6 +72,8 @@
 - pkg:composer/lume-pack/foundation@1.0.5
 - pkg:composer/lume-pack/foundation@1.0.6
 - pkg:composer/lume-pack/foundation@1.0.7
+- pkg:composer/lume-pack/foundation@1.0.8
+- pkg:composer/lume-pack/foundation@1.0.9
 - pkg:composer/lume-pack/foundation@2.0.0
 - pkg:composer/lume-pack/foundation@2.0.1
 - pkg:composer/lume-pack/foundation@2.0.10
