@@ -1,3 +1,4 @@
+- pkg:composer/loyaltycorp/multitenancy@v1.0.0
 - pkg:composer/loyaltycorp/multitenancy@v1.0.0-RC1
 - pkg:composer/loyaltycorp/multitenancy@v1.0.0-RC2
 - pkg:composer/loyaltycorp/multitenancy@v1.0.0-RC3
@@ -11,3 +12,9 @@
 - pkg:composer/loyaltycorp/multitenancy@v1.0.0-beta4
 - pkg:composer/loyaltycorp/multitenancy@v1.0.0-beta5
 - pkg:composer/loyaltycorp/multitenancy@v1.0.0-beta6
+- pkg:composer/loyaltycorp/multitenancy@v1.0.1
+- pkg:composer/loyaltycorp/multitenancy@v1.0.2
+- pkg:composer/loyaltycorp/multitenancy@v1.0.3
+- pkg:composer/loyaltycorp/multitenancy@v1.0.4
+- pkg:composer/loyaltycorp/multitenancy@v1.0.5
+- pkg:composer/loyaltycorp/multitenancy@v1.1.0
